@@ -13,7 +13,8 @@ data/            Örnek işlem ve müşteri verileri
 src/
   FraudAgent.csproj   Proje dosyası (.NET 10, paket yok)
   Program.cs          Konsol menüsü (giriş noktası)
-  Models/             Veri sınıfları (işlem, karar vb.)
+  Models/             Veri sınıfları (işlem, ülke riski vb.)
+  Data/               Sentetik veri üretici ve JSON kaydet/yükle
   Rules/              Kural motoru (Allow / Review / Block)
   Tools/              LLM'in çağırabileceği araçlar
   Agent/              LLM ile tool-calling döngüsü

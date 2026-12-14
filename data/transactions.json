@@ -1,0 +1,2502 @@
+[
+  {
+    "Id": "T0001",
+    "CardId": "C020",
+    "Amount": 3928.30,
+    "Country": "GR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-04-03T00:56:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0002",
+    "CardId": "C015",
+    "Amount": 2541.30,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-03T12:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0003",
+    "CardId": "C028",
+    "Amount": 3348.95,
+    "Country": "ES",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-04T02:02:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0004",
+    "CardId": "C021",
+    "Amount": 2630.51,
+    "Country": "GR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-04T02:20:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0005",
+    "CardId": "C026",
+    "Amount": 788.05,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-04T09:52:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0006",
+    "CardId": "C005",
+    "Amount": 1974.74,
+    "Country": "GB",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-04-04T11:29:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0007",
+    "CardId": "C005",
+    "Amount": 1593.31,
+    "Country": "GB",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-04-04T19:29:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0008",
+    "CardId": "C012",
+    "Amount": 536.00,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-04T21:13:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0009",
+    "CardId": "C009",
+    "Amount": 1413.44,
+    "Country": "FR",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-04-05T10:47:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0010",
+    "CardId": "C005",
+    "Amount": 2040.75,
+    "Country": "GB",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-05T12:29:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0011",
+    "CardId": "C018",
+    "Amount": 13520.95,
+    "Country": "NG",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-05T12:43:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0012",
+    "CardId": "C017",
+    "Amount": 3059.98,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-05T13:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0013",
+    "CardId": "C027",
+    "Amount": 189.71,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-05T15:06:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0014",
+    "CardId": "C019",
+    "Amount": 1189.63,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-05T15:22:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0015",
+    "CardId": "C009",
+    "Amount": 1291.46,
+    "Country": "FR",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-04-05T18:47:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0016",
+    "CardId": "C009",
+    "Amount": 4170.92,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-05T19:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0017",
+    "CardId": "C026",
+    "Amount": 636.70,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-05T19:48:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0018",
+    "CardId": "C028",
+    "Amount": 4128.16,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-06T11:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0019",
+    "CardId": "C009",
+    "Amount": 1190.46,
+    "Country": "FR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-04-06T11:47:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0020",
+    "CardId": "C027",
+    "Amount": 167.56,
+    "Country": "ES",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-06T13:40:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0021",
+    "CardId": "C020",
+    "Amount": 1278.13,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-06T18:01:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0022",
+    "CardId": "C027",
+    "Amount": 326.49,
+    "Country": "ES",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-04-07T07:40:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0023",
+    "CardId": "C002",
+    "Amount": 1140.11,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-07T08:25:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0024",
+    "CardId": "C027",
+    "Amount": 111.64,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-07T10:40:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0025",
+    "CardId": "C030",
+    "Amount": 1616.47,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-07T15:45:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0026",
+    "CardId": "C002",
+    "Amount": 749.23,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-07T16:05:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0027",
+    "CardId": "C018",
+    "Amount": 1039.08,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-07T18:20:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0028",
+    "CardId": "C027",
+    "Amount": 287.19,
+    "Country": "ES",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-07T21:40:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0029",
+    "CardId": "C017",
+    "Amount": 2112.47,
+    "Country": "AE",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-04-08T03:06:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0030",
+    "CardId": "C020",
+    "Amount": 1215.57,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-08T10:52:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0031",
+    "CardId": "C009",
+    "Amount": 529.95,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-04-08T11:21:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0032",
+    "CardId": "C023",
+    "Amount": 508.66,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-08T14:49:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0033",
+    "CardId": "C013",
+    "Amount": 276.53,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-04-08T19:54:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0034",
+    "CardId": "C006",
+    "Amount": 1572.78,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-08T21:30:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0035",
+    "CardId": "C025",
+    "Amount": 443.89,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-09T10:24:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0036",
+    "CardId": "C020",
+    "Amount": 5247.75,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-09T16:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0037",
+    "CardId": "C024",
+    "Amount": 963.78,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-10T09:37:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0038",
+    "CardId": "C019",
+    "Amount": 824.36,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-10T14:01:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0039",
+    "CardId": "C014",
+    "Amount": 1466.35,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-10T14:18:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0040",
+    "CardId": "C004",
+    "Amount": 3287.52,
+    "Country": "AE",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-11T01:53:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0041",
+    "CardId": "C006",
+    "Amount": 3670.49,
+    "Country": "ES",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-04-11T03:16:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0042",
+    "CardId": "C002",
+    "Amount": 1161.73,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-11T08:09:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0043",
+    "CardId": "C014",
+    "Amount": 2213.88,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-11T08:24:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0044",
+    "CardId": "C018",
+    "Amount": 1693.36,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-11T08:33:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0045",
+    "CardId": "C013",
+    "Amount": 265.78,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-11T16:13:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0046",
+    "CardId": "C027",
+    "Amount": 162.31,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-04-11T19:50:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0047",
+    "CardId": "C019",
+    "Amount": 7516.96,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-12T12:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0048",
+    "CardId": "C020",
+    "Amount": 593.06,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-12T12:58:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0049",
+    "CardId": "C017",
+    "Amount": 1104.10,
+    "Country": "RU",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-04-12T18:48:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0050",
+    "CardId": "C017",
+    "Amount": 1432.29,
+    "Country": "RU",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-04-12T18:50:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0051",
+    "CardId": "C017",
+    "Amount": 565.68,
+    "Country": "RU",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-12T18:50:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0052",
+    "CardId": "C017",
+    "Amount": 1357.25,
+    "Country": "RU",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-04-12T18:51:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0053",
+    "CardId": "C017",
+    "Amount": 1088.43,
+    "Country": "RU",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-12T18:52:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0054",
+    "CardId": "C021",
+    "Amount": 7393.36,
+    "Country": "VN",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-04-13T01:15:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0055",
+    "CardId": "C020",
+    "Amount": 1096.44,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-13T09:40:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0056",
+    "CardId": "C029",
+    "Amount": 1209.65,
+    "Country": "TR",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-04-13T09:47:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0057",
+    "CardId": "C018",
+    "Amount": 1484.70,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-13T10:11:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0058",
+    "CardId": "C005",
+    "Amount": 818.67,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-04-13T14:45:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0059",
+    "CardId": "C025",
+    "Amount": 440.43,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-13T14:50:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0060",
+    "CardId": "C029",
+    "Amount": 1386.34,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-04-14T11:27:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0061",
+    "CardId": "C025",
+    "Amount": 247.45,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-15T11:28:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0062",
+    "CardId": "C003",
+    "Amount": 1260.46,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-16T11:28:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0063",
+    "CardId": "C008",
+    "Amount": 2770.94,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-16T17:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0064",
+    "CardId": "C003",
+    "Amount": 5828.35,
+    "Country": "IT",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-04-17T00:58:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0065",
+    "CardId": "C010",
+    "Amount": 6536.51,
+    "Country": "GR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-17T02:04:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0066",
+    "CardId": "C021",
+    "Amount": 589.03,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-17T13:09:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0067",
+    "CardId": "C029",
+    "Amount": 9403.75,
+    "Country": "NG",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-04-17T19:44:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0068",
+    "CardId": "C013",
+    "Amount": 268.34,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-17T20:40:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0069",
+    "CardId": "C016",
+    "Amount": 1671.09,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-18T10:06:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0070",
+    "CardId": "C023",
+    "Amount": 306.76,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-18T16:55:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0071",
+    "CardId": "C016",
+    "Amount": 1486.24,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-18T17:46:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0072",
+    "CardId": "C022",
+    "Amount": 969.27,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-18T21:10:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0073",
+    "CardId": "C024",
+    "Amount": 721.47,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-19T10:46:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0074",
+    "CardId": "C006",
+    "Amount": 957.76,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-19T13:53:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0075",
+    "CardId": "C016",
+    "Amount": 1505.56,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-19T20:40:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0076",
+    "CardId": "C001",
+    "Amount": 1286.56,
+    "Country": "TR",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-04-19T21:32:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0077",
+    "CardId": "C026",
+    "Amount": 11092.79,
+    "Country": "ID",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-20T02:42:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0078",
+    "CardId": "C012",
+    "Amount": 625.83,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-04-20T11:59:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0079",
+    "CardId": "C014",
+    "Amount": 1303.93,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-20T13:05:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0080",
+    "CardId": "C012",
+    "Amount": 579.69,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-20T17:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0081",
+    "CardId": "C002",
+    "Amount": 1508.78,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-20T18:12:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0082",
+    "CardId": "C023",
+    "Amount": 2356.03,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-20T19:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0083",
+    "CardId": "C030",
+    "Amount": 7066.15,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-21T10:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0084",
+    "CardId": "C013",
+    "Amount": 476.87,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-21T11:18:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0085",
+    "CardId": "C011",
+    "Amount": 1006.83,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-21T15:21:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0086",
+    "CardId": "C030",
+    "Amount": 12441.29,
+    "Country": "NG",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-21T18:34:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0087",
+    "CardId": "C007",
+    "Amount": 3649.17,
+    "Country": "IT",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-22T03:16:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0088",
+    "CardId": "C013",
+    "Amount": 582.48,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-04-22T09:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0089",
+    "CardId": "C026",
+    "Amount": 769.95,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-22T10:16:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0090",
+    "CardId": "C030",
+    "Amount": 1432.09,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-22T14:59:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0091",
+    "CardId": "C004",
+    "Amount": 1123.18,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-22T21:05:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0092",
+    "CardId": "C007",
+    "Amount": 1098.65,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-23T11:16:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0093",
+    "CardId": "C008",
+    "Amount": 343.13,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-04-23T12:05:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0094",
+    "CardId": "C021",
+    "Amount": 492.01,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-23T16:42:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0095",
+    "CardId": "C010",
+    "Amount": 853.67,
+    "Country": "TR",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-04-23T21:39:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0096",
+    "CardId": "C012",
+    "Amount": 7361.44,
+    "Country": "VN",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-24T11:53:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0097",
+    "CardId": "C010",
+    "Amount": 7343.59,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-24T13:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0098",
+    "CardId": "C004",
+    "Amount": 8658.26,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-24T13:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0099",
+    "CardId": "C011",
+    "Amount": 673.18,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-24T16:19:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0100",
+    "CardId": "C007",
+    "Amount": 1374.08,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-24T16:50:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0101",
+    "CardId": "C018",
+    "Amount": 935.55,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-24T17:47:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0102",
+    "CardId": "C003",
+    "Amount": 1258.76,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-24T18:11:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0103",
+    "CardId": "C024",
+    "Amount": 2293.53,
+    "Country": "AE",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-25T04:35:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0104",
+    "CardId": "C029",
+    "Amount": 1238.68,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-25T08:12:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0105",
+    "CardId": "C001",
+    "Amount": 5118.63,
+    "Country": "ES",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-04-26T03:11:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0106",
+    "CardId": "C007",
+    "Amount": 1301.76,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-26T09:18:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0107",
+    "CardId": "C011",
+    "Amount": 5769.11,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-26T12:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0108",
+    "CardId": "C009",
+    "Amount": 620.07,
+    "Country": "TR",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-04-26T12:24:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0109",
+    "CardId": "C024",
+    "Amount": 984.91,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-26T13:27:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0110",
+    "CardId": "C014",
+    "Amount": 1960.44,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-26T16:10:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0111",
+    "CardId": "C007",
+    "Amount": 4365.67,
+    "Country": "IT",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-27T00:47:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0112",
+    "CardId": "C025",
+    "Amount": 427.14,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-27T09:47:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0113",
+    "CardId": "C013",
+    "Amount": 407.10,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-27T11:37:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0114",
+    "CardId": "C024",
+    "Amount": 4155.65,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-04-27T12:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0115",
+    "CardId": "C013",
+    "Amount": 327.67,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-04-27T13:58:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0116",
+    "CardId": "C017",
+    "Amount": 295.65,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-28T19:53:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0117",
+    "CardId": "C020",
+    "Amount": 9115.71,
+    "Country": "RU",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-29T00:22:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0118",
+    "CardId": "C013",
+    "Amount": 311.10,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-29T15:40:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0119",
+    "CardId": "C016",
+    "Amount": 1693.76,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-04-29T17:19:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0120",
+    "CardId": "C024",
+    "Amount": 595.10,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-29T19:16:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0121",
+    "CardId": "C017",
+    "Amount": 1556.19,
+    "Country": "IT",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-04-30T04:29:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0122",
+    "CardId": "C025",
+    "Amount": 192.65,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-04-30T10:35:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0123",
+    "CardId": "C009",
+    "Amount": 998.12,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-04-30T14:59:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0124",
+    "CardId": "C006",
+    "Amount": 1619.29,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-04-30T17:05:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0125",
+    "CardId": "C010",
+    "Amount": 4425.80,
+    "Country": "AE",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-05-01T04:08:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0126",
+    "CardId": "C024",
+    "Amount": 934.65,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-01T19:12:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0127",
+    "CardId": "C020",
+    "Amount": 2815.81,
+    "Country": "ES",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-05-02T00:25:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0128",
+    "CardId": "C028",
+    "Amount": 595.73,
+    "Country": "TR",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-02T09:18:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0129",
+    "CardId": "C018",
+    "Amount": 1240.72,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-02T13:34:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0130",
+    "CardId": "C020",
+    "Amount": 729.08,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-03T08:07:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0131",
+    "CardId": "C016",
+    "Amount": 1211.90,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-03T08:17:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0132",
+    "CardId": "C027",
+    "Amount": 196.58,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-03T15:02:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0133",
+    "CardId": "C026",
+    "Amount": 1069.10,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-03T15:57:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0134",
+    "CardId": "C024",
+    "Amount": 787.18,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-03T21:17:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0135",
+    "CardId": "C005",
+    "Amount": 1457.00,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-04T15:19:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0136",
+    "CardId": "C028",
+    "Amount": 601.02,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-04T19:33:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0137",
+    "CardId": "C012",
+    "Amount": 442.33,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-05-05T09:09:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0138",
+    "CardId": "C024",
+    "Amount": 3754.55,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-05T12:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0139",
+    "CardId": "C019",
+    "Amount": 1112.07,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-05-05T17:16:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0140",
+    "CardId": "C015",
+    "Amount": 1716.28,
+    "Country": "GR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-07T01:37:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0141",
+    "CardId": "C017",
+    "Amount": 511.09,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-07T09:42:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0142",
+    "CardId": "C019",
+    "Amount": 7776.35,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-07T11:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0143",
+    "CardId": "C004",
+    "Amount": 1346.16,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-07T19:28:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0144",
+    "CardId": "C021",
+    "Amount": 2730.08,
+    "Country": "GR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-08T04:09:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0145",
+    "CardId": "C013",
+    "Amount": 299.66,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-08T08:57:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0146",
+    "CardId": "C027",
+    "Amount": 110.53,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-09T08:39:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0147",
+    "CardId": "C007",
+    "Amount": 12329.08,
+    "Country": "VN",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-09T20:16:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0148",
+    "CardId": "C028",
+    "Amount": 817.46,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-10T09:22:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0149",
+    "CardId": "C004",
+    "Amount": 1629.06,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-10T13:20:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0150",
+    "CardId": "C018",
+    "Amount": 2047.54,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-10T15:05:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0151",
+    "CardId": "C003",
+    "Amount": 792.90,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-05-11T09:42:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0152",
+    "CardId": "C011",
+    "Amount": 507.50,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-11T10:10:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0153",
+    "CardId": "C007",
+    "Amount": 948.20,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-11T10:39:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0154",
+    "CardId": "C020",
+    "Amount": 1021.01,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-05-11T16:25:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0155",
+    "CardId": "C011",
+    "Amount": 1126.39,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-12T11:16:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0156",
+    "CardId": "C011",
+    "Amount": 1212.29,
+    "Country": "IT",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-12T12:29:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0157",
+    "CardId": "C024",
+    "Amount": 501.61,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-12T18:02:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0158",
+    "CardId": "C011",
+    "Amount": 1020.80,
+    "Country": "IT",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-13T02:29:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0159",
+    "CardId": "C011",
+    "Amount": 1373.77,
+    "Country": "IT",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-13T08:29:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0160",
+    "CardId": "C024",
+    "Amount": 1031.96,
+    "Country": "ES",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-13T13:56:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0161",
+    "CardId": "C005",
+    "Amount": 1016.66,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-13T15:59:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0162",
+    "CardId": "C017",
+    "Amount": 653.85,
+    "Country": "TR",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-13T16:45:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0163",
+    "CardId": "C024",
+    "Amount": 661.87,
+    "Country": "ES",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-05-14T07:56:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0164",
+    "CardId": "C028",
+    "Amount": 1024.23,
+    "Country": "TR",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-14T11:24:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0165",
+    "CardId": "C002",
+    "Amount": 1336.17,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-14T13:18:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0166",
+    "CardId": "C024",
+    "Amount": 580.78,
+    "Country": "ES",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-05-14T15:56:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0167",
+    "CardId": "C026",
+    "Amount": 876.44,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-14T19:21:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0168",
+    "CardId": "C018",
+    "Amount": 11757.84,
+    "Country": "NG",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-14T20:04:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0169",
+    "CardId": "C019",
+    "Amount": 3463.63,
+    "Country": "ES",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-15T01:20:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0170",
+    "CardId": "C015",
+    "Amount": 2721.05,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-15T16:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0171",
+    "CardId": "C008",
+    "Amount": 2084.91,
+    "Country": "ES",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-16T03:25:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0172",
+    "CardId": "C014",
+    "Amount": 2102.93,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-16T19:21:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0173",
+    "CardId": "C010",
+    "Amount": 4849.70,
+    "Country": "ES",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-17T00:08:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0174",
+    "CardId": "C028",
+    "Amount": 465.88,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-17T08:27:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0175",
+    "CardId": "C027",
+    "Amount": 245.48,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-17T10:32:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0176",
+    "CardId": "C005",
+    "Amount": 18123.09,
+    "Country": "VN",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-17T12:11:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0177",
+    "CardId": "C015",
+    "Amount": 591.41,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-17T17:37:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0178",
+    "CardId": "C016",
+    "Amount": 3695.98,
+    "Country": "ES",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-05-18T03:57:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0179",
+    "CardId": "C022",
+    "Amount": 3021.98,
+    "Country": "IT",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-05-18T04:29:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0180",
+    "CardId": "C004",
+    "Amount": 2740.37,
+    "Country": "VN",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-18T23:11:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0181",
+    "CardId": "C004",
+    "Amount": 2820.44,
+    "Country": "VN",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-18T23:13:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0182",
+    "CardId": "C004",
+    "Amount": 2786.87,
+    "Country": "VN",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-05-18T23:13:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0183",
+    "CardId": "C004",
+    "Amount": 1589.92,
+    "Country": "VN",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-18T23:17:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0184",
+    "CardId": "C010",
+    "Amount": 5789.93,
+    "Country": "IT",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-19T00:00:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0185",
+    "CardId": "C028",
+    "Amount": 4110.16,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-19T11:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0186",
+    "CardId": "C022",
+    "Amount": 527.13,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-19T17:26:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0187",
+    "CardId": "C010",
+    "Amount": 12552.16,
+    "Country": "ID",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-19T21:45:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0188",
+    "CardId": "C017",
+    "Amount": 3235.37,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-20T10:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0189",
+    "CardId": "C022",
+    "Amount": 4133.55,
+    "Country": "GR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-21T01:09:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0190",
+    "CardId": "C023",
+    "Amount": 2263.37,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-21T16:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0191",
+    "CardId": "C013",
+    "Amount": 1996.72,
+    "Country": "ES",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-05-22T00:07:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0192",
+    "CardId": "C001",
+    "Amount": 4670.08,
+    "Country": "AE",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-05-22T00:18:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0193",
+    "CardId": "C015",
+    "Amount": 1540.05,
+    "Country": "AE",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-22T04:29:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0194",
+    "CardId": "C008",
+    "Amount": 2973.59,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-22T10:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0195",
+    "CardId": "C026",
+    "Amount": 544.81,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-05-22T13:24:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0196",
+    "CardId": "C022",
+    "Amount": 1140.80,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-22T14:21:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0197",
+    "CardId": "C020",
+    "Amount": 600.01,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-05-22T17:11:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0198",
+    "CardId": "C009",
+    "Amount": 3832.42,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-22T19:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0199",
+    "CardId": "C030",
+    "Amount": 2109.84,
+    "Country": "RU",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-22T23:31:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0200",
+    "CardId": "C030",
+    "Amount": 1638.15,
+    "Country": "RU",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-22T23:32:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0201",
+    "CardId": "C030",
+    "Amount": 1682.61,
+    "Country": "RU",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-22T23:35:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0202",
+    "CardId": "C030",
+    "Amount": 3802.88,
+    "Country": "RU",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-22T23:35:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0203",
+    "CardId": "C030",
+    "Amount": 1739.69,
+    "Country": "RU",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-22T23:37:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0204",
+    "CardId": "C004",
+    "Amount": 922.43,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-23T11:09:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0205",
+    "CardId": "C011",
+    "Amount": 863.29,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-23T16:46:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0206",
+    "CardId": "C025",
+    "Amount": 1097.64,
+    "Country": "GR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-24T04:59:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0207",
+    "CardId": "C010",
+    "Amount": 2024.27,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-24T10:35:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0208",
+    "CardId": "C025",
+    "Amount": 379.48,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-05-24T16:24:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0209",
+    "CardId": "C013",
+    "Amount": 440.42,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-24T20:23:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0210",
+    "CardId": "C022",
+    "Amount": 894.78,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-24T21:28:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0211",
+    "CardId": "C011",
+    "Amount": 2278.93,
+    "Country": "RU",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-25T06:40:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0212",
+    "CardId": "C011",
+    "Amount": 1820.27,
+    "Country": "RU",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-25T06:41:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0213",
+    "CardId": "C011",
+    "Amount": 2023.37,
+    "Country": "RU",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-25T06:42:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0214",
+    "CardId": "C011",
+    "Amount": 1087.69,
+    "Country": "RU",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-25T06:43:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0215",
+    "CardId": "C022",
+    "Amount": 1292.69,
+    "Country": "RU",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-25T09:46:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0216",
+    "CardId": "C022",
+    "Amount": 1480.63,
+    "Country": "RU",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-25T09:48:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0217",
+    "CardId": "C022",
+    "Amount": 1041.44,
+    "Country": "RU",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-25T09:48:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0218",
+    "CardId": "C022",
+    "Amount": 1467.96,
+    "Country": "RU",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-25T09:49:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0219",
+    "CardId": "C011",
+    "Amount": 5838.98,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-25T12:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0220",
+    "CardId": "C007",
+    "Amount": 1247.66,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-25T17:30:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0221",
+    "CardId": "C028",
+    "Amount": 1014.95,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-25T21:17:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0222",
+    "CardId": "C004",
+    "Amount": 853.33,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-26T10:27:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0223",
+    "CardId": "C004",
+    "Amount": 7933.06,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-26T14:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0224",
+    "CardId": "C012",
+    "Amount": 410.33,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-05-26T14:30:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0225",
+    "CardId": "C016",
+    "Amount": 1026.85,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-26T20:37:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0226",
+    "CardId": "C029",
+    "Amount": 802.06,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-26T20:51:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0227",
+    "CardId": "C021",
+    "Amount": 2453.45,
+    "Country": "IT",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-05-27T03:12:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0228",
+    "CardId": "C012",
+    "Amount": 5552.68,
+    "Country": "VN",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-27T08:05:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0229",
+    "CardId": "C007",
+    "Amount": 1278.25,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-27T13:45:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0230",
+    "CardId": "C029",
+    "Amount": 1236.99,
+    "Country": "TR",
+    "MerchantCategory": "Pharmacy",
+    "Timestamp": "2025-05-27T19:56:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0231",
+    "CardId": "C007",
+    "Amount": 8522.61,
+    "Country": "RU",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-05-28T05:59:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0232",
+    "CardId": "C014",
+    "Amount": 2618.80,
+    "Country": "DE",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-28T11:09:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0233",
+    "CardId": "C020",
+    "Amount": 5396.96,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-28T15:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0234",
+    "CardId": "C020",
+    "Amount": 1001.37,
+    "Country": "TR",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-28T15:43:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0235",
+    "CardId": "C014",
+    "Amount": 1203.33,
+    "Country": "DE",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-28T17:09:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0236",
+    "CardId": "C014",
+    "Amount": 2551.48,
+    "Country": "DE",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-29T02:09:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0237",
+    "CardId": "C003",
+    "Amount": 4928.36,
+    "Country": "GR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-29T04:39:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0238",
+    "CardId": "C012",
+    "Amount": 530.58,
+    "Country": "TR",
+    "MerchantCategory": "Restaurant",
+    "Timestamp": "2025-05-29T16:02:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0239",
+    "CardId": "C018",
+    "Amount": 2005.78,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-29T19:20:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0240",
+    "CardId": "C013",
+    "Amount": 547.96,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-05-29T20:08:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0241",
+    "CardId": "C029",
+    "Amount": 3236.95,
+    "Country": "AE",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-05-30T03:52:00",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0242",
+    "CardId": "C007",
+    "Amount": 921.48,
+    "Country": "TR",
+    "MerchantCategory": "Fuel",
+    "Timestamp": "2025-05-30T10:41:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0243",
+    "CardId": "C015",
+    "Amount": 465.13,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-30T11:52:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0244",
+    "CardId": "C010",
+    "Amount": 7143.51,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-05-30T17:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0245",
+    "CardId": "C016",
+    "Amount": 1238.58,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-05-30T21:39:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0246",
+    "CardId": "C004",
+    "Amount": 662.00,
+    "Country": "TR",
+    "MerchantCategory": "Grocery",
+    "Timestamp": "2025-05-31T11:54:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0247",
+    "CardId": "C005",
+    "Amount": 1751.71,
+    "Country": "TR",
+    "MerchantCategory": "Entertainment",
+    "Timestamp": "2025-05-31T13:21:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0248",
+    "CardId": "C030",
+    "Amount": 7168.90,
+    "Country": "TR",
+    "MerchantCategory": "Electronics",
+    "Timestamp": "2025-06-01T13:00:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true
+  },
+  {
+    "Id": "T0249",
+    "CardId": "C017",
+    "Amount": 541.33,
+    "Country": "TR",
+    "MerchantCategory": "Travel",
+    "Timestamp": "2025-06-01T13:35:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  },
+  {
+    "Id": "T0250",
+    "CardId": "C009",
+    "Amount": 870.84,
+    "Country": "TR",
+    "MerchantCategory": "Clothing",
+    "Timestamp": "2025-06-01T17:05:00",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false
+  }
+]
