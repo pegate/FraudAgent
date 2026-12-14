@@ -1,5 +1,5 @@
 // Sentetik kart işlemleri üretir. Sabit tohum (42) kullanıldığı için sonuç her seferinde aynıdır.
-// Dağılım: ~%60 normal, ~%15 açık sahtecilik, ~%25 belirsiz (meşru ama şüpheli görünen / sinsi sahtecilik).
+// Dağılım: ~%60 normal, ~%15 açık sahtecilik, ~%25 belirsiz; her kartın senaryodan önce normal geçmişi vardır (meşru ama şüpheli görünen / sinsi sahtecilik).
 
 public static class DataGenerator
 {
@@ -13,8 +13,9 @@ public static class DataGenerator
     static readonly string[] TripCountries = { "DE", "NL", "GB", "FR", "ES", "IT" };
 
     // Tekrarlanabilirlik için "şimdi" yerine sabit bir bitiş tarihi kullanılır
-    static readonly DateTime End = new(2025, 6, 1);
+    static readonly DateTime End = new(2026, 12, 1);
 
+    // Süre 60 gündür: ilk yarı (30-59 gün önce) geçmiş, ikinci yarı (0-29 gün önce) senaryo dönemi
     public static List<Transaction> Generate()
     {
         var rnd = new Random(42);
@@ -30,8 +31,9 @@ public static class DataGenerator
         T Pick<T>(T[] items) => items[rnd.Next(items.Length)];
         decimal Scale(Card c, double min, double max) =>
             Math.Round(c.Typical * (decimal)(min + rnd.NextDouble() * (max - min)), 2);
-        DateTime RandomTime(int fromHour, int toHour) =>
-            End.AddDays(-rnd.Next(60)).AddHours(rnd.Next(fromHour, toHour)).AddMinutes(rnd.Next(60));
+        // fromDay..toDay: kaç gün önce (toDay dahil değil)
+        DateTime RandomTime(int fromDay, int toDay, int fromHour, int toHour) =>
+            End.AddDays(-rnd.Next(fromDay, toDay)).AddHours(rnd.Next(fromHour, toHour)).AddMinutes(rnd.Next(60));
         void Add(Card c, decimal amount, string country, string category, DateTime time,
                  GroundTruth truth, bool ambiguous = false) =>
             list.Add(new Transaction
@@ -40,60 +42,64 @@ public static class DataGenerator
                 Timestamp = time, GroundTruth = truth, IsAmbiguous = ambiguous
             });
 
-        // 1) Normal (Legit): ev ülkesi, tipik tutara yakın
-        for (int i = 0; i < 140; i++)
+        // 1) Taban geçmiş: her kart için ilk yarıda 6-8 normal işlem (ev ülkesi, tipik tutar)
+        foreach (var c in cards)
+            for (int i = rnd.Next(6, 9); i > 0; i--)
+                Add(c, Scale(c, 0.6, 1.5), "TR", Pick(c.Categories), RandomTime(30, 60, 8, 22), GroundTruth.Legit);
+
+        // 2) İkinci yarıda ek normal işlemler
+        for (int i = 0; i < 10; i++)
         {
             var c = RandomCard();
-            Add(c, Scale(c, 0.6, 1.5), "TR", Pick(c.Categories), RandomTime(8, 22), GroundTruth.Legit);
+            Add(c, Scale(c, 0.6, 1.5), "TR", Pick(c.Categories), RandomTime(0, 30, 8, 22), GroundTruth.Legit);
         }
 
-        // 2) Açık sahtecilik: yüksek riskli ülkede 4-6 ardışık işlem (10 dk içinde)
-        for (int i = 0; i < 5; i++)
+        // 3) Açık sahtecilik (ikinci yarı): yüksek riskli ülkede 4-6 ardışık işlem (10 dk içinde)
+        for (int i = 0; i < 8; i++)
         {
             var c = RandomCard();
             var country = Pick(HighRisk);
-            var start = RandomTime(0, 24);
+            var start = RandomTime(0, 30, 0, 24);
             int count = rnd.Next(4, 7);
             for (int j = 0; j < count; j++)
                 Add(c, Scale(c, 1, 3), country, Pick(AllCategories),
                     start.AddMinutes(j * rnd.Next(1, 3)), GroundTruth.Fraud);
         }
         // ... ve yüksek riskli ülkede tipik tutarın çok üstünde tekil işlemler
-        for (int i = 0; i < 13; i++)
+        for (int i = 0; i < 20; i++)
         {
             var c = RandomCard();
-            Add(c, Scale(c, 8, 15), Pick(HighRisk), Pick(AllCategories), RandomTime(0, 24), GroundTruth.Fraud);
+            Add(c, Scale(c, 8, 15), Pick(HighRisk), Pick(AllCategories), RandomTime(0, 30, 0, 24), GroundTruth.Fraud);
         }
 
-        // 3a) Belirsiz ama meşru: yurt dışı seyahat (aynı ülkede 3 işlem, 1-2 gün içinde)
-        for (int i = 0; i < 6; i++)
+        // 4a) Belirsiz ama meşru: yurt dışı seyahat (aynı ülkede 3 işlem, 1-2 gün içinde)
+        for (int i = 0; i < 10; i++)
         {
             var c = RandomCard();
             var country = Pick(TripCountries);
-            var time = RandomTime(8, 14);
+            var time = RandomTime(3, 30, 8, 14);   // en az 3 gün önce: seyahat bitiş tarihini aşmasın
             for (int j = 0; j < 3; j++)
             {
                 Add(c, Scale(c, 0.8, 2), country, Pick(c.Categories), time, GroundTruth.Legit, true);
                 time = time.AddHours(rnd.Next(6, 20));
             }
         }
-        // 3a) Belirsiz ama meşru: kartın geçmişinde benzeri olan büyük alışveriş
-        for (int i = 0; i < 13; i++)
+        // 4a) Belirsiz ama meşru: kartın geçmişinde benzeri olan büyük alışveriş
+        for (int i = 0; i < 20; i++)
         {
             var c = RandomCard();
             var big = Scale(c, 5, 8);
-            // Geçmişteki büyük alışveriş (ilk ~30 gün), sonrakinin "benzeri" olarak görünür
-            var earlier = End.AddDays(-rnd.Next(30, 60)).AddHours(rnd.Next(10, 20));
-            Add(c, big, "TR", "Electronics", earlier, GroundTruth.Legit);
+            // Geçmiş büyük alışveriş ilk yarıda (normal, belirsiz değil); benzeri ikinci yarıda gelir
+            Add(c, big, "TR", "Electronics", RandomTime(30, 60, 10, 20), GroundTruth.Legit);
             Add(c, Math.Round(big * (decimal)(0.9 + rnd.NextDouble() * 0.2), 2), "TR", "Electronics",
-                End.AddDays(-rnd.Next(0, 30)).AddHours(rnd.Next(10, 20)), GroundTruth.Legit, true);
+                RandomTime(0, 30, 10, 20), GroundTruth.Legit, true);
         }
 
-        // 3b) Belirsiz sinsi sahtecilik: orta riskli ülke, gece, tek seferlik orta-yüksek tutar
-        for (int i = 0; i < 31; i++)
+        // 4b) Belirsiz sinsi sahtecilik: orta riskli ülke, gece, tek seferlik orta-yüksek tutar
+        for (int i = 0; i < 50; i++)
         {
             var c = RandomCard();
-            Add(c, Scale(c, 3, 5), Pick(MediumRisk), Pick(AllCategories), RandomTime(0, 5),
+            Add(c, Scale(c, 3, 5), Pick(MediumRisk), Pick(AllCategories), RandomTime(0, 30, 0, 5),
                 GroundTruth.Fraud, true);
         }
 
