@@ -1,0 +1,7 @@
+# .NET derleme çıktıları
+bin/
+obj/
+
+# Gizli anahtarlar ve kullanıcı ayarları
+.env
+*.user
