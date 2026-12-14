@@ -53,6 +53,9 @@ public class FraudAgent
     // Bu agent ile bugüne kadar harcanan toplam istek sayısı (işlem başına farkı Program hesaplar)
     public int RequestCount => counter.Count;
 
+    // Modelin cevabında <think> bloğu görülen yanıt sayısı (rapor için)
+    public int ThinkResponses { get; private set; }
+
     public async Task<AgentVerdict> InvestigateAsync(Transaction tx, RuleResult ruleResult, FraudTools tools)
     {
         // GroundTruth ve IsAmbiguous bilerek gönderilmez
@@ -88,7 +91,10 @@ public class FraudAgent
                     {
                     // Hata özetine API'nin cevap gövdesi de eklenir (teşhis için)
                     var body = (ex as ClientResultException)?.GetRawResponse()?.Content.ToString();
-                    return Make("Uncertain", $"API error: {Shorten(ex.Message + " " + body)}");
+                    var error = $"API error: {Shorten(ex.Message + " " + body)}";
+                    var failed = Make("Uncertain", error);
+                    failed.Error = error;
+                    return failed;
                 }
                 Console.WriteLine($"  API error, retrying in {RetryDelay.TotalSeconds}s ({attempt}/{MaxRetries})...");
                 await Task.Delay(RetryDelay);
@@ -103,6 +109,7 @@ public class FraudAgent
         {
             // Akıl yürütme modeli: <think> bloğunu (varsa) at; ```json çitleri süslü parantez aramasıyla zaten elenir
             int think = text.LastIndexOf("</think>");
+            if (text.Contains("<think>") || think >= 0) ThinkResponses++;
             if (think >= 0) text = text[(think + "</think>".Length)..];
             int start = text.IndexOf('{'), end = text.LastIndexOf('}');
             var output = JsonSerializer.Deserialize<ModelOutput>(text[start..(end + 1)], Json);

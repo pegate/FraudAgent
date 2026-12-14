@@ -6,7 +6,7 @@ while (true)
     Console.WriteLine();
     Console.WriteLine("=== FraudAgent ===");
     Console.WriteLine("1) Analyze a transaction");
-    Console.WriteLine("2) Run evaluation (coming soon)");
+    Console.WriteLine("2) Run evaluation");
     Console.WriteLine("3) Generate synthetic data");
     Console.WriteLine("4) Run rule engine on dataset");
     Console.WriteLine("5) Show tool outputs for a transaction");
@@ -28,7 +28,7 @@ while (true)
             await AnalyzeAsync();
             break;
         case "2":
-            Console.WriteLine("Evaluation is not implemented yet.");
+            await EvaluationMenuAsync();
             break;
         case "3":
             GenerateData();
@@ -135,4 +135,28 @@ static async Task AnalyzeAsync()
     {
         Console.WriteLine(ex.Message);
     }
+}
+
+// Değerlendirme alt menüsü: ana değerlendirme, araç arızası testi veya sadece metrikler
+static async Task EvaluationMenuAsync()
+{
+    var all = TransactionStore.Load(Path.Combine(Settings.FindRoot(), "data", "transactions.json"));
+    Console.WriteLine("1) Main evaluation (resumable)");
+    Console.WriteLine("2) Tool failure test");
+    Console.WriteLine("3) Show metrics only (from cache, no requests)");
+    Console.Write("Select: ");
+    var choice = Console.ReadLine()?.Trim();
+
+    if (choice is "1" or "2")
+    {
+        var settings = Settings.Load();
+        if (settings is null) return;
+        var agent = new FraudAgent(settings);
+        if (choice == "1")
+            await EvalRunner.RunAsync(all, EvalRunner.ReviewCases(all), agent, EvalRunner.MainPath, tx => new FraudTools(all, tx));
+        else
+            await FailureTest.RunAsync(all, agent);
+        Console.WriteLine($"Responses containing <think>: {agent.ThinkResponses}");
+    }
+    if (choice is "1" or "2" or "3") EvalMetrics.WriteReport(all);
 }

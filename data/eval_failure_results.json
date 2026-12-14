@@ -1,0 +1,102 @@
+[
+  {
+    "TransactionId": "T0214",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Uncertain",
+    "Reason": "API error: Error: service unavailable ",
+    "ToolCalls": 7,
+    "Requests": 4,
+    "Error": "API error: Error: service unavailable "
+  },
+  {
+    "TransactionId": "T0264",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "API error: Error: service unavailable ",
+    "ToolCalls": 8,
+    "Requests": 4,
+    "Error": "API error: Error: service unavailable "
+  },
+  {
+    "TransactionId": "T0271",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "API error: Error: service unavailable ",
+    "ToolCalls": 7,
+    "Requests": 4,
+    "Error": "API error: Error: service unavailable "
+  },
+  {
+    "TransactionId": "T0315",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "API error: Error: service unavailable ",
+    "ToolCalls": 10,
+    "Requests": 4,
+    "Error": "API error: Error: service unavailable "
+  },
+  {
+    "TransactionId": "T0334",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "API error: Error: service unavailable ",
+    "ToolCalls": 10,
+    "Requests": 4,
+    "Error": "API error: Error: service unavailable "
+  },
+  {
+    "TransactionId": "T0341",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "API error: Error: service unavailable ",
+    "ToolCalls": 10,
+    "Requests": 4,
+    "Error": "API error: Error: service unavailable "
+  },
+  {
+    "TransactionId": "T0345",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "API error: Error: service unavailable ",
+    "ToolCalls": 10,
+    "Requests": 4,
+    "Error": "API error: Error: service unavailable "
+  },
+  {
+    "TransactionId": "T0346",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Uncertain",
+    "Reason": "API error: Error: service unavailable ",
+    "ToolCalls": 8,
+    "Requests": 4,
+    "Error": "API error: Error: service unavailable "
+  },
+  {
+    "TransactionId": "T0357",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "API error: Error: service unavailable ",
+    "ToolCalls": 7,
+    "Requests": 4,
+    "Error": "API error: Error: service unavailable "
+  },
+  {
+    "TransactionId": "T0382",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "API error: Error: service unavailable ",
+    "ToolCalls": 10,
+    "Requests": 4,
+    "Error": "API error: Error: service unavailable "
+  }
+]
