@@ -9,6 +9,7 @@ while (true)
     Console.WriteLine("2) Run evaluation (coming soon)");
     Console.WriteLine("3) Generate synthetic data");
     Console.WriteLine("4) Run rule engine on dataset");
+    Console.WriteLine("5) Show tool outputs for a transaction");
     Console.WriteLine("0) Exit");
     Console.Write("Select: ");
 
@@ -34,6 +35,9 @@ while (true)
             break;
         case "4":
             RunRules();
+            break;
+        case "5":
+            ShowTools();
             break;
         default:
             Console.WriteLine("Invalid choice, please try again.");
@@ -93,4 +97,21 @@ static void RunRules()
     Console.WriteLine("Triggered rules:");
     foreach (var g in results.SelectMany(r => r.Result.TriggeredRules).GroupBy(x => x).OrderBy(g => g.Key))
         Console.WriteLine($"  {g.Key}: {g.Count()}");
+}
+
+// Seçilen işlem için üç tool'u çalıştırıp çıktılarını JSON olarak yazdırır
+static void ShowTools()
+{
+    var transactions = TransactionStore.Load(Path.Combine(FindRoot(), "data", "transactions.json"));
+    Console.Write("Transaction Id (e.g. T0001): ");
+    var id = Console.ReadLine()?.Trim();
+    var tx = transactions.FirstOrDefault(t => t.Id.Equals(id, StringComparison.OrdinalIgnoreCase));
+    if (tx is null) { Console.WriteLine("Transaction not found."); return; }
+
+    var tools = new FraudTools(transactions, tx);
+    var json = new System.Text.Json.JsonSerializerOptions { WriteIndented = true };
+    Console.WriteLine($"{tx.Id}: card {tx.CardId}, {tx.Amount} TL, {tx.Country}, {tx.MerchantCategory}, {tx.Timestamp:yyyy-MM-dd HH:mm}");
+    Console.WriteLine("GetCardHistory(10):\n" + System.Text.Json.JsonSerializer.Serialize(tools.GetCardHistory(), json));
+    Console.WriteLine("GetCardStatistics():\n" + System.Text.Json.JsonSerializer.Serialize(tools.GetCardStatistics(), json));
+    Console.WriteLine($"GetCountryRisk(\"{tx.Country}\"):\n" + System.Text.Json.JsonSerializer.Serialize(tools.GetCountryRisk(tx.Country), json));
 }

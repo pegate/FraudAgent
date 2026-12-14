@@ -38,3 +38,8 @@ dotnet run --project src
 - **Burst:** aynı kartın son `BurstWindowMinutes` dakikada `BurstCount` veya daha fazla işlemi varsa `Burst` tetiklenir.
 
 Karar politikası: hiç kural tetiklenmediyse **Approve**; `HighRiskCountry` ile birlikte `HighAmount` veya `Burst` tetiklendiyse **Reject**; diğer durumlarda **Review**.
+
+## Tools
+
+`FraudTools` agent'ın çağıracağı üç salt-okunur araç sunar: `GetCardHistory` (kartın son işlemleri), `GetCardStatistics` (kart özeti) ve `GetCountryRisk` (ülke riski ve kartın o ülkeyi daha önce kullanıp kullanmadığı).
+Araçlar yalnızca aynı kartın incelenen işlemden **önceki** işlemlerini görür; `GroundTruth` ve `IsAmbiguous` etiketleri hiçbir çıktıda yer almaz. Hatalı girdilerde exception yerine `Error` alanı döner.
