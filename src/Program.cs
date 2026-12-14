@@ -8,6 +8,7 @@ while (true)
     Console.WriteLine("1) Analyze a transaction (coming soon)");
     Console.WriteLine("2) Run evaluation (coming soon)");
     Console.WriteLine("3) Generate synthetic data");
+    Console.WriteLine("4) Run rule engine on dataset");
     Console.WriteLine("0) Exit");
     Console.Write("Select: ");
 
@@ -30,6 +31,9 @@ while (true)
             break;
         case "3":
             GenerateData();
+            break;
+        case "4":
+            RunRules();
             break;
         default:
             Console.WriteLine("Invalid choice, please try again.");
@@ -60,4 +64,33 @@ static string FindRoot()
     while (dir != null && !File.Exists(Path.Combine(dir.FullName, "src", "FraudAgent.csproj")))
         dir = dir.Parent;
     return dir?.FullName ?? throw new DirectoryNotFoundException("Project root not found.");
+}
+
+// Kural motorunu tüm veri setine uygular; gruplara göre karar tablosunu ve kural sayılarını basar
+static void RunRules()
+{
+    var transactions = TransactionStore.Load(Path.Combine(FindRoot(), "data", "transactions.json"));
+    var engine = new RuleEngine(transactions);
+    var results = transactions.Select(t => (Tx: t, Result: engine.Evaluate(t))).ToList();
+
+    // Grup adı: gerçek etiket + belirsizlik durumu
+    string Group(Transaction t) => (t.GroundTruth, t.IsAmbiguous) switch
+    {
+        (GroundTruth.Legit, false) => "Legit-normal",
+        (GroundTruth.Legit, true) => "Legit-ambiguous",
+        (GroundTruth.Fraud, false) => "Fraud-obvious",
+        _ => "Fraud-ambiguous"
+    };
+
+    Console.WriteLine($"{"Group",-18}{"Approve",8}{"Review",8}{"Reject",8}");
+    foreach (var name in new[] { "Legit-normal", "Legit-ambiguous", "Fraud-obvious", "Fraud-ambiguous" })
+    {
+        var rows = results.Where(r => Group(r.Tx) == name).ToList();
+        int Count(Decision d) => rows.Count(r => r.Result.Decision == d);
+        Console.WriteLine($"{name,-18}{Count(Decision.Approve),8}{Count(Decision.Review),8}{Count(Decision.Reject),8}");
+    }
+
+    Console.WriteLine("Triggered rules:");
+    foreach (var g in results.SelectMany(r => r.Result.TriggeredRules).GroupBy(x => x).OrderBy(g => g.Key))
+        Console.WriteLine($"  {g.Key}: {g.Count()}");
 }

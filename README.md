@@ -28,3 +28,13 @@ Gereksinim: .NET 10 SDK
 ```
 dotnet run --project src
 ```
+
+## Kural motoru
+
+`RuleEngine` her işleme üç kural uygular (eşikler `src/Rules/RuleEngine.cs` başındaki sabitlerdir):
+
+- **Ülke:** yüksek riskli ülke `HighRiskCountry`, orta riskli ülke `MediumRiskCountry` tetikler.
+- **Tutar:** tutar `HighAmountThreshold` değerini aşarsa `HighAmount` tetiklenir.
+- **Burst:** aynı kartın son `BurstWindowMinutes` dakikada `BurstCount` veya daha fazla işlemi varsa `Burst` tetiklenir.
+
+Karar politikası: hiç kural tetiklenmediyse **Approve**; `HighRiskCountry` ile birlikte `HighAmount` veya `Burst` tetiklendiyse **Reject**; diğer durumlarda **Review**.
