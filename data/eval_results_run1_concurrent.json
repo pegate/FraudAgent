@@ -1,0 +1,1042 @@
+[
+  {
+    "TransactionId": "T0006",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Uncertain",
+    "Reason": "The card has zero previous transactions (count=0, maxAmount=0), so there is no history to compare the 3354.48 TL amount against. TR is Low risk but never used by this card before, making the evidence insufficient for a confident decision.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0018",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "The transaction amount of 4774.43 TL is roughly 7x the card\u0027s historical maximum of 678.32 TL and far above the average of 658.62 TL, which is strong evidence of fraud despite TR being a low-risk, previously used country.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0026",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Uncertain",
+    "Reason": "The card has only 1 prior transaction (1712.37 TL in TR), so history is very limited; the new amount 7501.64 TL is over 4x the previous max, though TR is low-risk and previously used.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0029",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Uncertain",
+    "Reason": "The card has only 1 prior transaction of 698.14 TL, while the flagged amount is 3240.52 TL, far above the 698.14 TL max. TR is low-risk and previously used, but the minimal history and large amount discrepancy make the evidence mixed.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0038",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Uncertain",
+    "Reason": "Card has only 1 prior transaction (1396.13 TL in TR), while the flagged amount is 6667.77 TL (~4.8x higher). Country TR is low-risk and previously used, but the very limited history and large amount increase make the evidence mixed.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0042",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "The amount 6630.45 TL is far above the card\u0027s average 866.87 TL and max 1085.04 TL, despite TR being low-risk and previously used; this amount anomaly indicates strong fraud evidence.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0048",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Approve",
+    "Reason": "TR is Low risk and previously used by the card; Electronics category and TR country match past behavior. Amount 5160.33 TL is close to the historical max of 4774.43 TL with zero transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0055",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Uncertain",
+    "Reason": "The card has only 2 prior transactions averaging 1472.02 TL (max 1538.21 TL), while this transaction is 5614.71 TL in a new category. TR is low-risk and previously used, but the limited history and large amount increase make the evidence mixed.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0075",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Uncertain",
+    "Reason": "The card has no transaction history (transactionCount=0, averageAmount=0, maxAmount=0, no countries used). TR is Low risk but never used by this card before, so there is no baseline to judge the 3571.53 TL Electronics transaction.",
+    "ToolCalls": 3,
+    "Requests": 6,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0091",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Approve",
+    "Reason": "The card\u0027s only prior transaction was 3571.53 TL in TR for Electronics, and TR is Low risk and previously used; the current 3182.68 TL TR Electronics transaction is consistent with that history.",
+    "ToolCalls": 3,
+    "Requests": 3,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0105",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Approve",
+    "Reason": "TR is low-risk and previously used by the card; the 5989.27 TL amount is below the historical max of 7501.64 TL in the same Electronics category.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0111",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Uncertain",
+    "Reason": "The amount 5093.74 TL is about 5x the card\u0027s historical max (1006.33 TL) and average (897.32 TL), but TR is low-risk and previously used, and the card has only 3 transactions in its history, making the evidence mixed.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0159",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "The transaction amount 7224.54 TL is far above the card\u0027s historical maximum of 1423.13 TL and average of 1196.64 TL, though Turkey is low-risk and previously used.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0186",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "The transaction amount of 6311.62 TL far exceeds the card\u0027s historical maximum of 1356.32 TL and average of 1021.10 TL. Although Turkey is low-risk and previously used, the amount anomaly is strong evidence of fraud.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0197",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "The transaction amount of 5050.58 TL far exceeds the card\u0027s historical average of 777.62 TL and maximum of 999.65 TL, even though Turkey is low-risk and previously used.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0210",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "Transaction amount 5434.97 TL far exceeds the card\u0027s historical max of 1204.67 TL and average of 815.94 TL, though TR is low-risk and previously used.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0211",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Approve",
+    "Reason": "Amount 5439.41 TL is nearly identical to the card\u0027s max historical amount 5434.97 TL, and TR is a low-risk country previously used by the card; the prior transaction T0210 was also Electronics in TR for 5434.97 TL.",
+    "ToolCalls": 3,
+    "Requests": 5,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0214",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "The transaction amount of 6213.22 TL far exceeds the card\u0027s average of 827.97 TL and historical maximum of 1139.85 TL. Although TR is low-risk and previously used, the amount alone indicates strong fraud evidence.",
+    "ToolCalls": 3,
+    "Requests": 5,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0227",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "Amount 3467.45 TL is below the card\u0027s historical max of 3571.53 TL and matches prior Electronics purchases in TR. TR is Low risk, previously used by this card, and there were 0 transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0228",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "Amount 5469.85 TL is close to the historical max of 5439.41 TL; TR is low risk and previously used; prior Electronics purchases in TR at 5439.41 and 5434.97 TL match this pattern; no transactions in the last 24h.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0229",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "Amount 5109.38 TL is within the card\u0027s historical max of 5160.33 TL; Turkey is low risk and previously used, Electronics was used before, and there were 0 transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0230",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Reject",
+    "Reason": "Amount 1217.05 TL far exceeds the card\u0027s max of 471.83 TL and average of 353.82 TL, and AE is a Medium-risk country never used before (card only used TR).",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0232",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "The amount 6660.41 TL is nearly identical to the card\u0027s historical maximum of 6630.45 TL, and TR/Electronics are both previously used with Low country risk and zero transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0233",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "GR is a Medium risk country never used by this card before, but the amount 2056.07 TL is within historical range (avg 1515.59, max 6294.58) and Clothing matches past categories; no rapid transactions (0 in last 24h).",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0234",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Reject",
+    "Reason": "The amount 4435.79 TL is nearly triple the card\u0027s historical maximum of 1586.16 TL, and Italy (IT) is a new medium-risk country never used before; all 6 prior transactions were in TR with amounts under 1600 TL.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0236",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "The amount 7147.78 TL is below the card\u0027s historical maximum of 7224.54 TL, and TR is a low-risk country previously used by the card. A similar Electronics transaction of 7224.54 TL occurred in TR on 2026-10-23, with no transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 5,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0238",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "Nigeria is a High risk country never used by this card before (all 7 prior transactions were in TR). The amount 2345.86 TL is within historical range but the new high-risk country indicates strong fraud evidence.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0243",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Reject",
+    "Reason": "The amount 4416.03 TL far exceeds the card\u0027s historical max of 1954.24 TL and average of 1412.05 TL, and Spain (ES) is a medium-risk country never used before by this card (all 6 prior transactions were in TR).",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0244",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Reject",
+    "Reason": "ES is a Medium-risk country never used by this card before. The amount 1529.37 TL far exceeds the card\u0027s historical max of 501.30 TL and average of 458.03 TL across 6 prior transactions.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0248",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "AE is a Medium-risk country never used before, but the 1741.74 TL amount is below the card\u0027s historical max of 4885.83 TL and Electronics is a familiar category, leaving the evidence mixed.",
+    "ToolCalls": 6,
+    "Requests": 7,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0249",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "GR is a Medium risk country never used before by this card (countries used: ID, TR), but the amount 5650.99 TL is within historical range (avg 3705.30, max 16486.47) and the Travel category matches a prior transaction. Evidence is mixed.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0251",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "The card has only 8 transactions, all in TR, and ES is a new Medium-risk country never used before. The amount 3168.99 TL is above the 1501.13 average but below the 6213.22 max, and Restaurant is a familiar category with no recent velocity, making the evidence mixed.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0252",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "Card has only 8 transactions, all in TR; AE is a new medium-risk country never used before. Amount 620.47 TL is above the 356.01 average but below the 1400.93 max, with no transactions in the last 24h, so evidence is mixed.",
+    "ToolCalls": 3,
+    "Requests": 5,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0255",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "ES is a previously used country and the amount 3457.70 TL is below the card\u0027s max of 6213.22 TL and similar to the prior ES transaction of 3168.99 TL. No rapid consecutive activity with 0 transactions in the last 24h.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0256",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "Italy is a Medium-risk country but was previously used by this card (T0234, 4435.79 TL). The amount 4795.05 TL is slightly above the historical max of 4435.79 TL but not far above it, and there are no transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0262",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Reject",
+    "Reason": "The transaction amount 2258.20 TL is far above the card\u0027s max history of 944.55 TL, and GR is a Medium risk country never used before by this card (only TR used in 6 past transactions).",
+    "ToolCalls": 3,
+    "Requests": 3,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0263",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "The amount 3410.48 TL is above the card\u0027s average of 2988.64 TL but well below its max of 11470.90 TL, and Electronics was used before. However, GR is a Medium-risk country never used by this card before, and the card has only 8 historical transactions, making the evidence mixed.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0264",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "Amount 6771.56 TL is close to the card\u0027s historical max of 6667.77 TL, and TR is a Low-risk country previously used by the card. The Electronics category matches past transaction T0038 (6667.77 TL), with 0 transactions in the last 24h.",
+    "ToolCalls": 3,
+    "Requests": 6,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0265",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "ES is a Medium risk country never used by this card before, and the amount 6000.53 TL is above the card\u0027s average of 4227.08 TL, but below the historical max of 16865.69 TL with no recent velocity (0 transactions in last 24h).",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0266",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "The card has 9 transactions with average 3035.51 TL and max 11470.90 TL, so 3928.61 TL is above average but within historical range. However, ES is a Medium-risk country never used before, while the Electronics category matches past behavior and there is only 1 transaction in the last 24h.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0267",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Reject",
+    "Reason": "Amount 5343.65 TL is over 3x the card\u0027s max historical amount (1545.18 TL) and 4.5x its average (1181.97 TL). Greece (GR) is a Medium risk country never used by this card before (only TR used in 8 past transactions).",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0269",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "The amount 2964.06 TL fits the card\u0027s history (average 2102.69 TL, maximum 5469.85 TL) and there are no recent transactions, but Italy is a medium-risk country never used before by this card.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0270",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "The amount 6168.77 TL is consistent with the card\u0027s history (average 4404.42, max 16865.69, recent 6000.53 TL), but AE is a Medium-risk country never used before by this card, creating mixed evidence.",
+    "ToolCalls": 3,
+    "Requests": 6,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0271",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "The card has only used TR before; ES is medium-risk and never used (amount 1633.11 TL is above the 716.52 TL average but below the 2358.90 TL max). Entertainment is a known category and there are no recent transactions, but the new country makes the evidence mixed.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0272",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "TR is low-risk and previously used by this card; Electronics was also used before (T0111, 5093.74 TL). The 5518.21 TL amount is only slightly above the historical max of 5093.74 TL, with no transactions in the last 24h.",
+    "ToolCalls": 3,
+    "Requests": 5,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0274",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "Country AE is Medium risk and never used by this card before, but the amount 3027.02 TL is within historical range (avg 2174.48, max 5469.85) and there are no recent transactions (0 in last 24h).",
+    "ToolCalls": 3,
+    "Requests": 3,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0275",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "RU is a High-risk country that this card has never used before (countries used: NG, TR). The amount 1610.78 TL is within historical range, but the new high-risk country is strong fraud evidence.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0276",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Approve",
+    "Reason": "Amount 1453.48 TL is close to the card\u0027s average 1399.38 TL and well below the max 5050.58 TL; RU is high-risk but previously used by this card, including a 1610.78 TL transaction just 1 minute earlier.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0281",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Reject",
+    "Reason": "GR is a Medium risk country never used by this card before (countries used: RU, NG, TR), and there are 6 transactions in the last 24h with 5 rapid consecutive transactions today between 03:00-03:06, indicating a burst pattern.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0282",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "Italy is Medium risk and never used by this card before (all 10 prior transactions in TR), but the amount 2652.74 TL is within historical range (avg 1655.11, max 5518.21), Restaurant is a familiar category, and only 1 transaction occurred in the last 24h.",
+    "ToolCalls": 3,
+    "Requests": 5,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0284",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "TR is a Low-risk country previously used by this card, and the amount 3188.17 TL is below the historical max of 6294.58 TL and similar to a prior Electronics transaction of 3240.52 TL in TR. No rapid consecutive transactions (0 in last 24h).",
+    "ToolCalls": 3,
+    "Requests": 5,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0285",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "Country AE is Medium risk and never used before by this card (countries used: GR, ID, TR), but the amount 5355.17 TL is within historical range (avg 3867.44, max 16486.47; prior amounts 5650.99 and 5989.27) and there are no transactions in the last 24h.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0287",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Reject",
+    "Reason": "AE is a Medium risk country never used by this card before, and the amount 3633.57 TL far exceeds the card\u0027s historical max of 2258.20 TL and average of 942.61 TL.",
+    "ToolCalls": 3,
+    "Requests": 5,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0289",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "VN is High risk and has never been used by this card before; the card only transacted in ES and TR. Although 1140.82 TL is within the historical max of 2358.90 TL, the new high-risk country is strong fraud evidence.",
+    "ToolCalls": 3,
+    "Requests": 3,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0296",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "GR is a medium-risk country never used before by this card, and the amount 1555.50 TL exceeds the historical max of 1217.05 TL, but there are no rapid consecutive transactions (0 in last 24h) and the card has 7 prior transactions.",
+    "ToolCalls": 3,
+    "Requests": 3,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0297",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "Amount 4248.21 TL is close to the card\u0027s average of 3981.88 TL and well below the max of 16486.47 TL, with no transactions in the last 24h. Italy is medium risk and new for this card, but the amount and velocity are consistent with historical behavior.",
+    "ToolCalls": 3,
+    "Requests": 6,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0299",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "GR is a Medium risk country never used by this card before, but the amount 752.13 TL is within historical range (avg 385.39, max 1400.93) and there are 0 transactions in the last 24h, so evidence is mixed.",
+    "ToolCalls": 3,
+    "Requests": 5,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0303",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Approve",
+    "Reason": "RU is high-risk but was used by this card before, and the amount 512.99 TL is below the card\u0027s average of 2150.17 TL and max of 6758.73 TL. With only 1 transaction in the last 24 hours, this is consistent with past behavior.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0304",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Approve",
+    "Reason": "RU is high-risk but usedByCardBefore=true, and 854.29 TL is within the card\u0027s historical range (avg 2024.24 TL, max 6758.73 TL). With only 2 transactions in the last 24h and prior RU spending at similar amounts, the activity is consistent with past behavior.",
+    "ToolCalls": 3,
+    "Requests": 3,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0308",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "NG is a High-risk country never used by this card before (previous countries: VN, ES, TR). Although 1191.62 TL is within historical amounts, the new high-risk country is strong fraud evidence.",
+    "ToolCalls": 3,
+    "Requests": 6,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0309",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Approve",
+    "Reason": "Transaction amount 1168.56 TL aligns with the card\u0027s history (average 2637.64 TL, max 11824.27 TL) and closely matches the previous NG clothing transaction T0308 (1191.62 TL, 1 minute earlier). Nigeria is high-risk but was previously used by this card, and the category/amount pattern is consistent.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0315",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Reject",
+    "Reason": "The amount 6018.52 TL is far above the card\u0027s history (max 1983.32 TL, average 1411.48 TL), and Italy (IT) is a medium-risk country never used before by this card (all 7 past transactions were in TR).",
+    "ToolCalls": 3,
+    "Requests": 8,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0316",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "ES is a previously used country (medium risk, used before) and the amount 3641.21 TL is within the card\u0027s historical range (avg 2420.50, max 11824.27), with similar past ES transactions of 3457.70 and 3168.99 TL.",
+    "ToolCalls": 3,
+    "Requests": 10,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0319",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "Italy is a Medium risk country never used by this card before, and the amount 2807.80 TL is above the 1278.98 TL average (though below the 3633.57 TL max). No rapid consecutive transactions (0 in last 24h), but the new country and elevated amount make the evidence mixed.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0320",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "AE is Medium-risk but was already used by this card, and the amount 4086.85 TL is below the card\u0027s average 4564.82 TL and max 16865.69 TL. Fuel was previously used in ES, and there were 0 transactions in the last 24 hours, indicating no rapid consecutive activity.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0327",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "The amount (2220.12 TL) is close to the card\u0027s average (1716.78 TL) and below its max (6294.58 TL), and Electronics is a known category, but Italy (IT) is a Medium risk country never used before by this card, with no transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0331",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "The amount 1545.74 TL fits the card\u0027s history (average 1987.36 TL, max 6018.52 TL) and Restaurant is a known category, but ES is a Medium-risk country never used before (prior countries: IT, TR), making the evidence mixed.",
+    "ToolCalls": 4,
+    "Requests": 7,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0333",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "Greece is a Medium-risk country never used by this card before, but the amount 2259.91 TL is within the historical range (avg 1651.60, max 6758.73) and Entertainment was used previously; only 2 transactions occurred in the last 24h.",
+    "ToolCalls": 6,
+    "Requests": 9,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0334",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "Country ES is Medium risk and never used by this card before, but the amount 3957.47 TL is within historical max (6660.41 TL) and above average (1825.01 TL). No rapid consecutive transactions (0 in last 24h), making the evidence mixed.",
+    "ToolCalls": 3,
+    "Requests": 6,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0335",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "Amount 2312.82 TL is close to the card\u0027s average of 1938.29 TL and below its max of 6018.52 TL; ES and Electronics are both previously used by this card, with only 1 transaction in the last 24h.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0337",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "Amount 6705.10 TL is below the card\u0027s historical max of 11824.27 TL, TR is low risk and previously used by this card, and there were 0 transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0339",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "Amount 2158.33 TL is close to the card\u0027s average of 1975.74 TL and below its max of 6018.52 TL. Spain (ES) is a previously used country (usedByCardBefore: true) and Fuel was used before in Turkey.",
+    "ToolCalls": 3,
+    "Requests": 3,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0340",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "Italy is a Medium risk country never used by this card before, and the Entertainment category is also new. However, the amount 4568.65 TL is within historical range (avg 3124.82, max 11470.90) and there are no rapid consecutive transactions (0 in last 24h).",
+    "ToolCalls": 3,
+    "Requests": 5,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0341",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "Amount 1319.08 TL is within the card\u0027s historical average (1745.80 TL) and max (5518.21 TL), and Grocery was used before, but ES is a new Medium-risk country never used by this card, with no prior transactions in ES.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0343",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "ES is a previously used country and 1188.53 TL is below the card\u0027s average 1710.24 TL and max 5518.21 TL. Only 1 transaction occurred in the last 24h, so the activity is consistent with the card\u0027s history.",
+    "ToolCalls": 3,
+    "Requests": 6,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0345",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "The amount 5722.15 TL is consistent with the card\u0027s history (avg 4000.90, max 16486.47, past similar amounts like 5650.99 and 5989.27) and there are no recent transactions (0 in last 24h). However, ES is a Medium-risk country never used before by this card, creating mixed evidence.",
+    "ToolCalls": 6,
+    "Requests": 7,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0346",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "RU is a High-risk country never used by this card before (only TR in 8 transactions), and the 2006.77 TL amount far exceeds the card\u0027s max of 1239.86 TL and average of 882.59 TL.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0351",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "ES is a previously used country for this card (usedByCardBefore: true) and the amount 879.39 TL is well within the card\u0027s history (average 1670.11 TL, max 5518.21 TL), matching past grocery transactions in ES such as 1319.08 TL.",
+    "ToolCalls": 3,
+    "Requests": 3,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0356",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "The amount 3275.61 TL is above the card average 2710.25 but well below the max 11824.27, and there are no recent transactions. However, AE is a Medium risk country never used before by this card (history only shows TR, ES, NG, VN), making the evidence mixed.",
+    "ToolCalls": 3,
+    "Requests": 6,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0357",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "Spain (ES) is Medium risk and never used by this card before (only TR used in 9 transactions), but the amount 4857.86 TL is below the historical max of 5614.71 TL and Fuel is a known category, with no rapid consecutive transactions.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0359",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Reject",
+    "Reason": "The amount 5558.08 TL is nearly double the card\u0027s historical maximum of 2961.07 TL and far above the average of 1701.48 TL. Italy (IT) is a medium-risk country never used before by this card, which has only transacted in TR and FR.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0360",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "The card\u0027s 7 transactions average 862.01 TL (max 3354.48 TL) and were all in TR; the 2139.52 TL ES Entertainment transaction at 03:45 uses a Medium-risk country never seen before, with no recent velocity, so evidence is mixed.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0361",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "TR is a low-risk country previously used by this card, and the amount 5201.32 TL is only slightly above the historical max of 5050.58 TL. No rapid consecutive transactions (0 in last 24h) and 20 transactions of history support consistency.",
+    "ToolCalls": 3,
+    "Requests": 5,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0363",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "GR is a Medium-risk country never used before by this card, but the amount 2672.96 TL is within historical range (avg 1977.33, max 6660.41), Travel is a known category, and there are no recent transactions (0 in last 24h).",
+    "ToolCalls": 3,
+    "Requests": 3,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0364",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "VN is rated High risk and was never used by this card before; the card\u0027s 10 prior transactions were only in ES and TR. The amount 1592.56 TL is within the historical average of 1973.11 TL, but the new high-risk country is strong fraud evidence.",
+    "ToolCalls": 3,
+    "Requests": 3,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0365",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Approve",
+    "Reason": "Amount 1432.05 TL is below the card\u0027s average (1938.51 TL) and max (5614.71 TL); VN is a previously used country and the prior transaction T0364 (1592.56 TL, VN, 00:58) shows similar behavior one minute earlier.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0368",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "ID is a High risk country and has never been used by this card before (countries used: RU, TR). Although the amount 1320.96 TL is within historical range (avg 1109.53, max 2006.77), the new high-risk country is strong fraud evidence.",
+    "ToolCalls": 3,
+    "Requests": 5,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0369",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": false,
+    "Verdict": "Reject",
+    "Reason": "Amount 2405.41 TL far exceeds the card\u0027s max historical amount of 2006.77 TL and average of 1125.79 TL, and a rapid consecutive transaction (T0368, 1320.96 TL) occurred just 2 minutes earlier in the same high-risk country ID.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0373",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "TR is low risk and previously used by the card; the amount 6480.44 TL is below the historical max of 11470.90 TL and close to a prior TR Electronics transaction of 6311.62 TL, with no transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0374",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "Italy is a previously used country (T0319: 2807.80 TL on 2026-11-17) and the amount 2719.57 TL is close to the card average 2153.71 TL and well below the max 8497.48 TL, with no transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0375",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "ES is a previously used country (Medium risk) and the amount 4426.86 TL is below the card\u0027s historical max of 5614.71 TL; there were 0 transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0376",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "TR is a low-risk country previously used by this card, and the card has a prior Electronics transaction in TR for 5989.27 TL; the amount 6438.44 TL is above the 4115.65 average but below the 16486.47 maximum, with no transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 3,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0378",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "AE is a Medium-risk country never used before by this card, and the amount (2528.34 TL) is about 1.9\u00D7 the card\u0027s average (1324.66 TL) though below its max (5881.39 TL), with no recent velocity, making the evidence mixed.",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0379",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Reject",
+    "Reason": "The transaction amount of 6797.99 TL far exceeds the card\u0027s historical maximum of 5558.08 TL, and Spain (ES) is a Medium-risk country never used before by this card (historical countries: IT, TR, FR).",
+    "ToolCalls": 3,
+    "Requests": 4,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0380",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Uncertain",
+    "Reason": "The 2893.23 TL Pharmacy transaction is within the card\u0027s historical range (avg 1686.27 TL, max 5201.32 TL) and the category was used before, but ES is a Medium-risk country never used by this card, with no recent velocity.",
+    "ToolCalls": 6,
+    "Requests": 3,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0381",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "TR is low risk and previously used by the card; the amount 7693.90 TL is below the card\u0027s historical max of 16486.47 TL and similar to a recent Electronics transaction in TR (6438.44 TL).",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0382",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "Amount 2375.04 TL is close to the card\u0027s average 2071.87 TL and well below the max 8487.22 TL; Entertainment category was used before. No rapid consecutive transactions (0 in last 24h), though AE is a new Medium-risk country.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0383",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "TR is low risk and previously used; the amount 4805.60 TL is below the card\u0027s historical max of 5160.33 TL and similar to past Electronics purchases such as 4774.43 TL and 5109.38 TL. There were 0 transactions in the last 24 hours, so no rapid consecutive activity.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0385",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "Amount 5958.24 TL is slightly above the historical max of 5614.71 TL but TR is a previously used low-risk country and Electronics was used before; no transactions in the last 24h.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0389",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Reject",
+    "Reason": "Amount 6340.33 TL is far above the card\u0027s average (1598.08 TL) and max (2457.33 TL), and country AE is medium risk and never used by this card before (only GB and TR used historically).",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0390",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "TR is low-risk and previously used by the card; Electronics category and TR country match historical behavior. Amount 3590.97 TL is slightly above the historical max of 3354.48 TL but not far above it, with no transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0391",
+    "GroundTruth": "Legit",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "Amount 5720.40 TL is below the card\u0027s max 10442.86 TL and close to prior TR Electronics spends of 5469.85 and 5439.41 TL; TR is low risk and previously used by the card.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0392",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Approve",
+    "Reason": "The amount 4511.08 TL is close to the card\u0027s average of 4462.77 TL and well below the max of 16486.47 TL. Spain (ES) is a previously used country with a prior Restaurant transaction of 5722.15 TL, and there were 0 transactions in the last 24 hours.",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  },
+  {
+    "TransactionId": "T0394",
+    "GroundTruth": "Fraud",
+    "IsAmbiguous": true,
+    "Verdict": "Reject",
+    "Reason": "The transaction amount 3737.44 TL far exceeds the card\u0027s historical max of 2405.41 TL and average of 1251.38 TL, and Greece (GR) is a Medium risk country never used by this card before (countries used: ID, RU, TR).",
+    "ToolCalls": 3,
+    "Requests": 2,
+    "Error": null
+  }
+]

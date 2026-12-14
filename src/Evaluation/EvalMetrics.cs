@@ -50,10 +50,11 @@ public static class EvalMetrics
         sb.AppendLine("## Yöntem\n");
         sb.AppendLine("Kural motorunun \"Review\" dediği işlemler ajana verilir (GroundTruth ve IsAmbiguous ajana gönderilmez; sadece skorlamada kullanılır). " +
                       "Doğruluk, precision ve recall yalnızca kesin karar verilen (Approve/Reject) vakalar üzerinden hesaplanır; Reject = Fraud tahmini, Approve = Legit tahmini. " +
-                      "Uncertain (insana yükseltme) doğruluğa sayılmaz, ayrıca raporlanır. API hatası alan vakalar metriklerin dışında tutulur ve hata sayısı olarak gösterilir.\n");
+                      "Uncertain (insana yükseltme) doğruluğa sayılmaz, ayrıca raporlanır. API hatası alan vakalar metriklerin dışında tutulur ve hata sayısı olarak gösterilir. " +
+                      "Not: İlk çalıştırma (run 1) yanlışlıkla eşzamanlı süreçlerle bozuldu (vakalar iki kez sorgulandı, istek sayıları şişti). Bu yüzden nihai sonuçlar tek süreçli temiz çalıştırmadandır; run 1 (data/eval_results_run1_concurrent.json) yalnızca karar kararlılığı karşılaştırması için tutuldu.\n");
 
         sb.AppendLine("## Ana sonuçlar\n");
-        sb.AppendLine(Table(new[] { "Küme", "Vaka", "Hata", "Doğruluk", "Precision (Fraud)", "Recall (Fraud)", "Uncertain oranı", "Ort. araç çağrısı", "Ort. istek*" },
+        sb.AppendLine(Table(new[] { "Küme", "Vaka", "Hata", "Doğruluk", "Precision (Fraud)", "Recall (Fraud)", "Uncertain oranı", "Ort. araç çağrısı", "Ort. istek" },
             new[] { ("Tüm Review", main), ("Sadece Ambiguous", amb) }.Select(x =>
             {
                 var s = Compute(x.Item2);
@@ -61,12 +62,24 @@ public static class EvalMetrics
                 return new[] { x.Item1, s.N.ToString(), s.Errors.ToString(), Pct(s.Correct, s.Decided), Pct(s.Tp, s.Tp + s.Fp),
                                Pct(s.Tp, s.Tp + s.Fn), Pct(s.Uncertain, valid), $"{s.AvgTools:F2}", $"{s.AvgRequests:F2}" };
             })));
-        sb.AppendLine("\\* İstek sayıları şişmiştir (bkz. Sınırlamalar); tek süreçle ölçülen temiz vakalarda ortalama yaklaşık 2 istektir (araç turu + cevap turu).\n");
+        sb.AppendLine($"Toplam istek (vaka başına ayrı ölçüldü): {main.Sum(r => r.Requests)}\n");
 
         sb.AppendLine("## Baseline karşılaştırması (tüm Review vakaları)\n");
         sb.AppendLine(Comparison(main));
         sb.AppendLine("## Ambiguous alt kümesi\n");
         sb.AppendLine(Comparison(amb));
+
+        // Karar kararlılığı: temiz çalıştırma ile run 1 karşılaştırması
+        var run1Path = Path.Combine(Settings.FindRoot(), "data", "eval_results_run1_concurrent.json");
+        if (File.Exists(run1Path))
+        {
+            var run1 = EvalRunner.Load(run1Path).ToDictionary(r => r.TransactionId);
+            var changed = main.Where(r => run1.TryGetValue(r.TransactionId, out var o) && o.Verdict != r.Verdict).ToList();
+            sb.AppendLine("## Karar kararlılığı (run 1 ile karşılaştırma)\n");
+            sb.AppendLine($"Aynı vakalarda iki çalıştırmanın kararı {Pct(main.Count - changed.Count, main.Count)} uyuştu (sıcaklık 0 olsa da model tam deterministik değildir).\n");
+            sb.AppendLine(Table(new[] { "Vaka", "Run 1", "Temiz çalıştırma", "Gerçek" },
+                changed.Select(r => new[] { r.TransactionId, run1[r.TransactionId].Verdict, r.Verdict, r.GroundTruth.ToString() })));
+        }
 
         // Uçtan uca: Approve/Reject kural motorundan, Review ise ajan kararından
         sb.AppendLine("## Uçtan uca (tüm işlemler)\n");
@@ -107,7 +120,6 @@ public static class EvalMetrics
         sb.AppendLine("- Kural motorundan Approve'a kaçan Fraud yoktur (kuralların kapsamı sınırlı olduğu için bu veri setinde her Fraud en az bir kural tetikliyor); bu nedenle ajanın kural motorunun kaçırdığı sahteciliği yakalama yeteneği ölçülmemiştir.");
         sb.AppendLine("- Ülke risk tablosu uydurmadır, gerçek bir risk değerlendirmesi değildir.");
         sb.AppendLine("- Uncertain oranı yüksektir ve ajanın sahtecilik recall'ü Baseline A'nın (hepsini Reject: %100) altındadır; bu sonuç dürüstçe raporlanır. Doğruluk yalnızca kesin karar verilen vakalar üzerinden hesaplandığı için Uncertain'lar bu rakama yansımaz.");
-        sb.AppendLine("- Ana değerlendirme sırasında bir işletim hatası yüzünden iki değerlendirme süreci kısa süre eşzamanlı çalıştı: 94 vaka iki kez sorgulandı, paylaşılan sayaç yüzünden vaka başına istek sayıları şişti ve cache'te her vaka için son yazılan kayıt kaldı. Bu 94 vakanın 6'sında iki çalıştırmanın kararı farklıydı (hepsi kesin karar ile Uncertain arasında), yani sıcaklık 0 olsa da model tamamen deterministik değildir.");
         sb.AppendLine("- Tek model denendi; sonuçlar başka modeller için genellenemez.");
         sb.AppendLine($"- Örneklem küçüktür ({EvalRunner.ReviewCases(all).Count} Review vakası); yüzdeler geniş güven aralıklarına sahiptir.");
 
