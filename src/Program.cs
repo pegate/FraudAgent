@@ -5,7 +5,7 @@ while (true)
 {
     Console.WriteLine();
     Console.WriteLine("=== FraudAgent ===");
-    Console.WriteLine("1) Analyze a transaction (coming soon)");
+    Console.WriteLine("1) Analyze a transaction");
     Console.WriteLine("2) Run evaluation (coming soon)");
     Console.WriteLine("3) Generate synthetic data");
     Console.WriteLine("4) Run rule engine on dataset");
@@ -25,7 +25,7 @@ while (true)
     switch (choice)
     {
         case "1":
-            Console.WriteLine("Transaction analysis is not implemented yet.");
+            await AnalyzeAsync();
             break;
         case "2":
             Console.WriteLine("Evaluation is not implemented yet.");
@@ -48,7 +48,7 @@ while (true)
 // Sentetik veriyi üretip data/transactions.json dosyasına yazar ve özet basar
 static void GenerateData()
 {
-    var path = Path.Combine(FindRoot(), "data", "transactions.json");
+    var path = Path.Combine(Settings.FindRoot(), "data", "transactions.json");
     var transactions = DataGenerator.Generate();
     TransactionStore.Save(transactions, path);
 
@@ -60,20 +60,10 @@ static void GenerateData()
     Console.WriteLine($"Cards: {transactions.Select(t => t.CardId).Distinct().Count()}");
 }
 
-// Çalışma klasöründen bağımsız olarak proje kökünü bulur:
-// derleme çıktısından yukarı doğru çıkıp src/FraudAgent.csproj içeren klasörü arar
-static string FindRoot()
-{
-    var dir = new DirectoryInfo(AppContext.BaseDirectory);
-    while (dir != null && !File.Exists(Path.Combine(dir.FullName, "src", "FraudAgent.csproj")))
-        dir = dir.Parent;
-    return dir?.FullName ?? throw new DirectoryNotFoundException("Project root not found.");
-}
-
 // Kural motorunu tüm veri setine uygular; gruplara göre karar tablosunu ve kural sayılarını basar
 static void RunRules()
 {
-    var transactions = TransactionStore.Load(Path.Combine(FindRoot(), "data", "transactions.json"));
+    var transactions = TransactionStore.Load(Path.Combine(Settings.FindRoot(), "data", "transactions.json"));
     var engine = new RuleEngine(transactions);
     var results = transactions.Select(t => (Tx: t, Result: engine.Evaluate(t))).ToList();
 
@@ -102,7 +92,7 @@ static void RunRules()
 // Seçilen işlem için üç tool'u çalıştırıp çıktılarını JSON olarak yazdırır
 static void ShowTools()
 {
-    var transactions = TransactionStore.Load(Path.Combine(FindRoot(), "data", "transactions.json"));
+    var transactions = TransactionStore.Load(Path.Combine(Settings.FindRoot(), "data", "transactions.json"));
     Console.Write("Transaction Id (e.g. T0001): ");
     var id = Console.ReadLine()?.Trim();
     var tx = transactions.FirstOrDefault(t => t.Id.Equals(id, StringComparison.OrdinalIgnoreCase));
@@ -114,4 +104,35 @@ static void ShowTools()
     Console.WriteLine("GetCardHistory(10):\n" + System.Text.Json.JsonSerializer.Serialize(tools.GetCardHistory(), json));
     Console.WriteLine("GetCardStatistics():\n" + System.Text.Json.JsonSerializer.Serialize(tools.GetCardStatistics(), json));
     Console.WriteLine($"GetCountryRisk(\"{tx.Country}\"):\n" + System.Text.Json.JsonSerializer.Serialize(tools.GetCountryRisk(tx.Country), json));
+}
+
+// Bir işlemi kural motoruyla değerlendirir; sonuç Review ise agent ile inceler
+static async Task AnalyzeAsync()
+{
+    var transactions = TransactionStore.Load(Path.Combine(Settings.FindRoot(), "data", "transactions.json"));
+    Console.Write("Transaction Id (e.g. T0001): ");
+    var id = Console.ReadLine()?.Trim();
+    var tx = transactions.FirstOrDefault(t => t.Id.Equals(id, StringComparison.OrdinalIgnoreCase));
+    if (tx is null) { Console.WriteLine("Transaction not found."); return; }
+
+    var rules = new RuleEngine(transactions).Evaluate(tx);
+    Console.WriteLine($"{tx.Id}: card {tx.CardId}, {tx.Amount} TL, {tx.Country}, {tx.MerchantCategory}, {tx.Timestamp:yyyy-MM-dd HH:mm}");
+    Console.WriteLine($"Rule engine: {rules.Decision} [{string.Join(", ", rules.TriggeredRules)}]");
+    if (rules.Decision != Decision.Review) { Console.WriteLine("Decided by rules, agent not needed."); return; }
+
+    var settings = Settings.Load();
+    if (settings is null) return;
+    try
+    {
+        var agent = new FraudAgent(settings);
+        int before = agent.RequestCount;
+        var verdict = await agent.InvestigateAsync(tx, rules, new FraudTools(transactions, tx));
+        Console.WriteLine($"Verdict: {verdict.Verdict}");
+        Console.WriteLine($"Reason: {verdict.Reason}");
+        Console.WriteLine($"Tool calls: {verdict.ToolCallCount}, API requests used: {agent.RequestCount - before}");
+    }
+    catch (DailyLimitReachedException ex)
+    {
+        Console.WriteLine(ex.Message);
+    }
 }

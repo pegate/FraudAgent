@@ -5,3 +5,6 @@ obj/
 # Gizli anahtarlar ve kullanıcı ayarları
 .env
 *.user
+
+# Günlük API istek sayacı
+data/api_usage.json

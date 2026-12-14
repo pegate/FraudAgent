@@ -1,3 +1,5 @@
+using System.ComponentModel;
+
 // Agent'ın kullanacağı salt-okunur araçlar: kart geçmişi, kart istatistikleri ve ülke riski.
 // Her inceleme için yeni bir nesne yaratılır.
 
@@ -22,12 +24,14 @@ public class FraudTools
     }
 
     // Kartın önceki işlemlerinden en yeni maxItems tanesi (1-20 arasına çekilir)
-    public List<HistoryItem> GetCardHistory(int maxItems = 10) =>
+    [Description("Returns the card's most recent previous transactions (newest first).")]
+    public List<HistoryItem> GetCardHistory([Description("How many transactions to return (1-20, default 10).")] int maxItems = 10) =>
         previous.Take(Math.Clamp(maxItems, 1, 20))
                 .Select(t => new HistoryItem(t.Id, t.Amount, t.Country, t.MerchantCategory, t.Timestamp))
                 .ToList();
 
     // Önceki işlemlerin özeti; geçmiş yoksa sıfır değerler döner
+    [Description("Returns summary statistics of the card's previous transactions: count, average and max amount, countries used, transactions in the last 24 hours.")]
     public CardStats GetCardStatistics() => new(
         previous.Count,
         previous.Count == 0 ? 0 : Math.Round(previous.Average(t => t.Amount), 2),
@@ -36,7 +40,8 @@ public class FraudTools
         previous.Count(t => t.Timestamp >= currentTx.Timestamp.AddHours(-24)));
 
     // Tool hatalarında exception fırlatılmaz; LLM hatayı görüp düzeltebilsin diye Error alanı doldurulur
-    public CountryRiskResult GetCountryRisk(string? country)
+    [Description("Returns the risk level (Low/Medium/High) of a country and whether this card used it before.")]
+    public CountryRiskResult GetCountryRisk([Description("Two-letter country code, e.g. TR.")] string? country)
     {
         if (string.IsNullOrWhiteSpace(country))
             return new CountryRiskResult(null, null, false, "country is required (two-letter code, e.g. \"TR\").");
