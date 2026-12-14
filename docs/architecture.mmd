@@ -1,0 +1,18 @@
+flowchart TD
+    T["Transaction"] --> R{"Rule engine<br/>(country, amount, burst)"}
+    R -->|"no rule triggered"| A["Approve"]
+    R -->|"high-risk country + high amount or burst"| X["Reject"]
+    R -->|"any other trigger"| V["Review"]
+    V --> AG["LLM agent<br/>(tool-calling loop)"]
+    AG <-->|"tool calls / results"| TL["Read-only tools<br/>GetCardHistory<br/>GetCardStatistics<br/>GetCountryRisk"]
+    AG --> J["Verdict JSON<br/>Approve / Reject / Uncertain<br/>(Uncertain goes to a human)"]
+
+    subgraph G["Guardrails"]
+        direction TB
+        G1["Max 6 tool turns"]
+        G2["Read-only tools, past data only"]
+        G3["JSON schema validation"]
+        G4["Retry on 429 / 5xx"]
+        G5["Daily request counter"]
+    end
+    AG -.-> G
