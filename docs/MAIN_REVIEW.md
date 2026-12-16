@@ -1,0 +1,7 @@
+# Main-study evidence-grounding review
+
+Run `python research/analysis.py STUDY_ID` to regenerate `reports/STUDY_ID/grounding-template.csv` from saved final decisions and actual tool receipts. Keep human annotations in a separate copy; report regeneration replaces the template. The template samples each observed verdict within each prompt and repetition by the fixed `review/` transaction-ID hash. Missing verdict groups remain unrepresented and should be reported as such.
+
+For each row, read the transaction and saved tool evidence, then split the final explanation into factual claims. Record supported claims, unsupported claims and contradictions in their separate columns. Check whether currency symbols or currency names misstate TL amounts; enter `yes`, `no` or `unclear` in `currency_error`. The automatic `currency_symbols_to_check` and `numeric_claims_to_check` fields are screening aids, not human conclusions. A matched number alone does not establish that the claim is supported. Treat country-risk labels as synthetic evidence. Check all-history claims against statistics rather than a limited history list.
+
+Enter one of `supported`, `mixed`, `unsupported`, `contradicted` or `insufficient evidence` in `reviewer_decision`, with notes explaining disputed cases. Leave all reviewer fields blank until a person completes the review. A second reader should resolve disputed judgments independently. Summarize a completed copy with `python research/review.py TEMPLATE COMPLETED_COPY`; it rejects altered evidence and explanations.

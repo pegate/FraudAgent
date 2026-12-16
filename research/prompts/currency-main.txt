@@ -1,0 +1,1 @@
+All transaction amounts and tool-reported amounts are denominated in Turkish lira (TL). Express monetary amounts as TL or Turkish lira. Do not use dollar signs or describe these amounts as US dollars. Do not convert currencies.

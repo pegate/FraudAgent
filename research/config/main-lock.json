@@ -1,0 +1,17 @@
+{
+  "study": "main_1ebf35ae0463d4c97bf259c4dc676195c1d2897d",
+  "protocol": "MAIN_STUDY_PROTOCOL.md",
+  "protocolSha256": "1ebf35ae0463d4c97bf259c4dc676195c1d2897d17999ed97700c75f9308bf89",
+  "confirmationIdentity": "f2c720174e5874d46089f9c9f3b733ba970e37135f942ca8a3239700eb4af4fa",
+  "selection": "SE421-main-selection-v1/",
+  "excludedCases": [
+    "h101ab0a4d870",
+    "h16ff1fda8af5",
+    "h46da1eb3f92f",
+    "h49b6c4c72019",
+    "h644883e8ac22",
+    "h898a42cee953",
+    "hf57ab1950a82",
+    "hfc406d16f03e"
+  ]
+}

@@ -6,6 +6,7 @@ from collections import Counter
 from pathlib import Path
 
 FIELDS = ("supported_claims", "unsupported_claims", "contradictions", "reviewer_decision", "reviewer_notes")
+REVIEWER_FIELDS = set(FIELDS) | {"currency_error"}
 DECISIONS = {"supported", "mixed", "unsupported", "contradicted", "insufficient evidence"}
 
 
@@ -29,8 +30,11 @@ def summarize(template, completed):
         raise ValueError("Worksheet sample differs from template")
     decisions = Counter()
     for key, row in reviewed.items():
-        if any(row[k] != v for k,v in original[key].items() if k not in FIELDS):
+        if any(row[k] != v for k,v in original[key].items() if k not in REVIEWER_FIELDS):
             raise ValueError("Evidence or explanation differs from exported sample")
+        currency = row.get("currency_error", "").strip().lower()
+        if currency and currency not in {"yes", "no", "unclear"}:
+            raise ValueError("Unknown currency-error assessment")
         decision = row["reviewer_decision"].strip().lower()
         if decision and decision not in DECISIONS:
             raise ValueError("Unknown reviewer decision")

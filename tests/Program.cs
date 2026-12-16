@@ -15,9 +15,20 @@ void Throws<T>(Action action,string name) where T:Exception
     throw new Exception("Expected "+typeof(T).Name+": "+name);
 }
 var library=Prompt.Load();
-Check(library.Count==7 && library.Values.Select(p=>p.Hash).Distinct().Count()==7,"unique prompt identities");
+Check(library.Count==14 && library.Values.Select(p=>p.Hash).Distinct().Count()==14,"unique prompt identities");
 Check(library["P0"].Text==SystemPrompt.Text && Files.Digest(SystemPrompt.Text)=="c4b358bac920ad9fe11dd4c5674b8c8d1da3f93001fed0cc8bd351cb43474d4c","immutable compiled reference");
 Check(library["P3"].Text.StartsWith(library["P2"].Text+"\n\n") && library["P4"].Text.StartsWith(library["P2"].Text+"\n\n"),"common controlled core");
+var currency=File.ReadAllText(Files.At("research","prompts","currency-main.txt"));
+Check(Enumerable.Range(0,7).All(i=>library[$"M{i}"].Text.EndsWith(currency,StringComparison.Ordinal)),"identical main-study currency context");
+Check(library["M3"].Text.Contains("Current 2900 TL in Nigeria") && !library["M3"].Text.Contains("9400 TL"),"new few-shot example version");
+var exampleTime=new DateTime(2026,1,20,12,0,0);
+Transaction Example(string id,decimal amount,string country,int daysAgo=0)=>new(){Id=id,CardId="example-card",Amount=amount,Country=country,MerchantCategory="Grocery",Timestamp=exampleTime.AddDays(-daysAgo)};
+var examples=new[]{
+    new[]{Example("approve",715,"ES"),Example("a1",699,"ES",2),Example("a2",738,"ES",4)},
+    new[]{Example("reject",2900,"NG")}.Concat(Enumerable.Range(1,12).Select(i=>Example("r"+i,810,"TR",i))).ToArray(),
+    new[]{Example("uncertain",2300,"ES"),Example("u1",950,"TR",2)}
+};
+Check(examples.All(sample=>Dataset.Rules(sample.ToList(),sample[0]).Decision==Decision.Review),"all main few-shot examples are Review-eligible");
 Dataset.Prepare();
 var dev=Dataset.Load("development");
 var held=Dataset.Load("heldout");

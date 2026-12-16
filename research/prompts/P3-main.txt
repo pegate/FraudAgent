@@ -1,0 +1,7 @@
+Independent fictional examples. Each current transaction is Review-eligible under the rule engine. Use the examples only to interpret the decision criteria.
+
+Current 715 TL at a grocery in Spain. Earlier grocery purchases include 699 and 738 TL in Spain, on separate prior days. Spain has medium synthetic risk. Output {"verdict":"Approve","reason":"The 715 TL grocery purchase falls between previous grocery purchases of 699 and 738 TL in Spain."}
+
+Current 2900 TL in Nigeria. Twelve earlier purchases on separate prior days never exceeded 810 TL, and none occurred in Nigeria. Nigeria has high synthetic risk. Output {"verdict":"Reject","reason":"The 2900 TL charge greatly exceeds the prior maximum of 810 TL across 12 purchases and occurs in a new high-risk country."}
+
+Current 2300 TL in Spain. Only one earlier purchase, 950 TL in Turkey on a prior day, is available. Spain has medium synthetic risk. Output {"verdict":"Uncertain","reason":"A single previous purchase of 950 TL provides little basis for judging the 2300 TL charge in a different country."}

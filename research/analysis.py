@@ -175,7 +175,9 @@ def worksheet(rows, ctx):
         chosen.append(dict(transaction_id=r["id"], prompt=r["condition"], version=r["version"], repetition=r["rep"],
                            evidence_source=r["evidence_source"], available_evidence=json.dumps(material),
                            explanation=r["reason"], numeric_claims_to_check=" | ".join(flags),
-                           supported_claims="", unsupported_claims="", contradictions="", reviewer_decision="", reviewer_notes=""))
+                           currency_symbols_to_check=" | ".join(sorted(set(re.findall(r"[$€£¥]", r["reason"])))),
+                           currency_error="", supported_claims="", unsupported_claims="", contradictions="",
+                           reviewer_decision="", reviewer_notes=""))
     return chosen
 
 
@@ -212,7 +214,7 @@ def export(name, plot=True, replay_id=None):
         ctx = contexts(manifest["design"]["dataset"])
         rows = live(name, manifest, raw)
         expected = len(manifest["cases"]) * len(manifest["conditions"]) * manifest["design"]["repetitions"]
-        status = "Development pilot" if manifest["design"]["dataset"] == "development" else "Held-out feasibility study"
+        status = "Development pilot" if manifest["design"]["dataset"] == "development" else "Main held-out study" if name.startswith("main_") else "Held-out feasibility study"
         status += " (complete)" if len(rows) == expected and all(r["verdict"] or r["failure"] in ("invalid-json", "invalid-schema", "tool-error", "tool-round-limit", "incomplete-response", "unknown-tool") for r in rows) else " (preliminary)"
     groups = defaultdict(list)
     subsets = defaultdict(list)
@@ -225,7 +227,8 @@ def export(name, plot=True, replay_id=None):
     pairs = {}
     for key, group in sorted(groups.items()):
         p, rep = key.split()
-        reference = {"P1":"P2", "P2":"P0", "P3":"P2", "P4":"P2", "P5":"P2", "P6":"P4"}.get(p)
+        reference = {"P1":"P2", "P2":"P0", "P3":"P2", "P4":"P2", "P5":"P2", "P6":"P4",
+                     "M1":"M2", "M2":"M0", "M3":"M2", "M4":"M2", "M5":"M2", "M6":"M4"}.get(p)
         if reference and (ref := groups.get(reference + " " + rep)):
             pairs[key + " minus " + reference + " " + rep] = paired(group, ref, ctx)
         if rep != "r1" and (first := groups.get(p + " r1")):
@@ -243,7 +246,7 @@ def export(name, plot=True, replay_id=None):
                                          "truth","ambiguous","verdict","reason","json_valid","schema_valid","failure","requests","tools","duration_ms"])
     sheet = worksheet(rows, ctx)
     fields = ["transaction_id","prompt","version","repetition","evidence_source","available_evidence","explanation","numeric_claims_to_check",
-              "supported_claims","unsupported_claims","contradictions","reviewer_decision","reviewer_notes"]
+              "currency_symbols_to_check","currency_error","supported_claims","unsupported_claims","contradictions","reviewer_decision","reviewer_notes"]
     # Regeneration preserves completed human assessments in a separate working copy.
     csv_write(path / "grounding-template.csv", sheet, fields)
     flat = [dict(condition=k, metric=m, **v) for k,s in summaries.items() for m,v in s["metrics"].items()]
