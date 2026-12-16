@@ -11,6 +11,6 @@
 | 7 Analysis | Recount baseline, score available live observations, compare matched cases and manually audit selected reasons | reports, docs/SE421_COMPARISON.md | Complete automated analysis; human review pending |
 | 8 Demo and final validation | Replay a saved case, regenerate reports and figures, build and recheck history and Git | docs/PRESENTATION.md, README.md, PROGRESS.md | PDF and reports regenerated; team delivery pending |
 | 9 Main study design | Exclude feasibility cases, select 100 Review IDs without labels, revise currency and examples, freeze a separate protocol | MAIN_STUDY_PROTOCOL.md, research/config/main-lock.json, research/frozen/main_*.json | Frozen and offline-tested |
-| 10 Main study execution | Run 1,400 slots with one quota-aware worker and durable logs | research/coordinator.py, research/runs/main_*, reports/main_* | Ready for authorized live start; human review pending |
+| 10 Main study execution | Run 1,400 slots with one quota-aware worker and durable logs | research/coordinator.py, research/runs/main_*, reports/main_* | Running autonomously; human review pending |
 
 A study reaches execution completion when every planned slot has a terminal result. Confirmatory findings require matched cases. New prompt text, code or dataset identity requires a new frozen experiment. Later days can continue the same identity using the same run command.
