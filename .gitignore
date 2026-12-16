@@ -13,5 +13,7 @@ data/api_usage.json
 data/api_usage.json.lock
 research/views/
 research/runs/*.lock
+research/runs/main-coordinator-status.json
+research/runs/main-coordinator.log
 __pycache__/
 *.tmp
