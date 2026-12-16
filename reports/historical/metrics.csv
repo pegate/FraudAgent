@@ -1,0 +1,15 @@
+condition,metric,n,d,value
+P0 r1,selective_accuracy,47,67,0.7014925373134329
+P0 r1,coverage,67,104,0.6442307692307693
+P0 r1,uncertain_rate,37,104,0.3557692307692308
+P0 r1,fraud_precision,22,29,0.7586206896551724
+P0 r1,decided_fraud_recall,22,35,0.6285714285714286
+P0 r1,fraud_detection,22,63,0.3492063492063492
+P0 r1,false_approval,13,63,0.20634920634920634
+P0 r1,false_rejection,7,41,0.17073170731707318
+P0 r1,f1_decided,44,64,0.6875
+P0 r1,operational_failure,0,104,0.0
+P0 r1,requests_per_case,212,104,2.0384615384615383
+P0 r1,tools_per_case,324,104,3.1153846153846154
+P0 r1,json_valid,0,0,
+P0 r1,schema_valid,0,0,

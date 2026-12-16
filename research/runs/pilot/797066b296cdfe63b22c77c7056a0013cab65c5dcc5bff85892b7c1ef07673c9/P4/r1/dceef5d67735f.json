@@ -1,0 +1,131 @@
+{
+  "identity": "797066b296cdfe63b22c77c7056a0013cab65c5dcc5bff85892b7c1ef07673c9",
+  "slot": {
+    "id": "dceef5d67735f",
+    "prompt": "P4",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "P4",
+    "version": "1.0",
+    "hash": "e51e84237e4a23bfaf29edecd53fe11ceb18d956010a58fbe5cbed557d36c1c0"
+  },
+  "input": {
+    "id": "dceef5d67735f",
+    "cardId": "d66c5322bd4a2",
+    "amount": 2693.67,
+    "country": "IT",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-08T19:21:00",
+    "triggeredRules": [
+      "MediumRiskCountry"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "IT is a previously used country for this card (Medium risk, usedByCardBefore: true) and Travel matches the most recent transaction earlier today (IT, Travel, 2180.18 at 09:21). Although 2693.67 exceeds the prior max of 2180.18, the country/category pattern is familiar and no other fraud indicators are present.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 8,
+          "averageAmount": 1788.56,
+          "maxAmount": 2180.18,
+          "countries": [
+            "IT",
+            "TR"
+          ],
+          "transactionsLast24h": 1
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "d5e66ef13cfb2",
+            "amount": 2180.18,
+            "country": "IT",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-11-08T09:21:00"
+          },
+          {
+            "id": "d4789ff34b532",
+            "amount": 1635.64,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-11-04T16:44:00"
+          },
+          {
+            "id": "d67a0802abbde",
+            "amount": 1239.75,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-24T21:56:00"
+          },
+          {
+            "id": "d9cc2f0307fb8",
+            "amount": 2017.36,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-23T19:37:00"
+          },
+          {
+            "id": "d80c2f7dae941",
+            "amount": 2091.78,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-23T14:52:00"
+          },
+          {
+            "id": "daee75a20a56c",
+            "amount": 1798.59,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-19T13:05:00"
+          },
+          {
+            "id": "da69c52ab634c",
+            "amount": 1909.16,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-16T15:53:00"
+          },
+          {
+            "id": "d77c5b0a9ec08",
+            "amount": 1436.00,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-08T21:26:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "IT",
+          "risk": "Medium",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 15840
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

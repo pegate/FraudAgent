@@ -1,5 +1,13 @@
 # FraudAgent
 
+## SE421 prompt engineering study
+
+**Prompt-Engineered Fraud Investigation Assistant: Designing and Evaluating Prompts for Reviewing Suspicious Card Transactions** extends the SE423 application with seven versioned prompts, matched synthetic cases, independent development and held-out populations, strict JSON validation and repeatable experiment reports.
+
+Start with the [research commands](docs/SE421_USAGE.md), [current findings](docs/SE421_COMPARISON.md), [progress record](PROGRESS.md) and [seven-minute presentation](docs/PRESENTATION.md). The [protocol](EXPERIMENT_PROTOCOL.md) defines metrics, controls and limitations. The [prompt design](docs/PROMPT_DESIGN.md) identifies the five-step framework and the shared comparison core.
+
+Run the offline demonstration with dotnet run --project src -- demo T0018. Run the automated checks with dotnet run --project tests and python -m unittest discover -s tests -v. The original SE423 application and historical findings are documented below.
+
 ## Overview
 
 FraudAgent is a small .NET 10 console application that investigates suspicious card transactions. A rule-based engine makes the first decision on synthetic transaction data; only the transactions it flags as "Review" are handed to an LLM agent. The agent calls read-only tools to look at the card's past behaviour and returns a verdict (`Approve`, `Reject` or `Uncertain`) with a short reason. The project includes an evaluation that compares the agent with rule-only baselines. It was built as a school project and kept deliberately simple: no extra layers, no interfaces, and only two NuGet packages (`Microsoft.Extensions.AI` and `Microsoft.Extensions.AI.OpenAI`).

@@ -1,0 +1,79 @@
+{
+  "design": {
+    "id": "confirmation",
+    "dataset": "heldout",
+    "prompts": [
+      "P2",
+      "P3",
+      "P4",
+      "P0",
+      "P5",
+      "P6",
+      "P1"
+    ],
+    "cases": 8,
+    "repetitions": 2,
+    "caseIds": null
+  },
+  "conditions": [
+    {
+      "id": "P2",
+      "version": "1.0",
+      "hash": "5b2d6f2af8c902a37167a21b53155b42bcf12f3ca8cfabc87710dba002662c51"
+    },
+    {
+      "id": "P3",
+      "version": "1.0",
+      "hash": "9115b453ac6999c29f09ecf1386c89da6296c29b1ef90d2efb1f69655f714481"
+    },
+    {
+      "id": "P4",
+      "version": "1.0",
+      "hash": "e51e84237e4a23bfaf29edecd53fe11ceb18d956010a58fbe5cbed557d36c1c0"
+    },
+    {
+      "id": "P0",
+      "version": "1.0",
+      "hash": "c4b358bac920ad9fe11dd4c5674b8c8d1da3f93001fed0cc8bd351cb43474d4c"
+    },
+    {
+      "id": "P5",
+      "version": "1.0",
+      "hash": "4c031387fd8395e55aca96d048fba69994d266948673924d0a0898497d7d84fe"
+    },
+    {
+      "id": "P6",
+      "version": "1.0",
+      "hash": "504a64146dd5dc3161077e9b3a7cd681cfeb2955463c07db657fd6f345f69f7a"
+    },
+    {
+      "id": "P1",
+      "version": "1.0",
+      "hash": "70a049ab53d87f1dce66cd8afb3465dc9012eb7dc6e13035a0f7c199be26b19a"
+    }
+  ],
+  "cases": [
+    "h898a42cee953",
+    "h16ff1fda8af5",
+    "h49b6c4c72019",
+    "h46da1eb3f92f",
+    "h644883e8ac22",
+    "hfc406d16f03e",
+    "hf57ab1950a82",
+    "h101ab0a4d870"
+  ],
+  "datasetHash": "4710462a28a534dca086596f8b55aff95ab036ed5109e13469374fa46093913a",
+  "codeHash": "35910fe9e769e4840eec679f60d613829d924677b049a612cc1316307c8b847c",
+  "protocolHash": "20b5132604b22e90920e411859b2110285387cdb0df606637365e82c30dbc5bc",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "endpoint": "https://integrate.api.nvidia.com/v1",
+  "temperature": 0,
+  "toolRounds": 6,
+  "tools": [
+    "GetCardHistory",
+    "GetCardStatistics",
+    "GetCountryRisk"
+  ],
+  "runtime": "10.0.10",
+  "dailyCap": 750
+}

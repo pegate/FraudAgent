@@ -11,6 +11,7 @@ import re
 import statistics
 import subprocess
 from collections import Counter, defaultdict
+from decimal import Decimal
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -96,7 +97,10 @@ def live(name, manifest, raw):
         if path.exists():
             r = read(path)
             if (r["identity"] != identity or r["condition"] != conditions[key] or
-                    r["slot"] != {"id": tx, "prompt": key, "repetition": rep} or r["truth"] != truth):
+                    r["slot"] != {"id": tx, "prompt": key, "repetition": rep} or
+                    r["truth"] != truth or r["ambiguous"] != ambiguous or r["input"]["id"] != tx
+                    or r["requests"] != sum(a["requests"] for a in r["attempts"])
+                    or r["attempts"][-1]["state"] != "finished"):
                 raise ValueError("Checkpoint identity mismatch")
             attempts, outcome = r["attempts"], r["outcome"]
         else:
@@ -134,6 +138,25 @@ def paired(a, b, ctx):
                 correctness_difference=rate(sum(map(sum, values)), len(pairs)), cards=len(values), cluster_interval=interval)
 
 
+def numeric_flags(text, material):
+    # Decimal equality handles 3753.90 versus JSON's 3753.9. The regex also accepts
+    # thousands separators in prose. Ratios and derived quantities require review.
+    pattern = r"(?<![\w.])\d+(?:,\d{3})*(?:\.\d+)?(?!\w)"
+    references = {Decimal(n.replace(",", "")) for n in re.findall(pattern, json.dumps(material))}
+    return sorted({n for n in re.findall(pattern, text) if Decimal(n.replace(",", "")) not in references})
+
+
+def evidence_checks(rows, ctx):
+    reasons = [r for r in rows if r["reason"]]
+    flagged = [r["id"] for r in reasons if numeric_flags(r["reason"], {
+        "input": ctx[r["id"]]["transaction"], "tools": r["evidence"]})]
+    observed = [r for r in reasons if r["evidence_source"] == "actual terminal-attempt receipts"]
+    missing = [r["id"] for r in observed if not {"GetCardHistory", "GetCardStatistics"} <=
+               {call["tool"] for call in r["evidence"]}]
+    return {"numeric_flags": rate(len(flagged),len(reasons)), "flagged_ids": flagged,
+            "missing_required_receipts":rate(len(missing),len(observed)), "missing_receipt_ids":missing}
+
+
 def worksheet(rows, ctx):
     chosen = []
     for _, group in itertools.groupby(sorted(rows, key=lambda r: (r["condition"], r["rep"], str(r["verdict"]))),
@@ -143,8 +166,7 @@ def worksheet(rows, ctx):
             continue
         r = min(eligible, key=lambda x: digest(("review/" + x["id"]).encode()))
         material = {"input": ctx[r["id"]]["transaction"], "tools": r["evidence"]}
-        numbers = lambda s: set(re.findall(r"(?<![\w.])\d+(?:\.\d+)?(?![\w.])", s))
-        flags = sorted(numbers(r["reason"]) - numbers(json.dumps(material)))
+        flags = numeric_flags(r["reason"], material)
         chosen.append(dict(transaction_id=r["id"], prompt=r["condition"], version=r["version"], repetition=r["rep"],
                            evidence_source=r["evidence_source"], available_evidence=json.dumps(material),
                            explanation=r["reason"], numeric_claims_to_check=" | ".join(flags),
@@ -194,12 +216,13 @@ def export(name, plot=True, replay_id=None):
         groups[key].append(r)
         for label in subgroups(r, ctx[r["id"]]):
             subsets[key + " / " + label].append(r)
-    summaries = {key: metrics(v) for key, v in sorted(groups.items())}
+    summaries = {key: {**metrics(v), "evidence_checks":evidence_checks(v,ctx)} for key, v in sorted(groups.items())}
     pairs = {}
     for key, group in sorted(groups.items()):
         p, rep = key.split()
-        if p in ("P3", "P4") and (ref := groups.get("P2 " + rep)):
-            pairs[key + " minus P2 " + rep] = paired(group, ref, ctx)
+        reference = {"P1":"P2", "P2":"P0", "P3":"P2", "P4":"P2", "P5":"P2", "P6":"P4"}.get(p)
+        if reference and (ref := groups.get(reference + " " + rep)):
+            pairs[key + " minus " + reference + " " + rep] = paired(group, ref, ctx)
         if rep != "r1" and (first := groups.get(p + " r1")):
             pairs[key + " vs " + p + " r1"] = paired(group, first, ctx)
     if archived:
@@ -229,24 +252,19 @@ def export(name, plot=True, replay_id=None):
         lines += ["", f"- {k}. Agreement {p['agreement']['n']}/{p['agreement']['d']}. Cards {p['cards']}. Correctness difference {p['correctness_difference']['value']}. Exploratory interval {p['cluster_interval']}."]
     if not pairs:
         lines += ["", "No matched comparison is available."]
+    lines += ["", "## Grounding checks", "",
+              "| Condition | Explanations with unmatched numbers | Missing history or statistics receipt |",
+              "|---|---:|---:|"]
+    for k,s in summaries.items():
+        m=s["evidence_checks"]
+        fmt=lambda r: f"{r['n']}/{r['d']}" if r["d"] else "undefined"
+        lines.append(f"| {k} | {fmt(m['numeric_flags'])} | {fmt(m['missing_required_receipts'])} |")
+    lines += ["", "An unmatched number is a review flag. Rounded values and derived comparisons can be correct. Matching a number alone cannot establish grounding. Historical evidence was reconstructed. Human judgements are pending."]
     lines += ["", "Confusion matrices, group denominators and failures are in summary.json. Reviewers can copy grounding-template.csv before annotating it. Numerical flags require human interpretation."]
     (path / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     if plot and summaries:
-        from matplotlib import pyplot as plt
-        fig, axes = plt.subplots(2, 2, figsize=(max(8, len(groups)*0.8), 7), constrained_layout=True)
-        for ax, metric, title in zip(axes.flat, ["selective_accuracy","coverage","fraud_precision","decided_fraud_recall"],
-                                     ["Correct / decided","Decided / attempted","Rejected fraud / rejected","Rejected fraud / decided fraud"]):
-            for i,(k,s) in enumerate(summaries.items()):
-                m=s["metrics"][metric]
-                if m["value"] is not None:
-                    ax.bar(i,m["value"], color="#356780")
-                    ax.text(i,m["value"]+.02,f"{m['n']}/{m['d']}",ha="center",fontsize=8)
-            ax.set_xticks(range(len(summaries)),list(summaries),rotation=45 if len(summaries)>4 else 0)
-            ax.set_ylim(0,1.16)
-            ax.set_title(title)
-        fig.suptitle(f"{status} | {len(rows)} attempted case-runs")
-        fig.savefig(path / "decision-quality.png", dpi=160)
-        plt.close(fig)
+        from figures import draw
+        draw(path, status, summaries, pairs)
     if replay_id:
         chosen=[r for r in rows if r["id"]==replay_id]
         if not chosen:
