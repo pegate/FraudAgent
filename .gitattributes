@@ -1,3 +1,4 @@
 src/Agent/SystemPrompt.cs text eol=lf
 research/** text eol=lf
+MAIN_STUDY_PROTOCOL.md text eol=lf
 reports/**/*.png binary
