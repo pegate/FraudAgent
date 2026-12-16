@@ -1,0 +1,1 @@
+Before answering, privately work through the current evidence in steps. Assess history depth, compare behavior, weigh evidence supporting and opposing each verdict, and check the support for the final choice. Return only the required verdict and concise evidence-based reason.

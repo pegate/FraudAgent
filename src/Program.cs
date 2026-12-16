@@ -1,6 +1,8 @@
 // Uygulamanın giriş noktası: şimdilik sadece basit bir konsol menüsü gösterir.
 // Analiz ve değerlendirme özellikleri sonraki adımlarda eklenecek.
 
+if (args.Length > 0) return await Research.Commands.Run(args);
+
 while (true)
 {
     Console.WriteLine();
@@ -10,6 +12,7 @@ while (true)
     Console.WriteLine("3) Generate synthetic data");
     Console.WriteLine("4) Run rule engine on dataset");
     Console.WriteLine("5) Show tool outputs for a transaction");
+    Console.WriteLine("6) SE421 research commands");
     Console.WriteLine("0) Exit");
     Console.Write("Select: ");
 
@@ -24,6 +27,10 @@ while (true)
 
     switch (choice)
     {
+        case "6":
+            Console.WriteLine("Enter command: prompts, prepare, preflight, context SPLIT, freeze ID, run ID or demo");
+            await Research.Commands.Run((Console.ReadLine() ?? "").Split(' ', StringSplitOptions.RemoveEmptyEntries));
+            break;
         case "1":
             await AnalyzeAsync();
             break;
@@ -44,6 +51,8 @@ while (true)
             break;
     }
 }
+
+return 0;
 
 // Sentetik veriyi üretip data/transactions.json dosyasına yazar ve özet basar
 static void GenerateData()

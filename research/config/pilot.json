@@ -1,0 +1,11 @@
+{
+  "id": "pilot",
+  "dataset": "development",
+  "prompts": [
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "cases": 2,
+  "repetitions": 1
+}

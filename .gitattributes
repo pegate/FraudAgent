@@ -1,0 +1,3 @@
+src/Agent/SystemPrompt.cs text eol=lf
+research/** text eol=lf
+reports/**/*.png binary

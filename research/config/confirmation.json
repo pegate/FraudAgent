@@ -1,0 +1,15 @@
+{
+  "id": "confirmation",
+  "dataset": "heldout",
+  "prompts": [
+    "P2",
+    "P3",
+    "P4",
+    "P0",
+    "P5",
+    "P6",
+    "P1"
+  ],
+  "cases": 8,
+  "repetitions": 2
+}

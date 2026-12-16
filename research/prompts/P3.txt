@@ -1,0 +1,7 @@
+Independent fictional examples. Use each example only to interpret the decision criteria.
+
+Current 715 TL at a grocery. Previous grocery purchases include 699 and 738 TL in the same country. Output {"verdict":"Approve","reason":"The 715 TL grocery purchase falls between previous grocery purchases of 699 and 738 TL in the same country."}
+
+Current 9400 TL. Twelve earlier purchases never exceeded 810 TL. The current country has high synthetic risk and is new to this card. Output {"verdict":"Reject","reason":"The 9400 TL charge exceeds the prior maximum of 810 TL across 12 purchases and occurs in a new high-risk country."}
+
+Current 2300 TL. Only one earlier purchase, 950 TL, in a different country. Output {"verdict":"Uncertain","reason":"A single previous purchase of 950 TL provides little basis for judging the 2300 TL charge in a different country."}

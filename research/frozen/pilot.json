@@ -1,0 +1,49 @@
+{
+  "design": {
+    "id": "pilot",
+    "dataset": "development",
+    "prompts": [
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "cases": 2,
+    "repetitions": 1,
+    "caseIds": null
+  },
+  "conditions": [
+    {
+      "id": "P2",
+      "version": "1.0",
+      "hash": "5b2d6f2af8c902a37167a21b53155b42bcf12f3ca8cfabc87710dba002662c51"
+    },
+    {
+      "id": "P3",
+      "version": "1.0",
+      "hash": "9115b453ac6999c29f09ecf1386c89da6296c29b1ef90d2efb1f69655f714481"
+    },
+    {
+      "id": "P4",
+      "version": "1.0",
+      "hash": "e51e84237e4a23bfaf29edecd53fe11ceb18d956010a58fbe5cbed557d36c1c0"
+    }
+  ],
+  "cases": [
+    "dc82fc7de5b6f",
+    "dceef5d67735f"
+  ],
+  "datasetHash": "ba8b0e5c3eacd0acf2fff8ee3fb70a8968cd59efd06c25e369b9185c7b6c7c5d",
+  "codeHash": "35910fe9e769e4840eec679f60d613829d924677b049a612cc1316307c8b847c",
+  "protocolHash": "20b5132604b22e90920e411859b2110285387cdb0df606637365e82c30dbc5bc",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "endpoint": "https://integrate.api.nvidia.com/v1",
+  "temperature": 0,
+  "toolRounds": 6,
+  "tools": [
+    "GetCardHistory",
+    "GetCardStatistics",
+    "GetCountryRisk"
+  ],
+  "runtime": "10.0.10",
+  "dailyCap": 750
+}

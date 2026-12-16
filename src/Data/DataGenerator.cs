@@ -16,9 +16,9 @@ public static class DataGenerator
     static readonly DateTime End = new(2026, 12, 1);
 
     // Süre 60 gündür: ilk yarı (30-59 gün önce) geçmiş, ikinci yarı (0-29 gün önce) senaryo dönemi
-    public static List<Transaction> Generate()
+    public static List<Transaction> Generate(int seed = 42)
     {
-        var rnd = new Random(42);
+        var rnd = new Random(seed);
         var list = new List<Transaction>();
 
         var cards = Enumerable.Range(1, 30).Select(i => new Card(

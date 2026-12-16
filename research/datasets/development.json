@@ -1,0 +1,4122 @@
+[
+  {
+    "id": "decfb3530dbc1",
+    "cardId": "d7513589ed8bd",
+    "amount": 675.23,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-03T10:00:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d495585be837e",
+    "cardId": "dfc16fd9465f6",
+    "amount": 228.11,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-03T11:50:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d2778c384937d",
+    "cardId": "d3ade6a300077",
+    "amount": 420.75,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-03T17:17:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d48f11bc10ac7",
+    "cardId": "d1557c37a354c",
+    "amount": 718.15,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-03T17:30:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d1076283bed6f",
+    "cardId": "dfc16fd9465f6",
+    "amount": 137.13,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-03T18:08:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d2d7c9b7d8b4e",
+    "cardId": "d30b2f63c8cdf",
+    "amount": 1577.99,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-03T18:47:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dfa871a68388c",
+    "cardId": "d64ff1472fba6",
+    "amount": 1370.31,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-03T19:36:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d652d2108362c",
+    "cardId": "d4507b3fad02a",
+    "amount": 1059.18,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-03T19:48:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d4ec9ddbcf4cd",
+    "cardId": "d1557c37a354c",
+    "amount": 969.82,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-03T21:49:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d840d917be0d7",
+    "cardId": "da109deb5ca32",
+    "amount": 6940.66,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-04T10:34:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d995693ed113c",
+    "cardId": "dd345c41ea1cd",
+    "amount": 6171.51,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-04T17:01:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d592553fe2e09",
+    "cardId": "d7dcddd485995",
+    "amount": 260.22,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-04T18:05:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d974d3f46a375",
+    "cardId": "dfc16fd9465f6",
+    "amount": 194.55,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-05T08:39:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d4d805248a561",
+    "cardId": "dd60cc101d62c",
+    "amount": 833.82,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-05T12:11:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d8475bc126e16",
+    "cardId": "dcc80d472139d",
+    "amount": 682.58,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-05T12:19:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d9f35d4cbb327",
+    "cardId": "df61c93fb9c0c",
+    "amount": 893.47,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-05T16:55:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d18fd6e5423d1",
+    "cardId": "d30b2f63c8cdf",
+    "amount": 1456.74,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-05T19:03:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d6bcddc287e3c",
+    "cardId": "d305eedd4dee8",
+    "amount": 135.39,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-05T20:36:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d869bbbd56c47",
+    "cardId": "d64ff1472fba6",
+    "amount": 1013.95,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-05T20:58:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d34114890104b",
+    "cardId": "d7dcddd485995",
+    "amount": 613.20,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-06T09:11:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc13ed6c40e0f",
+    "cardId": "dd2d9162513e0",
+    "amount": 1328.74,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-06T09:44:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d2d39823119ad",
+    "cardId": "d64f32a4e989a",
+    "amount": 281.48,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-06T11:57:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d9777e0e1c03c",
+    "cardId": "ddd77cf72e4c2",
+    "amount": 1840.57,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-06T17:12:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d41b289fe8955",
+    "cardId": "d305eedd4dee8",
+    "amount": 227.45,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-06T19:25:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d1385b5fb2894",
+    "cardId": "d695952b5792b",
+    "amount": 189.09,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-06T20:35:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d03f0ce315d95",
+    "cardId": "d305eedd4dee8",
+    "amount": 120.22,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-07T09:36:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d59ad73340ffb",
+    "cardId": "d1557c37a354c",
+    "amount": 3849.38,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-07T11:45:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d4eb442956e78",
+    "cardId": "df61c93fb9c0c",
+    "amount": 887.77,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-07T16:06:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dd30a0e55f62a",
+    "cardId": "ddb2f52489f86",
+    "amount": 402.49,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-07T17:00:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d1eef149d5ee5",
+    "cardId": "d4c94374b6c5b",
+    "amount": 911.78,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-07T17:35:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d0e1869dbe582",
+    "cardId": "df61c93fb9c0c",
+    "amount": 715.52,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-08T11:14:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "db9e79ad98d62",
+    "cardId": "d1af424a4d51b",
+    "amount": 372.36,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-08T19:41:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d0ae5d1b92859",
+    "cardId": "d695952b5792b",
+    "amount": 968.45,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-08T19:51:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d4b9e4a5d8176",
+    "cardId": "d667bd9a2bef6",
+    "amount": 765.72,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-08T20:19:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "de593657e791b",
+    "cardId": "df61c93fb9c0c",
+    "amount": 796.56,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-08T21:18:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d77c5b0a9ec08",
+    "cardId": "d66c5322bd4a2",
+    "amount": 1436.00,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-08T21:26:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dd8a72d9f6fc2",
+    "cardId": "de4a6c158fcbd",
+    "amount": 1267.59,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-09T08:19:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d35a8850d3e86",
+    "cardId": "d64f32a4e989a",
+    "amount": 163.76,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-09T08:21:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d240ca3a5a3e5",
+    "cardId": "dd345c41ea1cd",
+    "amount": 883.81,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-09T11:46:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d73661b472589",
+    "cardId": "ddd77cf72e4c2",
+    "amount": 816.89,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-09T12:40:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "da32affa68421",
+    "cardId": "d7dcddd485995",
+    "amount": 467.56,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-09T14:21:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d34dda3eba160",
+    "cardId": "dd2d9162513e0",
+    "amount": 1767.09,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-09T15:57:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d73bfaa0c102d",
+    "cardId": "d3ade6a300077",
+    "amount": 2850.83,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-09T16:44:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d34ff784b605a",
+    "cardId": "d447a55fdbc60",
+    "amount": 201.58,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-09T17:28:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d9c3ff16ee7c1",
+    "cardId": "dd345c41ea1cd",
+    "amount": 1214.44,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-10T11:30:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d7136c3eb3aa6",
+    "cardId": "ddfc68941ef37",
+    "amount": 832.54,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-10T15:53:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d7a2c7e5c442c",
+    "cardId": "d7f93cadc5784",
+    "amount": 844.16,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-10T19:08:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dca9c20eccb8c",
+    "cardId": "d64ff1472fba6",
+    "amount": 1062.86,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-11T08:42:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d56590c8f232d",
+    "cardId": "d4c94374b6c5b",
+    "amount": 660.42,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-11T08:55:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d96aee496fe9e",
+    "cardId": "d4507b3fad02a",
+    "amount": 903.87,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-11T10:50:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d1c9f34ee5e70",
+    "cardId": "d3ade6a300077",
+    "amount": 440.25,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-11T12:28:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5a9f7988b68a",
+    "cardId": "dcc80d472139d",
+    "amount": 400.69,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-11T12:51:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5bd35eb6e059",
+    "cardId": "dfc16fd9465f6",
+    "amount": 228.34,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-11T14:12:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d250eeddfd78d",
+    "cardId": "d3ade6a300077",
+    "amount": 640.96,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-11T14:33:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d067e8d059c6f",
+    "cardId": "d70eb3bb4f0d4",
+    "amount": 1387.18,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-11T18:21:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dfb7848af86c3",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 1182.34,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-11T18:38:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5953b317cc96",
+    "cardId": "d1af424a4d51b",
+    "amount": 696.94,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-12T09:10:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d224bb3322270",
+    "cardId": "d7f93cadc5784",
+    "amount": 452.30,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-12T09:37:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d1f775505bc4c",
+    "cardId": "d447a55fdbc60",
+    "amount": 269.57,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-12T09:58:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d9d490b1902f0",
+    "cardId": "d67576e346642",
+    "amount": 1154.27,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-12T13:19:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d78eaf78ae5e1",
+    "cardId": "de4a6c158fcbd",
+    "amount": 5676.03,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-12T14:16:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dd73a7be2158b",
+    "cardId": "d667bd9a2bef6",
+    "amount": 1120.16,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-12T15:50:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d84dd1a5b3562",
+    "cardId": "d67576e346642",
+    "amount": 1353.03,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-12T16:06:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d58a70ca88cc3",
+    "cardId": "ddb2f52489f86",
+    "amount": 407.59,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-12T17:01:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "de6f4f1cdcfec",
+    "cardId": "d7f93cadc5784",
+    "amount": 861.76,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-12T17:56:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dcffd99e3432d",
+    "cardId": "dd60cc101d62c",
+    "amount": 893.46,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-12T20:38:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc221f9c03f90",
+    "cardId": "d70eb3bb4f0d4",
+    "amount": 853.38,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-13T10:20:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d00ae8fbd16da",
+    "cardId": "df61c93fb9c0c",
+    "amount": 488.71,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-13T10:53:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dd12406a65730",
+    "cardId": "d64f32a4e989a",
+    "amount": 179.15,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-13T11:21:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dd2a365af5e4a",
+    "cardId": "d3ade6a300077",
+    "amount": 392.58,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-13T12:00:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "da7123cadf4b9",
+    "cardId": "d695952b5792b",
+    "amount": 148.47,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-13T12:09:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d6699cf868d33",
+    "cardId": "d305eedd4dee8",
+    "amount": 200.51,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-13T15:05:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5082dbdd9b4d",
+    "cardId": "d667bd9a2bef6",
+    "amount": 1428.29,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-13T18:22:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d66da16de963f",
+    "cardId": "ddd77cf72e4c2",
+    "amount": 811.17,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-14T08:36:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d6fcd5819ef32",
+    "cardId": "d70eb3bb4f0d4",
+    "amount": 1522.02,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-14T09:07:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d163609faa500",
+    "cardId": "ddb2f52489f86",
+    "amount": 465.78,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-14T09:27:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "da4eb21f1c97f",
+    "cardId": "d67576e346642",
+    "amount": 834.66,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-14T10:26:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5882e2e6c415",
+    "cardId": "d64ff1472fba6",
+    "amount": 677.82,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-14T10:28:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d4304d8e8b903",
+    "cardId": "d1557c37a354c",
+    "amount": 526.49,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-14T11:02:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5d3f606a779c",
+    "cardId": "ddd77cf72e4c2",
+    "amount": 1151.27,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-14T11:20:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dea7a4a27ac89",
+    "cardId": "d3ade6a300077",
+    "amount": 586.25,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-14T11:21:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d87c5154977ab",
+    "cardId": "dcc80d472139d",
+    "amount": 4300.25,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-14T12:40:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d7312f92adbf5",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 8635.40,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-14T19:53:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d962390085515",
+    "cardId": "da109deb5ca32",
+    "amount": 820.91,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-14T20:50:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d46a88067455a",
+    "cardId": "d4507b3fad02a",
+    "amount": 561.36,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-14T21:03:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d870b27eeef0a",
+    "cardId": "de4a6c158fcbd",
+    "amount": 608.25,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-15T09:45:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "da08dfccd6b94",
+    "cardId": "ddfc68941ef37",
+    "amount": 988.13,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-15T11:31:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dd91ac44ccd3f",
+    "cardId": "d4c94374b6c5b",
+    "amount": 473.22,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-15T17:05:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dfe271c75ce1f",
+    "cardId": "d70eb3bb4f0d4",
+    "amount": 1208.05,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-15T17:58:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d0ec9ae436c1d",
+    "cardId": "dfc16fd9465f6",
+    "amount": 120.65,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-16T08:07:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d13523493272a",
+    "cardId": "d7dcddd485995",
+    "amount": 400.47,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-16T09:48:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d0bf8a1095d33",
+    "cardId": "de4a6c158fcbd",
+    "amount": 987.88,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-16T10:21:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dd261057f8c67",
+    "cardId": "d64ff1472fba6",
+    "amount": 7718.23,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-16T12:48:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d272aa19c94d5",
+    "cardId": "de4a6c158fcbd",
+    "amount": 1284.13,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-16T14:03:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "de95777f3c0b3",
+    "cardId": "d667bd9a2bef6",
+    "amount": 1456.41,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-16T15:00:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d984e687a90b1",
+    "cardId": "dd60cc101d62c",
+    "amount": 668.16,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-16T15:12:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "da69c52ab634c",
+    "cardId": "d66c5322bd4a2",
+    "amount": 1909.16,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-16T15:53:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d66e9f54d3ba2",
+    "cardId": "da109deb5ca32",
+    "amount": 1591.93,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-16T16:25:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d4291cdf6a80d",
+    "cardId": "d67576e346642",
+    "amount": 694.64,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-16T19:15:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dfc35782bc51f",
+    "cardId": "d4507b3fad02a",
+    "amount": 1051.55,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-16T19:49:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "df9496bce0c00",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 798.80,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-17T16:31:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dce9e71a40a26",
+    "cardId": "dd2d9162513e0",
+    "amount": 9008.78,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-17T16:44:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d7d66d33a7675",
+    "cardId": "d67576e346642",
+    "amount": 807.42,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-17T17:06:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "da4ecbc847edf",
+    "cardId": "d305eedd4dee8",
+    "amount": 220.04,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-17T17:43:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d6972e7e8a6f9",
+    "cardId": "dcc80d472139d",
+    "amount": 825.85,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-17T18:07:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d2c6f760aef7d",
+    "cardId": "d7f93cadc5784",
+    "amount": 393.35,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-17T18:27:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d60cfaf26e6dc",
+    "cardId": "d1af424a4d51b",
+    "amount": 621.23,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-17T18:39:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d3b593dc9db93",
+    "cardId": "ddb2f52489f86",
+    "amount": 314.70,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-17T19:08:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d044016d55ef6",
+    "cardId": "d7513589ed8bd",
+    "amount": 643.55,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-17T20:34:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d38180e95b0a9",
+    "cardId": "d695952b5792b",
+    "amount": 191.67,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-18T09:41:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "de281580295f5",
+    "cardId": "d4c94374b6c5b",
+    "amount": 688.33,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-18T09:48:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d62dcfd68aac9",
+    "cardId": "d695952b5792b",
+    "amount": 102.67,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-18T09:57:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dbe8a539c2849",
+    "cardId": "d4c94374b6c5b",
+    "amount": 417.50,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-18T11:53:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d6e0f4aded5f0",
+    "cardId": "d3ade6a300077",
+    "amount": 513.02,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-18T12:31:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "df5f9775f5d7b",
+    "cardId": "d695952b5792b",
+    "amount": 97.94,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-18T13:00:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d91cca6d57d7d",
+    "cardId": "d70eb3bb4f0d4",
+    "amount": 1454.18,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-18T21:33:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d6ad01ead7201",
+    "cardId": "d305eedd4dee8",
+    "amount": 180.45,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-19T08:18:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d96699fb3d42d",
+    "cardId": "d447a55fdbc60",
+    "amount": 128.52,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-19T10:06:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc61923008a2e",
+    "cardId": "dcc80d472139d",
+    "amount": 882.89,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-19T11:46:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "daee75a20a56c",
+    "cardId": "d66c5322bd4a2",
+    "amount": 1798.59,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-19T13:05:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d4a83a8699390",
+    "cardId": "d64ff1472fba6",
+    "amount": 1236.22,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-19T13:09:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc11e2acdf47c",
+    "cardId": "ddfc68941ef37",
+    "amount": 1069.68,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-19T13:31:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d949d87f2f97c",
+    "cardId": "d447a55fdbc60",
+    "amount": 278.95,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-19T15:48:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d914f68752b06",
+    "cardId": "da109deb5ca32",
+    "amount": 1149.66,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-19T16:45:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d4038699c02c7",
+    "cardId": "d7513589ed8bd",
+    "amount": 731.23,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-19T16:53:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d2d15c6a1ffb9",
+    "cardId": "d1557c37a354c",
+    "amount": 1120.97,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-19T17:41:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d7b8b8b4b2c2d",
+    "cardId": "d70eb3bb4f0d4",
+    "amount": 1943.92,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-19T19:16:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d2f6b9f81ee42",
+    "cardId": "dd60cc101d62c",
+    "amount": 1166.84,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-19T20:42:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d22ba400fcadd",
+    "cardId": "d7513589ed8bd",
+    "amount": 738.74,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-20T09:48:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc3eaa3805772",
+    "cardId": "d447a55fdbc60",
+    "amount": 208.48,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-20T10:13:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dd77b9a133a74",
+    "cardId": "ddd77cf72e4c2",
+    "amount": 7233.94,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-20T10:47:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d3b0a6440bb41",
+    "cardId": "d695952b5792b",
+    "amount": 112.52,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-20T11:38:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d12122c447910",
+    "cardId": "d1557c37a354c",
+    "amount": 616.44,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-20T15:31:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d9c5c2c5d5e76",
+    "cardId": "d305eedd4dee8",
+    "amount": 1496.56,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-20T15:35:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d0c292f5c503f",
+    "cardId": "da109deb5ca32",
+    "amount": 1552.28,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-20T21:47:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "de9f12c40930e",
+    "cardId": "d7f93cadc5784",
+    "amount": 617.96,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-21T10:09:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "de0d509b4fbc9",
+    "cardId": "da109deb5ca32",
+    "amount": 839.90,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-21T13:58:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d26ec535c5ba4",
+    "cardId": "d7513589ed8bd",
+    "amount": 600.85,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-21T15:06:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d110e6808888f",
+    "cardId": "d667bd9a2bef6",
+    "amount": 1760.84,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-21T21:32:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "de066cbeba872",
+    "cardId": "ddb2f52489f86",
+    "amount": 264.94,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-22T10:54:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d3b2838c358d9",
+    "cardId": "d305eedd4dee8",
+    "amount": 123.39,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-22T11:34:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d6aa3f55b1153",
+    "cardId": "d1af424a4d51b",
+    "amount": 319.02,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-22T19:30:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dba651f32258b",
+    "cardId": "d30b2f63c8cdf",
+    "amount": 1587.66,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-22T21:27:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d80c2f7dae941",
+    "cardId": "d66c5322bd4a2",
+    "amount": 2091.78,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-23T14:52:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d6d9846bdc4b0",
+    "cardId": "d64ff1472fba6",
+    "amount": 1257.04,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-23T16:16:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d130e9acc1409",
+    "cardId": "dd345c41ea1cd",
+    "amount": 1242.77,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-23T16:51:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d7701d38bd2a6",
+    "cardId": "dd345c41ea1cd",
+    "amount": 1416.98,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-23T19:07:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d9cc2f0307fb8",
+    "cardId": "d66c5322bd4a2",
+    "amount": 2017.36,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-23T19:37:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d3a4138b9ab45",
+    "cardId": "d667bd9a2bef6",
+    "amount": 1828.50,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-23T20:17:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dab41965d5879",
+    "cardId": "d1af424a4d51b",
+    "amount": 463.93,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-23T21:54:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dcb118536064e",
+    "cardId": "d4c94374b6c5b",
+    "amount": 697.22,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-24T10:24:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dcb9585d5a1e6",
+    "cardId": "d30b2f63c8cdf",
+    "amount": 1407.07,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-24T13:50:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "db7cef3cab3e4",
+    "cardId": "dd60cc101d62c",
+    "amount": 913.06,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-24T14:33:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d925b6af3f127",
+    "cardId": "d64f32a4e989a",
+    "amount": 264.11,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-24T14:36:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d39a967200d85",
+    "cardId": "dd345c41ea1cd",
+    "amount": 1605.28,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-24T17:09:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "de56af2815dad",
+    "cardId": "ddfc68941ef37",
+    "amount": 1299.00,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-24T17:15:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dadc4cfa41bb6",
+    "cardId": "ddfc68941ef37",
+    "amount": 984.91,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-24T19:13:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "df8dd959cd215",
+    "cardId": "dfc16fd9465f6",
+    "amount": 234.67,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-24T20:14:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d67a0802abbde",
+    "cardId": "d66c5322bd4a2",
+    "amount": 1239.75,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-24T21:56:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "db85aa0f15a7e",
+    "cardId": "ddb2f52489f86",
+    "amount": 2140.98,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-25T10:10:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d395dd2c59251",
+    "cardId": "d695952b5792b",
+    "amount": 138.03,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-25T11:50:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d3ca8332920d1",
+    "cardId": "dd2d9162513e0",
+    "amount": 886.92,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-25T12:01:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d34559a9c1cd0",
+    "cardId": "d64f32a4e989a",
+    "amount": 139.90,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-25T12:44:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dd06e0d075497",
+    "cardId": "dd2d9162513e0",
+    "amount": 1286.71,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-25T14:14:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc035b5ce7047",
+    "cardId": "dcc80d472139d",
+    "amount": 850.17,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-25T14:23:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d670d25833e95",
+    "cardId": "d1af424a4d51b",
+    "amount": 415.16,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-25T14:49:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "da6a70c2968cf",
+    "cardId": "dd345c41ea1cd",
+    "amount": 1083.32,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-25T16:18:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d0f7fc129079e",
+    "cardId": "df61c93fb9c0c",
+    "amount": 652.82,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-25T19:14:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d69fe8f8996b0",
+    "cardId": "dcc80d472139d",
+    "amount": 372.63,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-25T20:45:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "de63730c7b92b",
+    "cardId": "df61c93fb9c0c",
+    "amount": 888.67,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-25T21:33:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d437f757c9bf0",
+    "cardId": "d305eedd4dee8",
+    "amount": 170.82,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-26T10:54:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d18a2966d5bcc",
+    "cardId": "dcc80d472139d",
+    "amount": 814.98,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-26T13:06:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "db9660725214e",
+    "cardId": "d64ff1472fba6",
+    "amount": 874.13,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-26T15:49:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d8702278bb859",
+    "cardId": "d1557c37a354c",
+    "amount": 776.11,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-27T08:08:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d25d78372905a",
+    "cardId": "d30b2f63c8cdf",
+    "amount": 1147.30,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-27T08:39:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d01161151d0ca",
+    "cardId": "ddd77cf72e4c2",
+    "amount": 1907.73,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-27T09:48:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d4dfa6860358e",
+    "cardId": "d4507b3fad02a",
+    "amount": 1131.68,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-27T13:50:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d0329b2bed1dc",
+    "cardId": "d667bd9a2bef6",
+    "amount": 1816.71,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-27T14:50:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "da0f0649845cc",
+    "cardId": "d7513589ed8bd",
+    "amount": 4669.65,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-27T15:39:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d9c0a88c34267",
+    "cardId": "d30b2f63c8cdf",
+    "amount": 1732.36,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-27T16:12:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d0a4ab65ee6f5",
+    "cardId": "d64ff1472fba6",
+    "amount": 1281.94,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-27T16:38:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d387d6826b1cb",
+    "cardId": "ddb2f52489f86",
+    "amount": 360.03,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-27T17:57:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc120bdd5d3cd",
+    "cardId": "d67576e346642",
+    "amount": 807.81,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-27T19:13:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dd48dbfef300e",
+    "cardId": "d3ade6a300077",
+    "amount": 317.12,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-27T19:16:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d917505a366cc",
+    "cardId": "d305eedd4dee8",
+    "amount": 1144.15,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-27T19:18:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "db9397c3535b8",
+    "cardId": "d30b2f63c8cdf",
+    "amount": 1128.34,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-27T21:29:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5a8b7c74c187",
+    "cardId": "d7dcddd485995",
+    "amount": 430.90,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-28T08:15:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "db449fb93e9dd",
+    "cardId": "dd60cc101d62c",
+    "amount": 792.40,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-28T08:53:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dd3e3947fdf0f",
+    "cardId": "d447a55fdbc60",
+    "amount": 123.23,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-28T08:58:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dcdf08e46d99f",
+    "cardId": "d70eb3bb4f0d4",
+    "amount": 1590.11,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-28T09:06:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d170eebb4736d",
+    "cardId": "dd2d9162513e0",
+    "amount": 1952.96,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-28T15:33:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "def1f5592f919",
+    "cardId": "d64f32a4e989a",
+    "amount": 194.32,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-28T17:34:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d8b23d8997413",
+    "cardId": "da109deb5ca32",
+    "amount": 1071.52,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-28T17:50:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d3b554f304ceb",
+    "cardId": "de4a6c158fcbd",
+    "amount": 1294.56,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-28T19:40:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d691943b32eeb",
+    "cardId": "d4c94374b6c5b",
+    "amount": 638.11,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-28T19:41:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dacabc316a57b",
+    "cardId": "dfc16fd9465f6",
+    "amount": 1293.15,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-28T19:58:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d761b785ed3f2",
+    "cardId": "d67576e346642",
+    "amount": 1258.74,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-28T20:18:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d0cb659e48ee1",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 789.30,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-28T21:14:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d18038875f313",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 827.61,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-29T08:05:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d8c2e42fc7ea2",
+    "cardId": "d7f93cadc5784",
+    "amount": 642.67,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-29T12:07:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d58ec697cd73c",
+    "cardId": "ddfc68941ef37",
+    "amount": 985.80,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-29T13:07:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d0bda3fea7e3a",
+    "cardId": "dd2d9162513e0",
+    "amount": 1233.89,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-29T13:21:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d6a3f78277438",
+    "cardId": "dd2d9162513e0",
+    "amount": 954.00,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-29T13:32:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d45b06b9ababb",
+    "cardId": "d7513589ed8bd",
+    "amount": 468.14,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-29T13:59:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5590f0eea532",
+    "cardId": "dd60cc101d62c",
+    "amount": 660.23,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-29T15:05:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d1c96605193c4",
+    "cardId": "de4a6c158fcbd",
+    "amount": 980.99,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-29T16:11:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d3d43e025c6e4",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 1101.01,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-29T16:56:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dfe41433facfc",
+    "cardId": "dd345c41ea1cd",
+    "amount": 1545.42,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-29T18:29:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d47fc2b07bbf8",
+    "cardId": "de4a6c158fcbd",
+    "amount": 1032.55,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-30T08:13:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc033c6a0a3fc",
+    "cardId": "ddb2f52489f86",
+    "amount": 497.54,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-30T11:28:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dedb6ad63edfe",
+    "cardId": "d667bd9a2bef6",
+    "amount": 1565.82,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-30T11:58:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "decc70f96c9a6",
+    "cardId": "d305eedd4dee8",
+    "amount": 1295.94,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-30T12:26:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d16a86d3bac42",
+    "cardId": "d7513589ed8bd",
+    "amount": 678.93,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-30T14:29:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "ddc0eda771da6",
+    "cardId": "ddfc68941ef37",
+    "amount": 1015.38,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-10-30T16:29:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d7c4cd5c75dd9",
+    "cardId": "d64f32a4e989a",
+    "amount": 184.45,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-10-30T20:36:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "df3a4c5f36f7e",
+    "cardId": "d30b2f63c8cdf",
+    "amount": 1717.43,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-10-31T10:13:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d43248d942cc0",
+    "cardId": "ddd77cf72e4c2",
+    "amount": 1680.66,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-31T10:49:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dd61491173473",
+    "cardId": "d447a55fdbc60",
+    "amount": 173.46,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-31T11:39:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "de276f9e6d65e",
+    "cardId": "d70eb3bb4f0d4",
+    "amount": 1979.30,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-31T11:40:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d155ad7e81d8a",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 1632.48,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-31T14:00:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d680ff7e40c1e",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 8832.31,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-31T15:36:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5983d8401079",
+    "cardId": "dcc80d472139d",
+    "amount": 382.30,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-31T16:09:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d4a98f5360187",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 1382.72,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-31T17:55:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dbfd314b8d7cb",
+    "cardId": "dd2d9162513e0",
+    "amount": 1066.11,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-10-31T18:19:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d13a34fcf3a7f",
+    "cardId": "d4507b3fad02a",
+    "amount": 1319.70,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-31T18:33:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d6576e672dd85",
+    "cardId": "d1557c37a354c",
+    "amount": 542.81,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-10-31T19:52:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d3265a4d06635",
+    "cardId": "df61c93fb9c0c",
+    "amount": 836.36,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-31T20:42:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "da89f9995d496",
+    "cardId": "de4a6c158fcbd",
+    "amount": 1198.18,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-31T20:53:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d9098378286f2",
+    "cardId": "d64f32a4e989a",
+    "amount": 320.94,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-10-31T21:10:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d169225bac52b",
+    "cardId": "da109deb5ca32",
+    "amount": 1070.19,
+    "country": "TR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-10-31T21:31:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d99cbadfcfcfd",
+    "cardId": "d7dcddd485995",
+    "amount": 345.93,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-01T11:14:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d47b889ea43a7",
+    "cardId": "dd2d9162513e0",
+    "amount": 9087.02,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-01T13:34:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d7882f1250d03",
+    "cardId": "dd345c41ea1cd",
+    "amount": 1040.81,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-01T13:48:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dcdad883edffc",
+    "cardId": "d3ade6a300077",
+    "amount": 351.22,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-01T17:16:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dfd967b01d7d8",
+    "cardId": "ddb2f52489f86",
+    "amount": 331.48,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-01T18:09:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dceb2bf42b829",
+    "cardId": "dd345c41ea1cd",
+    "amount": 8745.83,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-01T18:22:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc2fb0fbff974",
+    "cardId": "d4507b3fad02a",
+    "amount": 642.21,
+    "country": "TR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-01T19:09:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d03d24a4fc945",
+    "cardId": "d695952b5792b",
+    "amount": 119.94,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-01T19:35:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d04ef92e48bae",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 1436.84,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-01T20:55:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d620143b27083",
+    "cardId": "d667bd9a2bef6",
+    "amount": 789.09,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-02T10:28:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d4350cbebd199",
+    "cardId": "de4a6c158fcbd",
+    "amount": 5934.37,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-02T15:27:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d8775b2e8927b",
+    "cardId": "d7dcddd485995",
+    "amount": 1767.17,
+    "country": "AE",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-03T00:24:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "de02d729a5289",
+    "cardId": "d7dcddd485995",
+    "amount": 1521.78,
+    "country": "AE",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-03T01:03:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d6d886468731b",
+    "cardId": "dd60cc101d62c",
+    "amount": 3945.05,
+    "country": "IT",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-03T02:41:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "db6a8d92e8610",
+    "cardId": "d667bd9a2bef6",
+    "amount": 1030.32,
+    "country": "TR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-03T18:45:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5ceb969d0591",
+    "cardId": "df61c93fb9c0c",
+    "amount": 3332.54,
+    "country": "IT",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-04T01:43:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d440254be6911",
+    "cardId": "d7dcddd485995",
+    "amount": 1412.98,
+    "country": "GR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-04T01:48:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d4fcbd80e8c7a",
+    "cardId": "d4c94374b6c5b",
+    "amount": 1960.33,
+    "country": "GR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-04T02:25:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dd15276dfe2b7",
+    "cardId": "dfc16fd9465f6",
+    "amount": 678.24,
+    "country": "AE",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-04T03:29:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "db2bd8d18a149",
+    "cardId": "dcc80d472139d",
+    "amount": 4604.68,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-04T11:52:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d4789ff34b532",
+    "cardId": "d66c5322bd4a2",
+    "amount": 1635.64,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-04T16:44:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dbef7db25daf2",
+    "cardId": "d695952b5792b",
+    "amount": 556.45,
+    "country": "IT",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-05T02:23:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d3aa98cc7801e",
+    "cardId": "d1557c37a354c",
+    "amount": 3414.23,
+    "country": "GR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-05T04:08:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "da8c02e18dab8",
+    "cardId": "d7513589ed8bd",
+    "amount": 643.54,
+    "country": "VN",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-05T07:20:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d22ba7c999687",
+    "cardId": "d7513589ed8bd",
+    "amount": 1006.92,
+    "country": "VN",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-05T07:22:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5fb8769e7032",
+    "cardId": "d7513589ed8bd",
+    "amount": 862.43,
+    "country": "VN",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-05T07:24:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "df4ab98373300",
+    "cardId": "d7513589ed8bd",
+    "amount": 1561.92,
+    "country": "VN",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-05T07:24:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d7c0b3beaa8aa",
+    "cardId": "d7513589ed8bd",
+    "amount": 1113.57,
+    "country": "VN",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-05T07:25:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d6b18f391fef6",
+    "cardId": "d7513589ed8bd",
+    "amount": 994.98,
+    "country": "VN",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-05T07:26:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc6f98e77901d",
+    "cardId": "d3ade6a300077",
+    "amount": 572.44,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-05T14:22:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d820e27454ef3",
+    "cardId": "da109deb5ca32",
+    "amount": 1653.29,
+    "country": "NG",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-06T10:10:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dfa591ccf4aeb",
+    "cardId": "da109deb5ca32",
+    "amount": 1862.42,
+    "country": "NG",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-06T10:12:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "ddbdaa377d497",
+    "cardId": "da109deb5ca32",
+    "amount": 1311.91,
+    "country": "NG",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-06T10:12:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "db0b6f2a2bd29",
+    "cardId": "da109deb5ca32",
+    "amount": 2791.45,
+    "country": "NG",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-06T10:14:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d46d3e2040ceb",
+    "cardId": "da109deb5ca32",
+    "amount": 2145.00,
+    "country": "NG",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-06T10:15:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "de1d6bc32726c",
+    "cardId": "da109deb5ca32",
+    "amount": 3008.32,
+    "country": "NG",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-06T10:16:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d782c6c825447",
+    "cardId": "ddd77cf72e4c2",
+    "amount": 7729.12,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-06T15:45:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d3e3de5eada83",
+    "cardId": "d667bd9a2bef6",
+    "amount": 4893.50,
+    "country": "GR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-07T00:12:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d8b4b47f122f8",
+    "cardId": "d4c94374b6c5b",
+    "amount": 8415.78,
+    "country": "NG",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-07T07:56:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "da457df680c53",
+    "cardId": "d64f32a4e989a",
+    "amount": 905.36,
+    "country": "AE",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-08T03:21:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dfbe3266c916a",
+    "cardId": "d3ade6a300077",
+    "amount": 1679.83,
+    "country": "ES",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-08T03:38:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d9a158e77c8be",
+    "cardId": "d67576e346642",
+    "amount": 2435.11,
+    "country": "RU",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-08T04:07:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc60d4ea1d24e",
+    "cardId": "d67576e346642",
+    "amount": 1823.58,
+    "country": "RU",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-08T04:08:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dcccfd2d7e78a",
+    "cardId": "d67576e346642",
+    "amount": 2466.80,
+    "country": "RU",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-08T04:09:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dcb0b7e6d3b6c",
+    "cardId": "d67576e346642",
+    "amount": 1104.01,
+    "country": "RU",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-08T04:11:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d35c529a07bd0",
+    "cardId": "d67576e346642",
+    "amount": 2666.91,
+    "country": "RU",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-08T04:13:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5e66ef13cfb2",
+    "cardId": "d66c5322bd4a2",
+    "amount": 2180.18,
+    "country": "IT",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-08T09:21:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dceef5d67735f",
+    "cardId": "d66c5322bd4a2",
+    "amount": 2693.67,
+    "country": "IT",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-08T19:21:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d155824e57f29",
+    "cardId": "d305eedd4dee8",
+    "amount": 1466.58,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-08T19:30:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d8a1b108afa6b",
+    "cardId": "d64f32a4e989a",
+    "amount": 1007.44,
+    "country": "GR",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-09T01:13:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "ddd12aa192e23",
+    "cardId": "d695952b5792b",
+    "amount": 418.33,
+    "country": "AE",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-09T04:25:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dd5aeccfc6fa3",
+    "cardId": "d667bd9a2bef6",
+    "amount": 1704.11,
+    "country": "TR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-09T10:36:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d09e45737759e",
+    "cardId": "d67576e346642",
+    "amount": 1181.61,
+    "country": "DE",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-09T10:53:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "def5df2f29a8f",
+    "cardId": "d66c5322bd4a2",
+    "amount": 2527.46,
+    "country": "IT",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-09T11:21:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d4a6d986e221d",
+    "cardId": "d7dcddd485995",
+    "amount": 5608.27,
+    "country": "ID",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-09T19:45:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d6126deded833",
+    "cardId": "d67576e346642",
+    "amount": 801.39,
+    "country": "DE",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-10T01:53:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "db7b630a668d1",
+    "cardId": "de4a6c158fcbd",
+    "amount": 2313.30,
+    "country": "RU",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-10T09:46:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d042e1dc939fc",
+    "cardId": "de4a6c158fcbd",
+    "amount": 2194.20,
+    "country": "RU",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-10T09:47:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc56f84f317f7",
+    "cardId": "de4a6c158fcbd",
+    "amount": 1547.21,
+    "country": "RU",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-10T09:49:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "de251c804abf9",
+    "cardId": "de4a6c158fcbd",
+    "amount": 2622.41,
+    "country": "RU",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-10T09:50:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "df84b0357ff18",
+    "cardId": "de4a6c158fcbd",
+    "amount": 1773.78,
+    "country": "RU",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-10T09:50:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d4737db181fec",
+    "cardId": "de4a6c158fcbd",
+    "amount": 2095.79,
+    "country": "RU",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-10T09:51:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc574dfe92130",
+    "cardId": "d67576e346642",
+    "amount": 1346.14,
+    "country": "DE",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-10T12:53:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d5fd27f2f6366",
+    "cardId": "ddb2f52489f86",
+    "amount": 1933.81,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-10T13:12:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d2b6c85eaab04",
+    "cardId": "d447a55fdbc60",
+    "amount": 2557.24,
+    "country": "ID",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-11T00:22:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d3e7a13655a24",
+    "cardId": "d4c94374b6c5b",
+    "amount": 2386.82,
+    "country": "AE",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-11T01:22:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d9dca925ae7cb",
+    "cardId": "d64f32a4e989a",
+    "amount": 733.54,
+    "country": "ES",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-11T04:22:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d704330d7047a",
+    "cardId": "da109deb5ca32",
+    "amount": 14793.79,
+    "country": "RU",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-11T07:03:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d58e94ed7bdc2",
+    "cardId": "d64f32a4e989a",
+    "amount": 413.75,
+    "country": "VN",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-11T09:57:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5a959b9a65cb",
+    "cardId": "d64f32a4e989a",
+    "amount": 524.81,
+    "country": "VN",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-11T09:59:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d20ab9147e83d",
+    "cardId": "d64f32a4e989a",
+    "amount": 547.67,
+    "country": "VN",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-11T09:59:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d3f541ad73b1c",
+    "cardId": "d64f32a4e989a",
+    "amount": 662.26,
+    "country": "VN",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-11T10:03:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d2588bc9529da",
+    "cardId": "d3ade6a300077",
+    "amount": 829.75,
+    "country": "GB",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-11T10:51:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d371347b5e73e",
+    "cardId": "d3ade6a300077",
+    "amount": 911.86,
+    "country": "GB",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-11T17:51:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d1b2a48061b69",
+    "cardId": "d3ade6a300077",
+    "amount": 620.77,
+    "country": "GB",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-11T23:51:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dc623e1fea09c",
+    "cardId": "d3ade6a300077",
+    "amount": 2529.91,
+    "country": "GR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-12T04:53:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dd81fdb55b48d",
+    "cardId": "da109deb5ca32",
+    "amount": 14098.85,
+    "country": "RU",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-12T13:20:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "deb9f59470f0b",
+    "cardId": "d7513589ed8bd",
+    "amount": 4212.63,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-12T14:16:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "daa92bb965dc1",
+    "cardId": "d7f93cadc5784",
+    "amount": 1201.49,
+    "country": "ES",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-13T09:34:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d70cc2f83a59c",
+    "cardId": "d7f93cadc5784",
+    "amount": 838.26,
+    "country": "ES",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-13T16:34:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d30e245304eda",
+    "cardId": "d7f93cadc5784",
+    "amount": 661.31,
+    "country": "ES",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-14T02:34:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d6c95722e7824",
+    "cardId": "da109deb5ca32",
+    "amount": 3409.32,
+    "country": "IT",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-14T04:17:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d7660ecd0d463",
+    "cardId": "d7dcddd485995",
+    "amount": 339.40,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-14T08:15:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d46e1e59ed7f4",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 9381.96,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-14T14:41:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dbf4ae7423e8c",
+    "cardId": "dd60cc101d62c",
+    "amount": 3033.88,
+    "country": "ES",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-15T00:45:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d47447e463187",
+    "cardId": "da109deb5ca32",
+    "amount": 4256.47,
+    "country": "IT",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-15T04:23:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d74728d12dd22",
+    "cardId": "d7513589ed8bd",
+    "amount": 870.31,
+    "country": "FR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-15T08:31:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d06c67cb243f1",
+    "cardId": "d7513589ed8bd",
+    "amount": 1094.74,
+    "country": "FR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-15T21:31:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dad6b7427363e",
+    "cardId": "d667bd9a2bef6",
+    "amount": 13389.61,
+    "country": "NG",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-16T00:37:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d1563f024a15c",
+    "cardId": "d67576e346642",
+    "amount": 1092.83,
+    "country": "FR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-16T11:31:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "ddaf89ce93321",
+    "cardId": "d7513589ed8bd",
+    "amount": 586.02,
+    "country": "FR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-16T12:31:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d808d419fc178",
+    "cardId": "d3ade6a300077",
+    "amount": 7015.30,
+    "country": "NG",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-16T23:49:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d3ec63f49eb95",
+    "cardId": "d1557c37a354c",
+    "amount": 8869.75,
+    "country": "VN",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-17T00:17:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "db6f40b270560",
+    "cardId": "d4507b3fad02a",
+    "amount": 4493.38,
+    "country": "AE",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-17T02:01:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d63234222132e",
+    "cardId": "d67576e346642",
+    "amount": 1779.28,
+    "country": "FR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-17T02:31:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "de18a96036913",
+    "cardId": "dcc80d472139d",
+    "amount": 2790.34,
+    "country": "IT",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-17T02:51:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d6ffd2e36e067",
+    "cardId": "dfc16fd9465f6",
+    "amount": 521.34,
+    "country": "GR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-17T04:01:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dcf076d6d55d4",
+    "cardId": "d67576e346642",
+    "amount": 1197.10,
+    "country": "FR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-17T09:31:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d912afac63578",
+    "cardId": "df61c93fb9c0c",
+    "amount": 1144.55,
+    "country": "NL",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-17T11:06:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d59e9e4aad53e",
+    "cardId": "dfc16fd9465f6",
+    "amount": 243.80,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-17T11:20:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "df840243e7739",
+    "cardId": "df61c93fb9c0c",
+    "amount": 654.53,
+    "country": "NL",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-18T04:06:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "de08fb05aa5ff",
+    "cardId": "d695952b5792b",
+    "amount": 80.86,
+    "country": "TR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-18T08:29:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d24ae4f71dd39",
+    "cardId": "d66c5322bd4a2",
+    "amount": 18158.39,
+    "country": "NG",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-18T12:22:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dff78a8b4d173",
+    "cardId": "d695952b5792b",
+    "amount": 880.92,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-18T16:27:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d48f2a0c47254",
+    "cardId": "dd345c41ea1cd",
+    "amount": 6446.83,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-18T17:14:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d2dd38b3c0ed0",
+    "cardId": "df61c93fb9c0c",
+    "amount": 723.29,
+    "country": "NL",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-18T18:06:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "de019d236272d",
+    "cardId": "d1557c37a354c",
+    "amount": 9193.05,
+    "country": "VN",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-18T19:38:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d8b91d5f42911",
+    "cardId": "da109deb5ca32",
+    "amount": 6308.78,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-18T19:41:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "de8a5008d5326",
+    "cardId": "d30b2f63c8cdf",
+    "amount": 4204.94,
+    "country": "IT",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-19T02:53:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d86d0cf014d9d",
+    "cardId": "dd60cc101d62c",
+    "amount": 2721.18,
+    "country": "IT",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-19T03:01:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "df16e40f12cf6",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 5026.06,
+    "country": "AE",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-19T04:27:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d9bba17b88ad5",
+    "cardId": "dcc80d472139d",
+    "amount": 2521.07,
+    "country": "AE",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-20T01:37:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "ddf468b147a6b",
+    "cardId": "da109deb5ca32",
+    "amount": 3359.42,
+    "country": "IT",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-21T01:35:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d0eb07589aa4f",
+    "cardId": "de4a6c158fcbd",
+    "amount": 3553.39,
+    "country": "IT",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-21T01:53:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d1e7fa74bd4fa",
+    "cardId": "d305eedd4dee8",
+    "amount": 1357.13,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-21T15:34:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dbbd4e2b75418",
+    "cardId": "d64ff1472fba6",
+    "amount": 3796.31,
+    "country": "AE",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-22T02:03:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d48f58cb413e8",
+    "cardId": "d70eb3bb4f0d4",
+    "amount": 19212.89,
+    "country": "NG",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-22T03:22:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d3e09020ebf66",
+    "cardId": "d66c5322bd4a2",
+    "amount": 17275.70,
+    "country": "ID",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-22T06:55:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d1c4a28daecac",
+    "cardId": "d1557c37a354c",
+    "amount": 3674.80,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-22T10:27:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d497202628dcd",
+    "cardId": "d305eedd4dee8",
+    "amount": 1044.46,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-22T10:58:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "db044892a9199",
+    "cardId": "d66c5322bd4a2",
+    "amount": 2099.18,
+    "country": "TR",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-22T17:08:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d2ae11baa5e98",
+    "cardId": "d70eb3bb4f0d4",
+    "amount": 6739.59,
+    "country": "IT",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-23T00:14:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d231b49cee849",
+    "cardId": "d7dcddd485995",
+    "amount": 2029.41,
+    "country": "GR",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-23T04:52:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dcf1f5fa032e6",
+    "cardId": "d667bd9a2bef6",
+    "amount": 1432.24,
+    "country": "FR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-23T09:24:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dbf92c6ef3348",
+    "cardId": "dd60cc101d62c",
+    "amount": 8479.08,
+    "country": "VN",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-23T14:53:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "debbb3f8cad69",
+    "cardId": "d3ade6a300077",
+    "amount": 2712.34,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-23T15:41:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dae5dcd11f5d7",
+    "cardId": "dd2d9162513e0",
+    "amount": 9240.40,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-23T16:03:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d348d8bbb6a08",
+    "cardId": "d667bd9a2bef6",
+    "amount": 1224.14,
+    "country": "FR",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-23T17:24:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "ddcadf0f91fcc",
+    "cardId": "d7f93cadc5784",
+    "amount": 7598.24,
+    "country": "ID",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-23T18:39:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d44ae4bd5b7e8",
+    "cardId": "dfc16fd9465f6",
+    "amount": 1320.97,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-23T18:49:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d80d9c5c1faba",
+    "cardId": "d447a55fdbc60",
+    "amount": 2683.44,
+    "country": "RU",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-24T01:44:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dce971c9c621e",
+    "cardId": "d3ade6a300077",
+    "amount": 1572.20,
+    "country": "AE",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-24T02:09:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d0dc85ae1f3fb",
+    "cardId": "ddb2f52489f86",
+    "amount": 1065.88,
+    "country": "AE",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-24T04:32:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d1e96d1a77b1d",
+    "cardId": "d667bd9a2bef6",
+    "amount": 2190.33,
+    "country": "FR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-24T10:24:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dc38689b4e89a",
+    "cardId": "d64ff1472fba6",
+    "amount": 4040.60,
+    "country": "IT",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-25T00:13:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d8013a52881ac",
+    "cardId": "d305eedd4dee8",
+    "amount": 617.32,
+    "country": "IT",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-25T02:16:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d6162f8935b6a",
+    "cardId": "d7513589ed8bd",
+    "amount": 2541.94,
+    "country": "ES",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-25T02:58:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d17f30d8eb473",
+    "cardId": "dd2d9162513e0",
+    "amount": 6631.11,
+    "country": "GR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-25T04:33:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d5d7dd791081e",
+    "cardId": "da109deb5ca32",
+    "amount": 14102.57,
+    "country": "RU",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-25T07:36:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d9a4ed46a00ea",
+    "cardId": "dd345c41ea1cd",
+    "amount": 8715.97,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-25T10:31:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d57ac592ee062",
+    "cardId": "d7f93cadc5784",
+    "amount": 2110.27,
+    "country": "AE",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-26T04:50:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d6463351e9658",
+    "cardId": "de4a6c158fcbd",
+    "amount": 1283.35,
+    "country": "GB",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-26T11:10:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dee9a4c369f8a",
+    "cardId": "dfc16fd9465f6",
+    "amount": 1461.56,
+    "country": "ID",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-26T12:57:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d509e10e3e547",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 1327.29,
+    "country": "TR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-26T20:41:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d690ae575b663",
+    "cardId": "de4a6c158fcbd",
+    "amount": 919.77,
+    "country": "GB",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-26T22:10:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d4c999d4f48cc",
+    "cardId": "d447a55fdbc60",
+    "amount": 713.38,
+    "country": "GR",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-27T02:56:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d7ee66e174c00",
+    "cardId": "d64ff1472fba6",
+    "amount": 2937.80,
+    "country": "ES",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-27T04:18:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d8e2001eb0d08",
+    "cardId": "de4a6c158fcbd",
+    "amount": 969.81,
+    "country": "GB",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-27T09:10:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d70b39ab8388d",
+    "cardId": "da109deb5ca32",
+    "amount": 4986.57,
+    "country": "AE",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-28T00:51:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d2ffb4b04e612",
+    "cardId": "d447a55fdbc60",
+    "amount": 894.83,
+    "country": "GR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-28T02:40:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d2cc53996f4eb",
+    "cardId": "df61c93fb9c0c",
+    "amount": 1002.89,
+    "country": "GB",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-28T09:56:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d16206c3643f5",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 9334.90,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-28T11:59:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "df048a9ca3019",
+    "cardId": "ddd77cf72e4c2",
+    "amount": 2213.46,
+    "country": "ID",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-28T19:28:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d45385afa7556",
+    "cardId": "ddd77cf72e4c2",
+    "amount": 1939.12,
+    "country": "ID",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-28T19:30:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5be6ed394cdf",
+    "cardId": "ddd77cf72e4c2",
+    "amount": 2940.36,
+    "country": "ID",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-28T19:30:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dd59e801e30cb",
+    "cardId": "ddd77cf72e4c2",
+    "amount": 3417.75,
+    "country": "ID",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-28T19:31:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d303b151d3a02",
+    "cardId": "df61c93fb9c0c",
+    "amount": 673.28,
+    "country": "GB",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-28T20:56:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d3822fea572a7",
+    "cardId": "d4507b3fad02a",
+    "amount": 952.33,
+    "country": "NG",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-29T00:17:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d46e127cc6a95",
+    "cardId": "d4507b3fad02a",
+    "amount": 2122.07,
+    "country": "NG",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-29T00:19:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d451ada4cee62",
+    "cardId": "d4507b3fad02a",
+    "amount": 1361.55,
+    "country": "NG",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-29T00:19:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d44c49ac9eda7",
+    "cardId": "d4507b3fad02a",
+    "amount": 1421.43,
+    "country": "NG",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-29T00:20:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d1d777383a73a",
+    "cardId": "d4507b3fad02a",
+    "amount": 1053.66,
+    "country": "NG",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-29T00:21:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "df4c9f9338177",
+    "cardId": "d4507b3fad02a",
+    "amount": 2042.37,
+    "country": "NG",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-29T00:22:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "df90db1964614",
+    "cardId": "d7513589ed8bd",
+    "amount": 2815.55,
+    "country": "ES",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-29T01:19:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dc82fc7de5b6f",
+    "cardId": "d30b2f63c8cdf",
+    "amount": 3753.90,
+    "country": "ES",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-29T04:44:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d9a9ef9282bdc",
+    "cardId": "dd2d9162513e0",
+    "amount": 9699.55,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-29T13:40:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dcf232e2b8201",
+    "cardId": "d64ff1472fba6",
+    "amount": 9711.40,
+    "country": "VN",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-29T14:25:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dc45c7cea2d6f",
+    "cardId": "df61c93fb9c0c",
+    "amount": 1345.61,
+    "country": "GB",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-29T15:56:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d4748f25c05ce",
+    "cardId": "d64ff1472fba6",
+    "amount": 11121.09,
+    "country": "RU",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-30T01:31:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dfcb9b6d2d0ea",
+    "cardId": "d7f93cadc5784",
+    "amount": 2627.47,
+    "country": "GR",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-30T01:31:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d48b3de775697",
+    "cardId": "ddfc68941ef37",
+    "amount": 3708.77,
+    "country": "AE",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-30T02:45:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d80d764ae323f",
+    "cardId": "d3ade6a300077",
+    "amount": 1357.24,
+    "country": "ID",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-30T02:49:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d8f95606bebcf",
+    "cardId": "d3ade6a300077",
+    "amount": 1061.18,
+    "country": "ID",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-30T02:51:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dded4b4492acc",
+    "cardId": "d3ade6a300077",
+    "amount": 1378.36,
+    "country": "ID",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-30T02:51:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d5bc6c18bfad3",
+    "cardId": "d3ade6a300077",
+    "amount": 1236.84,
+    "country": "ID",
+    "merchantCategory": "Restaurant",
+    "timestamp": "2026-11-30T02:54:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "dcd0dbb03f7dd",
+    "cardId": "d3ade6a300077",
+    "amount": 1206.57,
+    "country": "ID",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-30T02:55:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "d3be02f89f133",
+    "cardId": "d3ade6a300077",
+    "amount": 1362.49,
+    "country": "ID",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-30T02:57:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  },
+  {
+    "id": "de771d2a6e3d9",
+    "cardId": "d8d76c9ef53fa",
+    "amount": 5015.11,
+    "country": "AE",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-12-01T00:59:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dc1511880ce34",
+    "cardId": "dd345c41ea1cd",
+    "amount": 4933.91,
+    "country": "AE",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-12-01T03:15:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "dfeccc965badb",
+    "cardId": "d4507b3fad02a",
+    "amount": 3527.79,
+    "country": "GR",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-12-01T04:03:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": true
+  },
+  {
+    "id": "d6dbfaceb760c",
+    "cardId": "d64ff1472fba6",
+    "amount": 8201.36,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-12-01T16:38:00",
+    "groundTruth": "Legit",
+    "isAmbiguous": true
+  },
+  {
+    "id": "db21b8d3800b0",
+    "cardId": "de4a6c158fcbd",
+    "amount": 9968.53,
+    "country": "ID",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-12-01T19:05:00",
+    "groundTruth": "Fraud",
+    "isAmbiguous": false
+  }
+]

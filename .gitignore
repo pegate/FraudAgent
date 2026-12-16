@@ -8,3 +8,10 @@ obj/
 
 # Günlük API istek sayacı
 data/api_usage.json
+
+# Reproducible research runtime state
+data/api_usage.json.lock
+research/views/
+research/runs/*.lock
+__pycache__/
+*.tmp

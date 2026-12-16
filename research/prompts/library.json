@@ -1,0 +1,112 @@
+[
+  {
+    "id": "P0",
+    "version": "1.0",
+    "name": "SE423 reference",
+    "technique": "historical reference",
+    "objective": "Reproduce the historical instruction in the controlled harness.",
+    "hypothesis": "Reference for changes in evidence use.",
+    "history": [
+      "Original compiled prompt."
+    ],
+    "weakness": "Permissive historical parsing limits retrospective comparison.",
+    "parts": [
+      "P0.txt"
+    ]
+  },
+  {
+    "id": "P1",
+    "version": "1.0",
+    "name": "Basic zero-shot",
+    "technique": "zero-shot",
+    "objective": "Measure minimal task specification.",
+    "hypothesis": "Less guidance may change coverage and tool use.",
+    "history": [
+      "Minimal decision guidance."
+    ],
+    "weakness": "May produce weak explanations.",
+    "parts": [
+      "P1.txt"
+    ]
+  },
+  {
+    "id": "P2",
+    "version": "1.0",
+    "name": "Structured zero-shot",
+    "technique": "zero-shot",
+    "objective": "Establish the structured comparison core.",
+    "hypothesis": "Explicit decision criteria may improve grounding.",
+    "history": [
+      "Adds evidence and decision criteria to P1."
+    ],
+    "weakness": "Thresholds remain qualitative.",
+    "parts": [
+      "core.txt"
+    ]
+  },
+  {
+    "id": "P3",
+    "version": "1.0",
+    "name": "Demonstration-guided",
+    "technique": "few-shot",
+    "objective": "Test independent worked examples.",
+    "hypothesis": "Examples may alter abstention on conflicting evidence.",
+    "history": [
+      "Adds three fictional evidence summaries and final answers to P2."
+    ],
+    "weakness": "Example wording may anchor decisions.",
+    "parts": [
+      "core.txt",
+      "P3.txt"
+    ]
+  },
+  {
+    "id": "P4",
+    "version": "1.0",
+    "name": "Private systematic assessment",
+    "technique": "chain-of-thought instruction",
+    "objective": "Test an instruction to assess systematically before answering.",
+    "hypothesis": "Systematic assessment may reduce unsupported conclusions.",
+    "history": [
+      "Adds a private pre-answer assessment instruction to P2."
+    ],
+    "weakness": "Internal reasoning is unobservable.",
+    "parts": [
+      "core.txt",
+      "P4.txt"
+    ]
+  },
+  {
+    "id": "P5",
+    "version": "1.0",
+    "name": "Uncertainty-aware",
+    "technique": "uncertainty-aware zero-shot",
+    "objective": "Study abstention when support is insufficient.",
+    "hypothesis": "Coverage may fall while false rejections fall.",
+    "history": [
+      "Adds explicit missing-evidence and geography safeguards to P2."
+    ],
+    "weakness": "May abstain too often.",
+    "parts": [
+      "core.txt",
+      "P5.txt"
+    ]
+  },
+  {
+    "id": "P6",
+    "version": "1.0",
+    "name": "Development hybrid",
+    "technique": "refined hybrid",
+    "objective": "Test a development-informed evidence check.",
+    "hypothesis": "Comparing past maxima with recent examples may reduce unsupported claims.",
+    "history": [
+      "Builds on P4 with a development-derived evidence distinction."
+    ],
+    "weakness": "Sensitivity depends on the generator and history window.",
+    "parts": [
+      "core.txt",
+      "P4.txt",
+      "P6.txt"
+    ]
+  }
+]
