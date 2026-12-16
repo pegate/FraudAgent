@@ -1,5 +1,7 @@
 # SE421 research commands
 
+The final video uses saved results and requires no live commands; follow [DEMO_GUIDE.md](../DEMO_GUIDE.md). The commands below document the research workflow and include live experiment commands, so they are not part of the final demo.
+
 Use the repository root, .NET SDK 10, Python 3.10+ and optionally matplotlib for figures. The verified environment used SDK 10.0.301 and Python 3.13.15. The executable tests use no external test framework.
 
 ```powershell
@@ -42,3 +44,12 @@ Get-Content reports/confirmation/report.md
 ```
 
 The export writes CSV case rows and metrics, JSON summaries with confusion matrices and subgroup counts, a Markdown report, PNG figures and a grounding worksheet. The replay option prints all saved prompt conditions and repetitions for that ID. Preserve human annotations in a separate copy of grounding-template.csv. The exact formulas and paired-card analysis appear in EXPERIMENT_PROTOCOL.md.
+
+Generate the six-slide offline presentation and summarize a completed reviewer copy with the following commands.
+
+```powershell
+python research/presentation.py
+python research/review.py reports/confirmation/grounding-template.csv reports/confirmation/grounding-reviewed.csv
+```
+
+Create the reviewed CSV by copying the template and filling the five assessment columns. The review command matches sample keys and evidence, validates decision labels and reports the denominator of completed human reviews. A blank template yields an undefined supported-claim rate.

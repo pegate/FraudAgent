@@ -1,4 +1,5 @@
 """Generate the self-contained offline presentation from exported study data."""
+import base64
 import json
 import argparse
 import os
@@ -26,68 +27,69 @@ def fraction(m):
 
 
 def build():
-    summary=read("reports","confirmation","summary.json")
-    pilot=read("reports","pilot","cases.json")
-    historic=read("reports","historical","summary.json")["conditions"]["P0 r1"]
-    plan=read("research","frozen","confirmation.json")
-    first=read("research","frozen","pilot.json")["cases"][0]
-    replay=[r for r in pilot if r["id"]==first]
-    reference=next(r for r in replay if r["condition"]=="P2")
-    receipts={v["tool"]:v["value"] for v in reference["evidence"]}
-    history=receipts["GetCardStatistics"]
-    context=receipts["GetCountryRisk"]
-    inputs=read("research","datasets","development.json")
-    tx=next(t for t in inputs if t["id"]==first)
+    summary=read("reports","main30","summary.json")
+    saved=read("reports",summary["sourceStudy"],"cases.json")
+    by_slot={(r["id"],r["condition"],r["rep"]):r for r in saved}
+    example_id=next(tx for tx in summary["caseIds"]
+                    if by_slot[tx,"M2",1]["verdict"]!=by_slot[tx,"M4",1]["verdict"])
+    example=[by_slot[example_id,f"M{i}",1] for i in range(7)]
+    reference=by_slot[example_id,"M2",1]
+    inputs=read("research","datasets","heldout.json")
+    tx=next(t for t in inputs if t["id"]==example_id)
+    def graphic(filename, alt):
+        data=base64.b64encode((ROOT/"reports"/"main30"/filename).read_bytes()).decode("ascii")
+        return f'<img class="chart" alt="{escape(alt)}" src="data:image/png;base64,{data}">'
     sections=[]
     def slide(title, content):
         sections.append("<section><h1>"+escape(title)+"</h1>"+content+"</section>")
 
-    slide("Prompt-engineered fraud investigation",
-          '<p class="lead">How does the same analyst model decide when only its instructions change?</p>'
-          '<p>Suspicious synthetic card transactions · SE421 Prompt Engineering</p>'
+    slide("SE421: prompt-engineered fraud review",
+          '<p class="lead">Seven instructions, the same flagged synthetic transactions.</p>'
+          '<p>Final offline presentation · 30 fixed cases · one repetition · 210 terminal evaluations</p>'
           '<p>Üsküdar University · Samed Gökçenay, Mehmet Ali Onay and Yasin Çınar</p>')
-    slide("Three ways to ask for the same decision",
-          table(["Condition","Instruction"],[
-               ["P2 · Structured zero-shot","Compare current behavior with earlier card evidence."],
-               ["P3 · Few-shot","Use the same core plus three fictional worked examples."],
-               ["P4 · Systematic assessment","Use the same core plus a private evidence-checking instruction."]])+
-          f"<p>{len(plan['cases'])} held-out cases · {plan['design']['repetitions']} repetitions · seven conditions in total.</p>"
-          "<p>All conditions share the model, three tools, evidence availability, temperature and final JSON schema.</p>")
-    slide("A replayed development case",
-          f"<p class='lead'>{tx['amount']:,.2f} TL · {escape(tx['country'])} · {escape(tx['merchantCategory'])}</p>"
-          f"<p>Statistics show {history['transactionCount']} prior transactions and a {history['maxAmount']:,.2f} TL maximum. "
-          f"The risk tool returned {escape(context['risk'])} risk. Previous use of this country: {str(context['usedByCardBefore']).lower()}.</p>"+
-          table(["Prompt","Saved verdict"],[(r["condition"],r["verdict"]) for r in replay])+
-          "<p>The scorer labelled this case "+escape(reference["truth"])+". Only the scorer received that label.</p>")
+    slide("Method and prompt versions",
+          table(["Prompt","Instruction change"],[
+              ["M0","Original SE423 reference plus TL context"], ["M1","Basic zero-shot"],
+              ["M2","Structured zero-shot reference"], ["M3","M2 plus three Review-eligible examples"],
+              ["M4","M2 plus private systematic assessment"], ["M5","M2 plus uncertainty guidance"],
+              ["M6","M4 plus incomplete-history guidance"]])+
+          '<p>All conditions share one model, three read-only tools, the same cases and the same TL currency context.</p>')
+    slide("A saved case, with no API call",
+          f"<p class='lead'>{tx['amount']:,.2f} TL · {escape(tx['country'])} · {escape(tx['merchantCategory'])}</p>"+
+          table(["Prompt","Saved verdict"],[(r["condition"],r["verdict"]) for r in example])+
+          '<p>Illustrative case: the first frozen-order case where M2 and M4 differ. '
+          f"The scorer label is {escape(reference['truth'])}; it was kept outside model messages.</p>")
     rows=[]
-    for key,s in summary["conditions"].items():
-        if key.split()[0] in ("P2","P3","P4"):
-            m=s["metrics"]
-            rows.append([key,fraction(m["selective_accuracy"]),fraction(m["coverage"]),
-                         fraction(m["fraud_detection"]),fraction(m["uncertain_rate"])])
-    slide("Held-out comparison",
-          "<p>"+escape(summary["status"])+f" · {summary['attempted']}/{summary['expected']} case-runs attempted.</p>"+
-          table(["Condition","Correct / decided","Decided / attempted","Rejected / all fraud","Uncertain / valid"],rows)+
-          "<p>Each fraction retains its own denominator. Repetitions revisit the same transactions.</p>")
-    agreement=[(k,fraction(v["agreement"]),v["cards"]) for k,v in summary["paired"].items()
-               if " vs " in k and k.split()[0] in ("P2","P3","P4")]
-    slide("How repeatable were the verdicts?",
-          table(["Conditions compared","Equal verdicts / valid pairs","Distinct cards"],agreement)+
-          "<p>Agreement includes Uncertain. Card-level resampling keeps repeated transactions from the same card together.</p>"
-          "<p>As historical context, SE423 made "+fraction(historic["metrics"]["coverage"])+
-          " firm decisions and detected "+fraction(historic["metrics"]["fraud_detection"])+" actual frauds. That archive used a different population.</p>")
-    slide("What the evidence supports",
-          "<p class='lead'>Schema validity checks the answer's form. Grounding requires checking its claims.</p>"
-          "<p>Compare each explanation with the actual tool receipts. A derived ratio can be correct even when its number does not appear verbatim in a receipt.</p>"
-          "<p>The human grounding worksheet is pending. The synthetic country table, small matched sample and single hosted model limit generalization.</p>")
+    for key,s in summary["conditionsSummary"].items():
+        m=s["metrics"]
+        rows.append([key,fraction(m["selective_accuracy"]),fraction(m["coverage"]),
+                     fraction(m["fraud_detection"]),fraction(m["false_approval"])])
+    slide("Main comparison: 30 fixed cases",
+          table(["Prompt","Correct / decided","Decided / 30","Fraud detected","Fraud approved"],rows)+
+          '<p>209 valid decisions and one retained invalid-JSON output. M4 gained 2/30 correct firm decisions over M2; M3 gained 0/30.</p>')
+    slide("Decision quality and coverage",
+          graphic("decision-quality.png","Main study decision quality and coverage")+
+          '<p>Each prompt saw the same 30 cases. More firm decisions did not necessarily mean better fraud detection.</p>')
+    repeat=summary["feasibilityRepeatedAgreement"]
+    slide("Repeatability and evidence review",
+          table(["Feasibility prompt","Same verdict in two runs"],
+                [(key,fraction(value)) for key,value in repeat.items()])+
+          '<p>Repeatability comes from the separate 112-slot feasibility study. The main 30-case scope has one repetition.</p>'
+          '<p>The 21-row evidence-grounding worksheet is blank for human assessment.</p>')
+    slide("Conclusion and limits",
+          '<p class="lead">Prompt wording changed coverage and errors on matched synthetic cases.</p>'
+          '<p>The 30-case scope was adopted after collection began for time and free-endpoint request limits. '
+          'The original frozen manifest and all raw results remain preserved.</p>'
+          '<p>One hosted model, 19 cards, scripted labels and pending human grounding review limit generalization.</p>')
     page="""<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SE421 · Prompt-engineered fraud investigation</title>
+<title>SE421 · Final offline presentation</title>
 <style>
 *{box-sizing:border-box} body{background:#eff3f3;color:#172f37;margin:0;font:clamp(16px,2vw,25px)/1.5 'Source Sans 3',Segoe UI,sans-serif}
 main{max-width:1160px;margin:auto;padding:4vh 4vw 12vh}section{background:white;padding:clamp(24px,5vw,72px);min-height:73vh;border-top:7px solid #26636b}
 h1{font:600 clamp(32px,4.6vw,66px)/1.06 Georgia,serif;margin:0 0 .6em;letter-spacing:-.025em}
 p{max-width:58em}.lead{font-size:1.4em;color:#23565e}table{width:100%;border-collapse:collapse;text-align:left;font-size:.88em}
+.chart{display:block;max-width:100%;max-height:48vh;margin:auto;object-fit:contain}
 td,th{padding:.42em .6em;border-bottom:1px solid #cdd8d9}th{background:#e7eff0}nav{position:fixed;bottom:0;left:0;right:0;background:#eff3f3;display:flex;justify-content:center;align-items:center;gap:1em;padding:.55em}
 button{font:inherit;font-size:.83em;color:#fff;background:#245961;border:0;border-radius:4px;padding:.35em .9em;cursor:pointer}button:disabled{opacity:.45}
 @page{size:13.333in 7.5in;margin:.42in}

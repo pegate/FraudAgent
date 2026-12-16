@@ -1,4 +1,8 @@
-# Seven-minute demonstration
+# Archived feasibility-era demonstration notes
+
+The current seven-slide final presentation and video sequence are in [DEMO_GUIDE.md](../DEMO_GUIDE.md). The notes below describe the earlier feasibility demo and are retained for research history.
+
+Open reports/presentation.html in a browser. Use the arrow keys to move through the six slides. The deck works offline and its print layout supports PDF export. Regenerate it with `python research/presentation.py` after exporting the three reports.
 
 | Time | Action | Point to explain |
 |---|---|---|
