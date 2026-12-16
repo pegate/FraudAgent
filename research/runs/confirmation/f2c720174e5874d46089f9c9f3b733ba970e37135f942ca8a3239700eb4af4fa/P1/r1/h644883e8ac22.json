@@ -1,0 +1,123 @@
+{
+  "identity": "f2c720174e5874d46089f9c9f3b733ba970e37135f942ca8a3239700eb4af4fa",
+  "slot": {
+    "id": "h644883e8ac22",
+    "prompt": "P1",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "P1",
+    "version": "1.0",
+    "hash": "70a049ab53d87f1dce66cd8afb3465dc9012eb7dc6e13035a0f7c199be26b19a"
+  },
+  "input": {
+    "id": "h644883e8ac22",
+    "cardId": "h99bfe41b25c6",
+    "amount": 1301.95,
+    "country": "RU",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-19T17:23:00",
+    "triggeredRules": [
+      "HighRiskCountry"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Reject",
+      "reason": "The transaction is in Russia, a High-risk country never previously used by this card, and the amount of 1301.95 exceeds the card\u0027s historical maximum of 983.28. All prior activity was limited to Turkey with lower amounts.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 7,
+          "averageAmount": 748.39,
+          "maxAmount": 983.28,
+          "countries": [
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h6fad46eaa455",
+            "amount": 891.78,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-11-05T08:56:00"
+          },
+          {
+            "id": "hd98004f32aa9",
+            "amount": 429.38,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-31T20:53:00"
+          },
+          {
+            "id": "hb2686e903b68",
+            "amount": 866.21,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-26T20:11:00"
+          },
+          {
+            "id": "hfc2d525554fa",
+            "amount": 653.37,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-24T18:34:00"
+          },
+          {
+            "id": "h786130f25a29",
+            "amount": 983.28,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-11T18:21:00"
+          },
+          {
+            "id": "hddfa71d2a0a6",
+            "amount": 710.82,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-07T08:54:00"
+          },
+          {
+            "id": "h42a730a17286",
+            "amount": 703.91,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-04T20:13:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "RU",
+          "risk": "High",
+          "usedByCardBefore": false
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 7183
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "identity": "f2c720174e5874d46089f9c9f3b733ba970e37135f942ca8a3239700eb4af4fa",
+  "slot": {
+    "id": "h49b6c4c72019",
+    "prompt": "P5",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "P5",
+    "version": "1.0",
+    "hash": "4c031387fd8395e55aca96d048fba69994d266948673924d0a0898497d7d84fe"
+  },
+  "input": {
+    "id": "h49b6c4c72019",
+    "cardId": "h2e0ccecce552",
+    "amount": 4074.09,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-05T14:43:00",
+    "triggeredRules": [
+      "HighAmount"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Uncertain",
+      "reason": "The card has zero previous transactions and no history, so there is no prior behavior to compare against; TR is low-risk but unused by this card before, and the HighAmount flag alone is insufficient to reject.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 0,
+          "averageAmount": 0,
+          "maxAmount": 0,
+          "countries": [],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": []
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "TR",
+          "risk": "Low",
+          "usedByCardBefore": false
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 3940
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

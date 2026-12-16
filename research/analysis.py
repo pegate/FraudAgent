@@ -72,7 +72,8 @@ def historical(context):
                            verdict=None if r["Error"] else r["Verdict"], reason=r["Reason"],
                            condition="P0", version="SE423", rep=1, failure=r["Error"], operational=bool(r["Error"]),
                            requests=r["Requests"], tools=r["ToolCalls"], json_valid=None, schema_valid=None,
-                           evidence=context[r["TransactionId"]], evidence_source="reconstructed default tool views"))
+                           evidence=context[r["TransactionId"]], evidence_source="reconstructed default tool views",
+                           experiment_identity=None, prompt_hash=None, dataset_hash=None, model=None, duration_ms=None))
     return result
 
 
@@ -114,6 +115,8 @@ def live(name, manifest, raw):
                          verdict=finding.get("verdict"), reason=finding.get("reason"), failure=failure, operational=operational,
                          requests=sum(a["requests"] for a in attempts), tools=sum(o["toolCalls"] for o in partials) + outcome.get("toolCalls", 0),
                          json_valid=finding.get("jsonValid"), schema_valid=finding.get("schemaValid"),
+                         experiment_identity=identity, prompt_hash=conditions[key]["hash"], dataset_hash=manifest["datasetHash"],
+                         model=manifest["model"], duration_ms=outcome.get("milliseconds"),
                          evidence=outcome.get("evidence", []), evidence_source="actual terminal-attempt receipts"))
     return rows
 
@@ -134,14 +137,16 @@ def paired(a, b, ctx):
     if len(values) >= 2:
         draws = sorted(statistics.mean(itertools.chain.from_iterable(rng.choices(values, k=len(values)))) for _ in range(2000))
         interval = [draws[49], draws[1949]]
-    return dict(agreement=rate(sum(x["verdict"] == y["verdict"] for x, y in pairs), len(pairs)),
+    discordant=[{"id":x["id"],"truth":x["truth"],"first":x["verdict"],"second":y["verdict"]}
+                for x,y in pairs if x["verdict"]!=y["verdict"]]
+    return dict(agreement=rate(len(pairs)-len(discordant),len(pairs)), discordant=discordant,
                 correctness_difference=rate(sum(map(sum, values)), len(pairs)), cards=len(values), cluster_interval=interval)
 
 
 def numeric_flags(text, material):
     # Decimal equality handles 3753.90 versus JSON's 3753.9. The regex also accepts
     # thousands separators in prose. Ratios and derived quantities require review.
-    pattern = r"(?<![\w.])\d+(?:,\d{3})*(?:\.\d+)?(?!\w)"
+    pattern = r"(?<![\w.])\d+(?:,\d{3})*(?:\.\d+)?(?=(?:[xX×]\b|[^\w]|$))"
     references = {Decimal(n.replace(",", "")) for n in re.findall(pattern, json.dumps(material))}
     return sorted({n for n in re.findall(pattern, text) if Decimal(n.replace(",", "")) not in references})
 
@@ -234,7 +239,8 @@ def export(name, plot=True, replay_id=None):
     for filename, obj in (("cases", rows), ("summary", {"status":status, "expected":expected, "attempted":len(rows),
                            "conditions":summaries, "paired":pairs, "subgroups":{k:metrics(v) for k,v in sorted(subsets.items())}})):
         (path / (filename + ".json")).write_text(json.dumps(obj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    csv_write(path / "cases.csv", rows, ["id","condition","version","rep","truth","ambiguous","verdict","reason","json_valid","schema_valid","failure","requests","tools"])
+    csv_write(path / "cases.csv", rows, ["id","condition","version","prompt_hash","rep","model","experiment_identity","dataset_hash",
+                                         "truth","ambiguous","verdict","reason","json_valid","schema_valid","failure","requests","tools","duration_ms"])
     sheet = worksheet(rows, ctx)
     fields = ["transaction_id","prompt","version","repetition","evidence_source","available_evidence","explanation","numeric_claims_to_check",
               "supported_claims","unsupported_claims","contradictions","reviewer_decision","reviewer_notes"]
@@ -242,8 +248,16 @@ def export(name, plot=True, replay_id=None):
     csv_write(path / "grounding-template.csv", sheet, fields)
     flat = [dict(condition=k, metric=m, **v) for k,s in summaries.items() for m,v in s["metrics"].items()]
     csv_write(path / "metrics.csv", flat, ["condition","metric","n","d","value"])
-    lines = [f"# {status}", "", f"Attempted slots: {len(rows)} of {expected}.", "",
-             "| Condition | Metric | Numerator | Denominator | Value |","|---|---|---:|---:|---:|"]
+    lines = [f"# {status}", "", f"Attempted slots: {len(rows)} of {expected}. Unique cases: {len({r['id'] for r in rows})}.", "",
+             "| Condition | Valid decisions | Correct / decided | Decided / attempted | Rejected / all fraud | Approvals of fraud | Rejections of legitimate |",
+             "|---|---:|---:|---:|---:|---:|---:|"]
+    for k,s in summaries.items():
+        m=s["metrics"]
+        def counts(key):
+            v=m[key]
+            return f"{v['n']}/{v['d']}" if v["d"] else "undefined"
+        lines.append(f"| {k} | {m['uncertain_rate']['d']} | {counts('selective_accuracy')} | {counts('coverage')} | {counts('fraud_detection')} | {m['false_approval']['n']} | {m['false_rejection']['n']} |")
+    lines += ["", "## Metrics", "", "| Condition | Metric | Numerator | Denominator | Value |","|---|---|---:|---:|---:|---:|"]
     for r in flat:
         value = "undefined" if r["value"] is None else f"{r['value']:.4f}"
         lines.append(f"| {r['condition']} | {r['metric']} | {r['n']} | {r['d']} | {value} |")

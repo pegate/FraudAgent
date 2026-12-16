@@ -1,0 +1,146 @@
+{
+  "identity": "f2c720174e5874d46089f9c9f3b733ba970e37135f942ca8a3239700eb4af4fa",
+  "slot": {
+    "id": "hf57ab1950a82",
+    "prompt": "P1",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "P1",
+    "version": "1.0",
+    "hash": "70a049ab53d87f1dce66cd8afb3465dc9012eb7dc6e13035a0f7c199be26b19a"
+  },
+  "input": {
+    "id": "hf57ab1950a82",
+    "cardId": "h8a241bd790b7",
+    "amount": 2627.66,
+    "country": "IT",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-14T00:16:00",
+    "triggeredRules": [
+      "MediumRiskCountry"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "Italy is a medium-risk country but has been used by this card before, including a 2,806.61 transaction; the current amount of 2,627.66 is below the historical maximum of 3,103.68 and there are no transactions in the last 24 hours.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 12,
+          "averageAmount": 1182.75,
+          "maxAmount": 3103.68,
+          "countries": [
+            "ES",
+            "IT",
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h4ce704d8f6b5",
+            "amount": 1089.98,
+            "country": "ES",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-11-12T06:06:00"
+          },
+          {
+            "id": "h3863cd09532a",
+            "amount": 619.70,
+            "country": "ES",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-11-11T19:06:00"
+          },
+          {
+            "id": "h1ea1eac36497",
+            "amount": 1110.02,
+            "country": "ES",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-11-11T09:06:00"
+          },
+          {
+            "id": "h7ae6cb457ef9",
+            "amount": 2806.61,
+            "country": "IT",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-11-04T03:45:00"
+          },
+          {
+            "id": "h51f178b83156",
+            "amount": 1915.84,
+            "country": "ES",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-11-03T03:03:00"
+          },
+          {
+            "id": "h35b08619f42b",
+            "amount": 430.46,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-11-01T20:16:00"
+          },
+          {
+            "id": "h56f0f973a882",
+            "amount": 676.50,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-28T15:36:00"
+          },
+          {
+            "id": "h8d516d80a9e3",
+            "amount": 667.56,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-24T16:19:00"
+          },
+          {
+            "id": "hda7c4c52b90d",
+            "amount": 3103.68,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-12T15:18:00"
+          },
+          {
+            "id": "he7799d713a1e",
+            "amount": 736.78,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-09T08:46:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "IT",
+          "risk": "Medium",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 17461
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

@@ -131,3 +131,21 @@ class CommandTests(unittest.TestCase):
     def test_reject_another_endpoint(self):
         env=dict(self.env,LLM_BASE_URL="https://example.invalid/v1")
         self.assertIn("differs",self.cli("preflight",expected=1,env=env))
+
+    @unittest.skipUnless(os.name=="nt","Windows process sharing semantics")
+    def test_competing_process_refused(self):
+        import ctypes
+        from ctypes import wintypes
+        directory=self.root/"research/runs"
+        directory.mkdir(exist_ok=True)
+        api=ctypes.WinDLL("kernel32",use_last_error=True)
+        open_handle=api.CreateFileW
+        open_handle.argtypes=[wintypes.LPCWSTR,wintypes.DWORD,wintypes.DWORD,ctypes.c_void_p,
+                              wintypes.DWORD,wintypes.DWORD,wintypes.HANDLE]
+        open_handle.restype=wintypes.HANDLE
+        handle=open_handle(str(directory/"experiment.lock"),0xC0000000,0,None,4,0,None)
+        self.assertNotEqual(handle,ctypes.c_void_p(-1).value)
+        try:
+            self.assertIn("IOException",self.cli("run","pilot",expected=1))
+        finally:
+            api.CloseHandle(wintypes.HANDLE(handle))

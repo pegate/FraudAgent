@@ -1,0 +1,71 @@
+{
+  "identity": "f2c720174e5874d46089f9c9f3b733ba970e37135f942ca8a3239700eb4af4fa",
+  "slot": {
+    "id": "h49b6c4c72019",
+    "prompt": "P6",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "P6",
+    "version": "1.0",
+    "hash": "504a64146dd5dc3161077e9b3a7cd681cfeb2955463c07db657fd6f345f69f7a"
+  },
+  "input": {
+    "id": "h49b6c4c72019",
+    "cardId": "h2e0ccecce552",
+    "amount": 4074.09,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-05T14:43:00",
+    "triggeredRules": [
+      "HighAmount"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Uncertain",
+      "reason": "The card has zero prior transactions (max amount $0, no countries used), so there is no history to compare against. TR is low-risk but never used before, and the $4,074.09 Electronics purchase is the first activity, leaving insufficient evidence to approve or reject.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 0,
+          "averageAmount": 0,
+          "maxAmount": 0,
+          "countries": [],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": []
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "TR",
+          "risk": "Low",
+          "usedByCardBefore": false
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 5049
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

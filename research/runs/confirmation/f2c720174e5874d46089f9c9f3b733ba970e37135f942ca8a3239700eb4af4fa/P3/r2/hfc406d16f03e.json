@@ -1,0 +1,147 @@
+{
+  "identity": "f2c720174e5874d46089f9c9f3b733ba970e37135f942ca8a3239700eb4af4fa",
+  "slot": {
+    "id": "hfc406d16f03e",
+    "prompt": "P3",
+    "repetition": 2
+  },
+  "condition": {
+    "id": "P3",
+    "version": "1.0",
+    "hash": "9115b453ac6999c29f09ecf1386c89da6296c29b1ef90d2efb1f69655f714481"
+  },
+  "input": {
+    "id": "hfc406d16f03e",
+    "cardId": "h59665cdb74f5",
+    "amount": 3167.73,
+    "country": "AE",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-29T01:56:00",
+    "triggeredRules": [
+      "MediumRiskCountry",
+      "HighAmount"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "The 3167.73 TL charge is below the card\u0027s prior maximum of 5376.67 TL and near its 1855.41 TL average; AE is a medium-risk country the card has used before.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 11,
+          "averageAmount": 1855.41,
+          "maxAmount": 5376.67,
+          "countries": [
+            "TR",
+            "AE",
+            "GR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "he470d4245ec7",
+            "amount": 5376.67,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-24T13:41:00"
+          },
+          {
+            "id": "h04a76ed2ceea",
+            "amount": 2672.09,
+            "country": "AE",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-04T00:25:00"
+          },
+          {
+            "id": "ha11bd35cc63e",
+            "amount": 2410.73,
+            "country": "GR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-11-02T02:42:00"
+          },
+          {
+            "id": "h372a5d2d7ce6",
+            "amount": 690.70,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-27T11:43:00"
+          },
+          {
+            "id": "hf578f38b2661",
+            "amount": 5023.96,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-23T12:10:00"
+          },
+          {
+            "id": "h63610f44ca89",
+            "amount": 672.15,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-22T09:04:00"
+          },
+          {
+            "id": "hefc2e5e9c206",
+            "amount": 684.90,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-17T09:45:00"
+          },
+          {
+            "id": "h97b45a9ce5b9",
+            "amount": 993.21,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-12T17:51:00"
+          },
+          {
+            "id": "hfeefc87e139c",
+            "amount": 501.86,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-06T15:18:00"
+          },
+          {
+            "id": "h31d3cbf7616e",
+            "amount": 416.88,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-06T14:43:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "AE",
+          "risk": "Medium",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 10167
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

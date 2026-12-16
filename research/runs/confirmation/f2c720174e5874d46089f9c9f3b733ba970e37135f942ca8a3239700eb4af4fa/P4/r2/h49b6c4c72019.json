@@ -1,0 +1,71 @@
+{
+  "identity": "f2c720174e5874d46089f9c9f3b733ba970e37135f942ca8a3239700eb4af4fa",
+  "slot": {
+    "id": "h49b6c4c72019",
+    "prompt": "P4",
+    "repetition": 2
+  },
+  "condition": {
+    "id": "P4",
+    "version": "1.0",
+    "hash": "e51e84237e4a23bfaf29edecd53fe11ceb18d956010a58fbe5cbed557d36c1c0"
+  },
+  "input": {
+    "id": "h49b6c4c72019",
+    "cardId": "h2e0ccecce552",
+    "amount": 4074.09,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-05T14:43:00",
+    "triggeredRules": [
+      "HighAmount"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Uncertain",
+      "reason": "The card has no prior transaction history or statistics, and Turkey (TR) has never been used by this card before, so there is no earlier evidence to compare the high-amount electronics transaction against.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 0,
+          "averageAmount": 0,
+          "maxAmount": 0,
+          "countries": [],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": []
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "TR",
+          "risk": "Low",
+          "usedByCardBefore": false
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 4726
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}
