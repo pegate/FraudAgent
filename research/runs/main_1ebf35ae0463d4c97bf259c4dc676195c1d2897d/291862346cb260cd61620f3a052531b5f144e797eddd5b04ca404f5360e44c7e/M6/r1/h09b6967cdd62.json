@@ -1,0 +1,123 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "h09b6967cdd62",
+    "prompt": "M6",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M6",
+    "version": "2.0",
+    "hash": "5cf0b2858d555958262f27962194df275aac46d031433588c2018a57f23de3f7"
+  },
+  "input": {
+    "id": "h09b6967cdd62",
+    "cardId": "h8219be6b22a6",
+    "amount": 3533.65,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-01T11:50:00",
+    "triggeredRules": [
+      "HighAmount"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "The transaction is in TR (low risk, previously used by this card) and Electronics, matching prior card behavior; the 3533.65 TL amount is below the card\u0027s all-history maximum of 3585.30 TL, including a prior 3585.30 TL Electronics purchase in TR on 2026-10-18, with no transactions in the last 24 hours.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 7,
+          "averageAmount": 1122.58,
+          "maxAmount": 3585.30,
+          "countries": [
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h3ad450bb2b21",
+            "amount": 993.69,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-23T13:57:00"
+          },
+          {
+            "id": "h18dd80e88cd2",
+            "amount": 776.49,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-23T11:34:00"
+          },
+          {
+            "id": "hc0d2423eca54",
+            "amount": 586.64,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-22T19:49:00"
+          },
+          {
+            "id": "h39aa49f81d22",
+            "amount": 471.26,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-21T11:26:00"
+          },
+          {
+            "id": "h9e718e46f8a2",
+            "amount": 3585.30,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-18T12:46:00"
+          },
+          {
+            "id": "hf4ec6395b5d9",
+            "amount": 694.95,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-09T14:16:00"
+          },
+          {
+            "id": "h0b47b4e85c8d",
+            "amount": 749.71,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-07T20:47:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "TR",
+          "risk": "Low",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 10335
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

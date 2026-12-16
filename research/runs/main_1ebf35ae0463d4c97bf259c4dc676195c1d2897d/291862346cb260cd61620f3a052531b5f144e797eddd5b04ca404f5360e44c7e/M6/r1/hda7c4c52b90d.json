@@ -1,0 +1,95 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "hda7c4c52b90d",
+    "prompt": "M6",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M6",
+    "version": "2.0",
+    "hash": "5cf0b2858d555958262f27962194df275aac46d031433588c2018a57f23de3f7"
+  },
+  "input": {
+    "id": "hda7c4c52b90d",
+    "cardId": "h8a241bd790b7",
+    "amount": 3103.68,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-12T15:18:00",
+    "triggeredRules": [
+      "HighAmount"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Uncertain",
+      "reason": "The card has only 3 prior transactions, all in TR with a maximum of 736.78 TL, while the current 3103.68 TL Electronics purchase is over four times that historical maximum and in a new category; however, TR is low-risk and previously used, so the evidence is sparse and conflicting rather than strongly fraudulent.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 3,
+          "averageAmount": 590.87,
+          "maxAmount": 736.78,
+          "countries": [
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "he7799d713a1e",
+            "amount": 736.78,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-09T08:46:00"
+          },
+          {
+            "id": "h10f97b44cbbc",
+            "amount": 595.84,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-08T16:42:00"
+          },
+          {
+            "id": "h43f94128aab3",
+            "amount": 439.98,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-04T18:02:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "TR",
+          "risk": "Low",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 15613
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

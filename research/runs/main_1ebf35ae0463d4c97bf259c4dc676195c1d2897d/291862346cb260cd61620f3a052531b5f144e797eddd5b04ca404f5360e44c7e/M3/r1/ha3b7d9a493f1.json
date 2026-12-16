@@ -1,0 +1,146 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "ha3b7d9a493f1",
+    "prompt": "M3",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M3",
+    "version": "2.0",
+    "hash": "11a1ba06539ec2c456c01909ee3fa27daa6d07693702217a8273fec98857ecb4"
+  },
+  "input": {
+    "id": "ha3b7d9a493f1",
+    "cardId": "hd189affca3f6",
+    "amount": 1050.39,
+    "country": "VN",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-27T07:57:00",
+    "triggeredRules": [
+      "HighRiskCountry"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "VN is a previously used country for this card and the 1050.39 TL amount is well within the historical range (max 8936.78 TL), including a prior 1672.28 TL VN transaction.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 12,
+          "averageAmount": 2223.67,
+          "maxAmount": 8936.78,
+          "countries": [
+            "VN",
+            "RU",
+            "TR"
+          ],
+          "transactionsLast24h": 1
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "hf8b17e878ffb",
+            "amount": 1672.28,
+            "country": "VN",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-11-27T07:56:00"
+          },
+          {
+            "id": "hfcce4384e7ba",
+            "amount": 8936.78,
+            "country": "RU",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-11T07:10:00"
+          },
+          {
+            "id": "h031743f2c3ac",
+            "amount": 5227.78,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-07T17:06:00"
+          },
+          {
+            "id": "h1101c943eef9",
+            "amount": 531.61,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-31T21:35:00"
+          },
+          {
+            "id": "h483b9e12dbc0",
+            "amount": 998.81,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-27T20:28:00"
+          },
+          {
+            "id": "h7fabe177f7e1",
+            "amount": 5020.02,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-27T12:26:00"
+          },
+          {
+            "id": "hc2fd79e2b20f",
+            "amount": 896.23,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-23T13:56:00"
+          },
+          {
+            "id": "hb69b7fee7bf2",
+            "amount": 543.06,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-17T12:15:00"
+          },
+          {
+            "id": "h6295f5766214",
+            "amount": 635.59,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-07T21:28:00"
+          },
+          {
+            "id": "h4cf0f540eabb",
+            "amount": 872.71,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-07T13:22:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "VN",
+          "risk": "High",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 6253
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

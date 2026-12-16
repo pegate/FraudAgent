@@ -1,0 +1,145 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "h9ea97f716bbb",
+    "prompt": "M6",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M6",
+    "version": "2.0",
+    "hash": "5cf0b2858d555958262f27962194df275aac46d031433588c2018a57f23de3f7"
+  },
+  "input": {
+    "id": "h9ea97f716bbb",
+    "cardId": "h8219be6b22a6",
+    "amount": 2973.78,
+    "country": "ES",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-13T02:31:00",
+    "triggeredRules": [
+      "MediumRiskCountry"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "The transaction amount of 2973.78 TL is within the card\u0027s historical range (max 3704.24 TL, average 1833.58 TL across 11 transactions), and there are no transactions in the last 24 hours indicating velocity abuse. While Spain (ES) is a new, medium-risk country for this card, the amount is consistent with established behavior and there is no strong fraud signal.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 11,
+          "averageAmount": 1833.58,
+          "maxAmount": 3704.24,
+          "countries": [
+            "GR",
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h4672d101bfa5",
+            "amount": 2523.75,
+            "country": "GR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-11-08T00:46:00"
+          },
+          {
+            "id": "hdbf017110106",
+            "amount": 3704.24,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-05T13:59:00"
+          },
+          {
+            "id": "h402534a1a027",
+            "amount": 2549.67,
+            "country": "GR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-11-02T01:03:00"
+          },
+          {
+            "id": "h09b6967cdd62",
+            "amount": 3533.65,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-01T11:50:00"
+          },
+          {
+            "id": "h3ad450bb2b21",
+            "amount": 993.69,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-23T13:57:00"
+          },
+          {
+            "id": "h18dd80e88cd2",
+            "amount": 776.49,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-23T11:34:00"
+          },
+          {
+            "id": "hc0d2423eca54",
+            "amount": 586.64,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-22T19:49:00"
+          },
+          {
+            "id": "h39aa49f81d22",
+            "amount": 471.26,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-21T11:26:00"
+          },
+          {
+            "id": "h9e718e46f8a2",
+            "amount": 3585.30,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-18T12:46:00"
+          },
+          {
+            "id": "hf4ec6395b5d9",
+            "amount": 694.95,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-09T14:16:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "ES",
+          "risk": "Medium",
+          "usedByCardBefore": false
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 16014
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

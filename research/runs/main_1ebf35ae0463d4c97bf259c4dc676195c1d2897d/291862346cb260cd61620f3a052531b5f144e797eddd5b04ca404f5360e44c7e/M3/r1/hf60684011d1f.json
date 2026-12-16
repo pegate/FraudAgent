@@ -1,0 +1,168 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "hf60684011d1f",
+    "prompt": "M3",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M3",
+    "version": "2.0",
+    "hash": "11a1ba06539ec2c456c01909ee3fa27daa6d07693702217a8273fec98857ecb4"
+  },
+  "input": {
+    "id": "hf60684011d1f",
+    "cardId": "hbf6bf47b8a64",
+    "amount": 2747.90,
+    "country": "AE",
+    "merchantCategory": "Fuel",
+    "timestamp": "2026-11-18T00:22:00",
+    "triggeredRules": [
+      "MediumRiskCountry"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "The 2747.90 TL fuel charge closely matches the card\u0027s 2782.15 TL average across 13 prior transactions and is well below the 9301.78 TL maximum, despite AE being a new medium-risk country for this card.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 13,
+          "averageAmount": 2782.15,
+          "maxAmount": 9301.78,
+          "countries": [
+            "ES",
+            "TR",
+            "RU",
+            "IT"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h4f82f69de4d0",
+            "amount": 2682.27,
+            "country": "ES",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-11-14T01:57:00"
+          },
+          {
+            "id": "h46da1eb3f92f",
+            "amount": 3462.19,
+            "country": "ES",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-11-11T01:35:00"
+          },
+          {
+            "id": "h2557ffafaf4f",
+            "amount": 5561.05,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-08T11:09:00"
+          },
+          {
+            "id": "hbd0cb2a02e64",
+            "amount": 1183.47,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-11-04T15:56:00"
+          },
+          {
+            "id": "h018e32bf2eeb",
+            "amount": 9301.78,
+            "country": "RU",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-03T05:18:00"
+          },
+          {
+            "id": "h2ecfa2e31274",
+            "amount": 3708.33,
+            "country": "IT",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-11-03T01:27:00"
+          },
+          {
+            "id": "he244df5f2e41",
+            "amount": 797.85,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-25T14:39:00"
+          },
+          {
+            "id": "h9210c3603c27",
+            "amount": 737.70,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-23T15:15:00"
+          },
+          {
+            "id": "h4ddc54aab49a",
+            "amount": 817.74,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-23T08:04:00"
+          },
+          {
+            "id": "hbce2af9f0057",
+            "amount": 1004.34,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-16T17:30:00"
+          },
+          {
+            "id": "h615409981454",
+            "amount": 5128.68,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-14T14:04:00"
+          },
+          {
+            "id": "ha8f4b8ce30dd",
+            "amount": 1141.32,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-12T09:15:00"
+          },
+          {
+            "id": "h7668ce153ec9",
+            "amount": 641.20,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-11T10:49:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "AE",
+          "risk": "Medium",
+          "usedByCardBefore": false
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 10856
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

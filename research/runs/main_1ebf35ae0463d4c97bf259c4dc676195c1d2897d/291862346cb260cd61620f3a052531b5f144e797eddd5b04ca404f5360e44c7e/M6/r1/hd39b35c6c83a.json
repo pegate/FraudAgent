@@ -1,0 +1,125 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "hd39b35c6c83a",
+    "prompt": "M6",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M6",
+    "version": "2.0",
+    "hash": "5cf0b2858d555958262f27962194df275aac46d031433588c2018a57f23de3f7"
+  },
+  "input": {
+    "id": "hd39b35c6c83a",
+    "cardId": "h7aa08343aca9",
+    "amount": 3266.48,
+    "country": "ES",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-10T03:32:00",
+    "triggeredRules": [
+      "MediumRiskCountry",
+      "HighAmount"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "The transaction amount of 3266.48 TL is above the card\u0027s average (2513.56 TL) but well below its historical maximum of 10850.98 TL, and the card has prior international usage (VN). ES is a new medium-risk country with no 24-hour velocity, so the rule flags are not strongly corroborated by the history.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 7,
+          "averageAmount": 2513.56,
+          "maxAmount": 10850.98,
+          "countries": [
+            "VN",
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "he43910c72c9f",
+            "amount": 10850.98,
+            "country": "VN",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-11-05T13:52:00"
+          },
+          {
+            "id": "h73bff1fb03ae",
+            "amount": 878.77,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-11-01T21:32:00"
+          },
+          {
+            "id": "h601cd30c3921",
+            "amount": 1320.65,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-22T21:03:00"
+          },
+          {
+            "id": "h1a42fa901012",
+            "amount": 1264.36,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-19T18:59:00"
+          },
+          {
+            "id": "h4b9406435537",
+            "amount": 1235.13,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-19T11:37:00"
+          },
+          {
+            "id": "h373bbfe8622f",
+            "amount": 1295.67,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-14T21:11:00"
+          },
+          {
+            "id": "h84e0a8d3d66f",
+            "amount": 749.33,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-12T21:51:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "ES",
+          "risk": "Medium",
+          "usedByCardBefore": false
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 11604
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

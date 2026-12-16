@@ -1,0 +1,124 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "he79ec9e46dda",
+    "prompt": "M1",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M1",
+    "version": "2.0",
+    "hash": "32468037b15ad64bbcceffcc615e0525a089f20046f69eb21d19566f50029ed8"
+  },
+  "input": {
+    "id": "he79ec9e46dda",
+    "cardId": "hdcbb3192ac1f",
+    "amount": 3832.20,
+    "country": "ES",
+    "merchantCategory": "Clothing",
+    "timestamp": "2026-11-05T03:12:00",
+    "triggeredRules": [
+      "MediumRiskCountry",
+      "HighAmount"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Uncertain",
+      "reason": "The transaction amount of 3832.20 TL is double the card\u0027s average of 1914.04 TL and occurs in Spain, a medium-risk country never previously used by this card, though it remains below the historical maximum of 6975.82 TL with no transactions in the last 24 hours.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 7,
+          "averageAmount": 1914.04,
+          "maxAmount": 6975.82,
+          "countries": [
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "hc34b072992a5",
+            "amount": 1186.14,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-30T17:36:00"
+          },
+          {
+            "id": "h36c80f787f79",
+            "amount": 1026.91,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-26T11:42:00"
+          },
+          {
+            "id": "hae5dfc669cb1",
+            "amount": 984.14,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-24T15:10:00"
+          },
+          {
+            "id": "h6595c5a6df18",
+            "amount": 1269.32,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-20T11:34:00"
+          },
+          {
+            "id": "h68bb25ec766f",
+            "amount": 6975.82,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-18T18:33:00"
+          },
+          {
+            "id": "h7a8d90ca28cc",
+            "amount": 1111.90,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-17T10:56:00"
+          },
+          {
+            "id": "h6829480d4ef1",
+            "amount": 844.08,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-03T13:50:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "ES",
+          "risk": "Medium",
+          "usedByCardBefore": false
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 19852
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

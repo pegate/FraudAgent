@@ -1,0 +1,146 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "h7e6d32a56d09",
+    "prompt": "M5",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M5",
+    "version": "2.0",
+    "hash": "b5e9cfc9c3409b5073d67dfba58280c29ef0348943a14b18565b2f65d515c157"
+  },
+  "input": {
+    "id": "h7e6d32a56d09",
+    "cardId": "he9088f9b843e",
+    "amount": 1225.83,
+    "country": "ES",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-21T12:43:00",
+    "triggeredRules": [
+      "MediumRiskCountry"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "The card has previously used Spain (ES), a medium-risk but familiar country, and the 1225.83 TL grocery transaction is consistent with recent ES spending (1153.13 TL pharmacy and 1254.27 TL clothing on 2026-11-20) and well within the card\u0027s historical average (2401.69 TL) and maximum (6228.14 TL).",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 11,
+          "averageAmount": 2401.69,
+          "maxAmount": 6228.14,
+          "countries": [
+            "ES",
+            "IT",
+            "TR"
+          ],
+          "transactionsLast24h": 1
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h609022534996",
+            "amount": 1153.13,
+            "country": "ES",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-11-20T18:43:00"
+          },
+          {
+            "id": "h101ab0a4d870",
+            "amount": 1254.27,
+            "country": "ES",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-11-20T10:43:00"
+          },
+          {
+            "id": "h4c1500465c6d",
+            "amount": 4389.09,
+            "country": "IT",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-11-08T04:08:00"
+          },
+          {
+            "id": "hbdd385891ec1",
+            "amount": 1411.71,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-15T09:10:00"
+          },
+          {
+            "id": "hda63a5ee3566",
+            "amount": 1081.47,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-14T15:38:00"
+          },
+          {
+            "id": "h72ee306aa723",
+            "amount": 1064.35,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-13T09:50:00"
+          },
+          {
+            "id": "hd75424489112",
+            "amount": 1336.17,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-12T10:23:00"
+          },
+          {
+            "id": "h11c220c8ad4a",
+            "amount": 891.96,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-10T21:06:00"
+          },
+          {
+            "id": "hd692ab6be005",
+            "amount": 1519.83,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-10T15:46:00"
+          },
+          {
+            "id": "h6cfcf2e507e7",
+            "amount": 6088.49,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-06T15:50:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "ES",
+          "risk": "Medium",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 6964
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "h7fabe177f7e1",
+    "prompt": "M3",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M3",
+    "version": "2.0",
+    "hash": "11a1ba06539ec2c456c01909ee3fa27daa6d07693702217a8273fec98857ecb4"
+  },
+  "input": {
+    "id": "h7fabe177f7e1",
+    "cardId": "hd189affca3f6",
+    "amount": 5020.02,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-27T12:26:00",
+    "triggeredRules": [
+      "HighAmount"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Reject",
+      "reason": "The 5020.02 TL Electronics charge far exceeds the prior maximum of 909.81 TL across six previous transactions, despite Turkey being a familiar low-risk country.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 6,
+          "averageAmount": 716.13,
+          "maxAmount": 909.81,
+          "countries": [
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "hc2fd79e2b20f",
+            "amount": 896.23,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-23T13:56:00"
+          },
+          {
+            "id": "hb69b7fee7bf2",
+            "amount": 543.06,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-17T12:15:00"
+          },
+          {
+            "id": "h6295f5766214",
+            "amount": 635.59,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-07T21:28:00"
+          },
+          {
+            "id": "h4cf0f540eabb",
+            "amount": 872.71,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-07T13:22:00"
+          },
+          {
+            "id": "h5eeaffd14198",
+            "amount": 439.37,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-06T20:16:00"
+          },
+          {
+            "id": "h0b61a1ee04a3",
+            "amount": 909.81,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-05T11:46:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "TR",
+          "risk": "Low",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 6571
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

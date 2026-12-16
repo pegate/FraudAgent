@@ -1,0 +1,154 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "hd491f9bf5cea",
+    "prompt": "M3",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M3",
+    "version": "2.0",
+    "hash": "11a1ba06539ec2c456c01909ee3fa27daa6d07693702217a8273fec98857ecb4"
+  },
+  "input": {
+    "id": "hd491f9bf5cea",
+    "cardId": "h02603469cbe0",
+    "amount": 1274.85,
+    "country": "ES",
+    "merchantCategory": "Grocery",
+    "timestamp": "2026-11-24T07:45:00",
+    "triggeredRules": [
+      "MediumRiskCountry"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "The 1274.85 TL grocery charge in Spain closely matches an earlier same-day grocery purchase of 1295.58 TL in Spain, and Spain is a previously used country for this card.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 11,
+          "averageAmount": 1696.21,
+          "maxAmount": 3861.69,
+          "countries": [
+            "ES",
+            "GR",
+            "AE",
+            "TR"
+          ],
+          "transactionsLast24h": 2
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h34baccaf5616",
+            "amount": 1295.58,
+            "country": "ES",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-11-24T01:45:00"
+          },
+          {
+            "id": "h7824c8dfde92",
+            "amount": 1325.71,
+            "country": "ES",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-23T09:45:00"
+          },
+          {
+            "id": "h739280a6e33a",
+            "amount": 3861.69,
+            "country": "GR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-11-20T01:18:00"
+          },
+          {
+            "id": "haadbe6f72a1e",
+            "amount": 3008.62,
+            "country": "AE",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-11-19T01:36:00"
+          },
+          {
+            "id": "h416ac90c371c",
+            "amount": 3594.58,
+            "country": "GR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-11-07T01:59:00"
+          },
+          {
+            "id": "h966514430efc",
+            "amount": 704.31,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-29T16:34:00"
+          },
+          {
+            "id": "h9b940a67018c",
+            "amount": 825.15,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-23T17:53:00"
+          },
+          {
+            "id": "h4c781a9e5dc5",
+            "amount": 845.96,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-21T10:39:00"
+          },
+          {
+            "id": "h2c205fc7ee47",
+            "amount": 983.54,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-19T13:47:00"
+          },
+          {
+            "id": "h7b193458e4be",
+            "amount": 1109.95,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-17T11:25:00"
+          },
+          {
+            "id": "h930935227523",
+            "amount": 1103.21,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-07T14:48:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "ES",
+          "risk": "Medium",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 11242
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

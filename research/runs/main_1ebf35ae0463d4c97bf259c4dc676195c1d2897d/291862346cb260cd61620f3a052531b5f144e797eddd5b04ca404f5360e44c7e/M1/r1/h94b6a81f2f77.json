@@ -1,0 +1,147 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "h94b6a81f2f77",
+    "prompt": "M1",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M1",
+    "version": "2.0",
+    "hash": "32468037b15ad64bbcceffcc615e0525a089f20046f69eb21d19566f50029ed8"
+  },
+  "input": {
+    "id": "h94b6a81f2f77",
+    "cardId": "hc3eb646c28d2",
+    "amount": 8739.69,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-20T10:31:00",
+    "triggeredRules": [
+      "HighAmount"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "The transaction amount of 8739.69 TL is only slightly above the card\u0027s historical maximum of 8620.01 TL, Turkey is low-risk and previously used by this card, and the card has prior Electronics transactions in TR including 7535.32 TL and 7713.02 TL.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 13,
+          "averageAmount": 4126.18,
+          "maxAmount": 8620.01,
+          "countries": [
+            "ES",
+            "GR",
+            "TR",
+            "IT"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "hd1e10ed9c53d",
+            "amount": 5447.04,
+            "country": "ES",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-11-17T04:16:00"
+          },
+          {
+            "id": "h92a71a196d6f",
+            "amount": 4941.14,
+            "country": "GR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-15T01:44:00"
+          },
+          {
+            "id": "h30d3da6f722b",
+            "amount": 7535.32,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-11T17:40:00"
+          },
+          {
+            "id": "hc3f8574182ee",
+            "amount": 4544.79,
+            "country": "ES",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-05T04:49:00"
+          },
+          {
+            "id": "h681551c8547e",
+            "amount": 6914.83,
+            "country": "IT",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-11-05T03:47:00"
+          },
+          {
+            "id": "hb6a99ec583f5",
+            "amount": 1151.74,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-11-01T10:40:00"
+          },
+          {
+            "id": "hb5f60f0e7efb",
+            "amount": 1519.28,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-27T18:55:00"
+          },
+          {
+            "id": "h8ffddb5a9117",
+            "amount": 995.06,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-19T19:44:00"
+          },
+          {
+            "id": "hc73bfdcef08f",
+            "amount": 7713.02,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-16T15:04:00"
+          },
+          {
+            "id": "ha56dec28d943",
+            "amount": 1195.14,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-12T16:34:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "TR",
+          "risk": "Low",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 12462
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

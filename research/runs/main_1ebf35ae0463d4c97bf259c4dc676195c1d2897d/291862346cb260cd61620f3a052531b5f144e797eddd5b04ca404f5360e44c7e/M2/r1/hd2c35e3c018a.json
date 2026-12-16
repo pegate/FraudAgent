@@ -1,0 +1,149 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "hd2c35e3c018a",
+    "prompt": "M2",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M2",
+    "version": "2.0",
+    "hash": "7010f40eef199babb535bb909bfb2ab56b4787b18beb5a3130703ef4cbeb2f66"
+  },
+  "input": {
+    "id": "hd2c35e3c018a",
+    "cardId": "haca0c28a5224",
+    "amount": 6057.07,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-28T15:13:00",
+    "triggeredRules": [
+      "HighAmount"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "Turkey is a familiar low-risk country for this card, Electronics has been used before, and the 6057.07 TL amount is below the historical maximum of 9465.77 TL despite exceeding the average.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 20,
+          "averageAmount": 2138.62,
+          "maxAmount": 9465.77,
+          "countries": [
+            "DE",
+            "FR",
+            "IT",
+            "ID",
+            "NG",
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h15d0ba6e719f",
+            "amount": 1076.26,
+            "country": "DE",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-11-25T09:40:00"
+          },
+          {
+            "id": "h687b5eb949ee",
+            "amount": 1982.07,
+            "country": "DE",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-11-24T17:40:00"
+          },
+          {
+            "id": "hfabc15786b69",
+            "amount": 1488.23,
+            "country": "DE",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-11-24T09:40:00"
+          },
+          {
+            "id": "hd0daf393026f",
+            "amount": 1305.61,
+            "country": "FR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-11-14T08:58:00"
+          },
+          {
+            "id": "hf7381f21a542",
+            "amount": 1833.52,
+            "country": "FR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-11-14T00:58:00"
+          },
+          {
+            "id": "he4cd8aee4287",
+            "amount": 1073.84,
+            "country": "FR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-11-13T11:58:00"
+          },
+          {
+            "id": "h95e497d6b01f",
+            "amount": 4211.81,
+            "country": "IT",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-11-12T03:00:00"
+          },
+          {
+            "id": "h5abf8a0e7ef8",
+            "amount": 1104.59,
+            "country": "ID",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-09T14:24:00"
+          },
+          {
+            "id": "h33d41a0236b0",
+            "amount": 1969.15,
+            "country": "ID",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-11-09T14:22:00"
+          },
+          {
+            "id": "h49fc2eb0dc9a",
+            "amount": 2297.93,
+            "country": "ID",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-09T14:18:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "TR",
+          "risk": "Low",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 14289
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

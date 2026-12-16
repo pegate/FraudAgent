@@ -1,0 +1,138 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "h06830dc93b44",
+    "prompt": "M3",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M3",
+    "version": "2.0",
+    "hash": "11a1ba06539ec2c456c01909ee3fa27daa6d07693702217a8273fec98857ecb4"
+  },
+  "input": {
+    "id": "h06830dc93b44",
+    "cardId": "h74e13ee4ae24",
+    "amount": 713.32,
+    "country": "NG",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-24T04:55:00",
+    "triggeredRules": [
+      "HighRiskCountry"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "The 713.32 TL charge is below the card\u0027s prior maximum of 816.32 TL and Nigeria has been used before, including a transaction just two minutes earlier.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 9,
+          "averageAmount": 475.77,
+          "maxAmount": 816.32,
+          "countries": [
+            "NG",
+            "TR"
+          ],
+          "transactionsLast24h": 1
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "hcbd2b0a7bcbe",
+            "amount": 816.32,
+            "country": "NG",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-11-24T04:53:00"
+          },
+          {
+            "id": "h1f30c5ecef9a",
+            "amount": 287.52,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-31T10:16:00"
+          },
+          {
+            "id": "hf4cab86f0728",
+            "amount": 313.35,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-24T11:47:00"
+          },
+          {
+            "id": "h3255d5c187cd",
+            "amount": 612.93,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-19T14:32:00"
+          },
+          {
+            "id": "h79e41cd6d984",
+            "amount": 476.81,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-19T14:05:00"
+          },
+          {
+            "id": "h17ceb47d3fa8",
+            "amount": 383.04,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-13T21:01:00"
+          },
+          {
+            "id": "hab9f7f8aa2c2",
+            "amount": 500.43,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-13T08:25:00"
+          },
+          {
+            "id": "h6b0f11a292ec",
+            "amount": 578.45,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-12T20:02:00"
+          },
+          {
+            "id": "h639fcc2e5b6c",
+            "amount": 313.06,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-04T09:44:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "NG",
+          "risk": "High",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 6398
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

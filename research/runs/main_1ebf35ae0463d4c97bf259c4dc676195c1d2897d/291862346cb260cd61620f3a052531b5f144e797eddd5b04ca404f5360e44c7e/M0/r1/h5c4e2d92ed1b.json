@@ -1,0 +1,109 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "h5c4e2d92ed1b",
+    "prompt": "M0",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M0",
+    "version": "2.0",
+    "hash": "b1fa39605bfe410edce2f9c94e3a6e5378670e8c051d5ebedb83d74a5d8d5313"
+  },
+  "input": {
+    "id": "h5c4e2d92ed1b",
+    "cardId": "h72da29f13838",
+    "amount": 4066.34,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-14T12:00:00",
+    "triggeredRules": [
+      "HighAmount"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Reject",
+      "reason": "The transaction amount of 4066.34 TL is far above the card\u0027s historical maximum of 867.45 TL and average of 650.32 TL. Although Turkey is low-risk and previously used, the amount is an extreme outlier versus the card\u0027s five prior transactions.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 5,
+          "averageAmount": 650.32,
+          "maxAmount": 867.45,
+          "countries": [
+            "TR"
+          ],
+          "transactionsLast24h": 1
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h1e27104a4623",
+            "amount": 866.88,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-13T14:37:00"
+          },
+          {
+            "id": "h4ca20a327af4",
+            "amount": 657.57,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-11T13:03:00"
+          },
+          {
+            "id": "h2cd29a42079c",
+            "amount": 867.45,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-09T17:58:00"
+          },
+          {
+            "id": "h22ec996430d2",
+            "amount": 420.00,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-06T19:50:00"
+          },
+          {
+            "id": "h0eb5d22001c0",
+            "amount": 439.72,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-03T17:54:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "TR",
+          "risk": "Low",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 9567
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "hd2c35e3c018a",
+    "prompt": "M6",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M6",
+    "version": "2.0",
+    "hash": "5cf0b2858d555958262f27962194df275aac46d031433588c2018a57f23de3f7"
+  },
+  "input": {
+    "id": "hd2c35e3c018a",
+    "cardId": "haca0c28a5224",
+    "amount": 6057.07,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-28T15:13:00",
+    "triggeredRules": [
+      "HighAmount"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "TR is a known low-risk country for this card, and the card has prior TR Electronics spending (5588.39 TL on 2026-10-31). The current 6057.07 TL amount is below the all-history maximum of 9465.77 TL and aligns with established TR Electronics behavior, so the HighAmount flag alone does not indicate fraud.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 20,
+          "averageAmount": 2138.62,
+          "maxAmount": 9465.77,
+          "countries": [
+            "DE",
+            "FR",
+            "IT",
+            "ID",
+            "NG",
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h15d0ba6e719f",
+            "amount": 1076.26,
+            "country": "DE",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-11-25T09:40:00"
+          },
+          {
+            "id": "h687b5eb949ee",
+            "amount": 1982.07,
+            "country": "DE",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-11-24T17:40:00"
+          },
+          {
+            "id": "hfabc15786b69",
+            "amount": 1488.23,
+            "country": "DE",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-11-24T09:40:00"
+          },
+          {
+            "id": "hd0daf393026f",
+            "amount": 1305.61,
+            "country": "FR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-11-14T08:58:00"
+          },
+          {
+            "id": "hf7381f21a542",
+            "amount": 1833.52,
+            "country": "FR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-11-14T00:58:00"
+          },
+          {
+            "id": "he4cd8aee4287",
+            "amount": 1073.84,
+            "country": "FR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-11-13T11:58:00"
+          },
+          {
+            "id": "h95e497d6b01f",
+            "amount": 4211.81,
+            "country": "IT",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-11-12T03:00:00"
+          },
+          {
+            "id": "h5abf8a0e7ef8",
+            "amount": 1104.59,
+            "country": "ID",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-09T14:24:00"
+          },
+          {
+            "id": "h33d41a0236b0",
+            "amount": 1969.15,
+            "country": "ID",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-11-09T14:22:00"
+          },
+          {
+            "id": "h49fc2eb0dc9a",
+            "amount": 2297.93,
+            "country": "ID",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-09T14:18:00"
+          },
+          {
+            "id": "h7f2774108491",
+            "amount": 1755.13,
+            "country": "ID",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-11-09T14:18:00"
+          },
+          {
+            "id": "h2ac3722bec1b",
+            "amount": 1567.13,
+            "country": "ID",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-11-09T14:16:00"
+          },
+          {
+            "id": "ha4cb6bc421dd",
+            "amount": 9465.77,
+            "country": "NG",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-11-05T01:44:00"
+          },
+          {
+            "id": "h96a8b4c9c120",
+            "amount": 5588.39,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-31T13:00:00"
+          },
+          {
+            "id": "hfd02975157eb",
+            "amount": 1088.81,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-28T21:16:00"
+          },
+          {
+            "id": "h0d0379ec6403",
+            "amount": 817.57,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-17T14:04:00"
+          },
+          {
+            "id": "h0990f65f5a85",
+            "amount": 1210.58,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-14T11:20:00"
+          },
+          {
+            "id": "hd63b056086d8",
+            "amount": 900.49,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-13T19:14:00"
+          },
+          {
+            "id": "h7a81cca642d5",
+            "amount": 1107.78,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-10T20:16:00"
+          },
+          {
+            "id": "h962ddbf5e63e",
+            "amount": 927.77,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-08T10:32:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "TR",
+          "risk": "Low",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 7049
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

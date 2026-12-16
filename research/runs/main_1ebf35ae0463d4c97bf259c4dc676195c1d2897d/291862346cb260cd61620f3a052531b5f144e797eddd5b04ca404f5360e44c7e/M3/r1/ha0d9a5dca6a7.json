@@ -1,0 +1,116 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "ha0d9a5dca6a7",
+    "prompt": "M3",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M3",
+    "version": "2.0",
+    "hash": "11a1ba06539ec2c456c01909ee3fa27daa6d07693702217a8273fec98857ecb4"
+  },
+  "input": {
+    "id": "ha0d9a5dca6a7",
+    "cardId": "h29de90421f0e",
+    "amount": 3617.91,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-28T15:14:00",
+    "triggeredRules": [
+      "HighAmount"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Reject",
+      "reason": "The 3617.91 TL Electronics charge in TR far exceeds the prior maximum of 861.29 TL across 6 earlier transactions, despite TR being a familiar low-risk country.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 6,
+          "averageAmount": 669.84,
+          "maxAmount": 861.29,
+          "countries": [
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h5d7db3cbdae4",
+            "amount": 817.43,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-19T19:18:00"
+          },
+          {
+            "id": "he663ddd10c9e",
+            "amount": 861.29,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-17T09:25:00"
+          },
+          {
+            "id": "h91ce79df3950",
+            "amount": 455.89,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-13T11:18:00"
+          },
+          {
+            "id": "hc06fb1713ccc",
+            "amount": 486.11,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-10T16:42:00"
+          },
+          {
+            "id": "hb2203e91c894",
+            "amount": 670.93,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-06T18:05:00"
+          },
+          {
+            "id": "ha88f08802431",
+            "amount": 727.42,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-03T20:56:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "TR",
+          "risk": "Low",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 5823
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

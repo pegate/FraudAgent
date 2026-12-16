@@ -1,0 +1,95 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "hda7c4c52b90d",
+    "prompt": "M4",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M4",
+    "version": "2.0",
+    "hash": "1fee868caa38bfacd8c752427c847a19bd9a0cf301fb3965b52260d42c4b79a1"
+  },
+  "input": {
+    "id": "hda7c4c52b90d",
+    "cardId": "h8a241bd790b7",
+    "amount": 3103.68,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-12T15:18:00",
+    "triggeredRules": [
+      "HighAmount"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Uncertain",
+      "reason": "Turkey is low-risk and previously used by this card, but the 3103.68 TL Electronics transaction is over four times the card\u0027s historical maximum of 736.78 TL across only three prior transactions, making the evidence sparse and conflicting.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 3,
+          "averageAmount": 590.87,
+          "maxAmount": 736.78,
+          "countries": [
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "he7799d713a1e",
+            "amount": 736.78,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-09T08:46:00"
+          },
+          {
+            "id": "h10f97b44cbbc",
+            "amount": 595.84,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-08T16:42:00"
+          },
+          {
+            "id": "h43f94128aab3",
+            "amount": 439.98,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-04T18:02:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "TR",
+          "risk": "Low",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 6386
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

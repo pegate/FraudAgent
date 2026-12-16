@@ -1,0 +1,116 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "hf578f38b2661",
+    "prompt": "M1",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M1",
+    "version": "2.0",
+    "hash": "32468037b15ad64bbcceffcc615e0525a089f20046f69eb21d19566f50029ed8"
+  },
+  "input": {
+    "id": "hf578f38b2661",
+    "cardId": "h59665cdb74f5",
+    "amount": 5023.96,
+    "country": "TR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-10-23T12:10:00",
+    "triggeredRules": [
+      "HighAmount"
+    ]
+  },
+  "truth": "Legit",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Reject",
+      "reason": "The transaction amount of 5023.96 TL is over five times the card\u0027s historical maximum of 993.21 TL and far exceeds the 705.90 TL average, with no prior electronics purchases; although Turkey is low-risk and familiar, the extreme spending spike and new merchant category indicate likely fraud.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 6,
+          "averageAmount": 705.90,
+          "maxAmount": 993.21,
+          "countries": [
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h63610f44ca89",
+            "amount": 672.15,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-22T09:04:00"
+          },
+          {
+            "id": "hefc2e5e9c206",
+            "amount": 684.90,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-17T09:45:00"
+          },
+          {
+            "id": "h97b45a9ce5b9",
+            "amount": 993.21,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-12T17:51:00"
+          },
+          {
+            "id": "hfeefc87e139c",
+            "amount": 501.86,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-06T15:18:00"
+          },
+          {
+            "id": "h31d3cbf7616e",
+            "amount": 416.88,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-06T14:43:00"
+          },
+          {
+            "id": "h984290049b6a",
+            "amount": 966.38,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-03T08:00:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "TR",
+          "risk": "Low",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 9096
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

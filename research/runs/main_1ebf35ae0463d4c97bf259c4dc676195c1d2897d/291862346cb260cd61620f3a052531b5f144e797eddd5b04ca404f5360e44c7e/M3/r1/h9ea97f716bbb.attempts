@@ -1,0 +1,9 @@
+[
+  {
+    "state": "finished",
+    "requests": 3,
+    "failure": null,
+    "retryAt": null,
+    "partial": null
+  }
+]

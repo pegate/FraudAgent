@@ -1,0 +1,145 @@
+[
+  {
+    "state": "paused",
+    "requests": 2,
+    "failure": "timeout",
+    "retryAt": null,
+    "partial": {
+      "finding": {
+        "verdict": null,
+        "reason": null,
+        "jsonValid": null,
+        "schemaValid": null,
+        "failure": "timeout"
+      },
+      "evidence": [
+        {
+          "tool": "GetCardStatistics",
+          "value": {
+            "transactionCount": 8,
+            "averageAmount": 3032.16,
+            "maxAmount": 8620.01,
+            "countries": [
+              "TR"
+            ],
+            "transactionsLast24h": 0
+          }
+        },
+        {
+          "tool": "GetCardHistory",
+          "value": [
+            {
+              "id": "hb6a99ec583f5",
+              "amount": 1151.74,
+              "country": "TR",
+              "merchantCategory": "Pharmacy",
+              "timestamp": "2026-11-01T10:40:00"
+            },
+            {
+              "id": "hb5f60f0e7efb",
+              "amount": 1519.28,
+              "country": "TR",
+              "merchantCategory": "Grocery",
+              "timestamp": "2026-10-27T18:55:00"
+            },
+            {
+              "id": "h8ffddb5a9117",
+              "amount": 995.06,
+              "country": "TR",
+              "merchantCategory": "Grocery",
+              "timestamp": "2026-10-19T19:44:00"
+            },
+            {
+              "id": "hc73bfdcef08f",
+              "amount": 7713.02,
+              "country": "TR",
+              "merchantCategory": "Electronics",
+              "timestamp": "2026-10-16T15:04:00"
+            },
+            {
+              "id": "ha56dec28d943",
+              "amount": 1195.14,
+              "country": "TR",
+              "merchantCategory": "Grocery",
+              "timestamp": "2026-10-12T16:34:00"
+            },
+            {
+              "id": "h46fa4d041097",
+              "amount": 8620.01,
+              "country": "TR",
+              "merchantCategory": "Electronics",
+              "timestamp": "2026-10-11T19:41:00"
+            },
+            {
+              "id": "had1b5e51a88a",
+              "amount": 1880.32,
+              "country": "TR",
+              "merchantCategory": "Pharmacy",
+              "timestamp": "2026-10-07T17:03:00"
+            },
+            {
+              "id": "hbcfc032310da",
+              "amount": 1182.67,
+              "country": "TR",
+              "merchantCategory": "Pharmacy",
+              "timestamp": "2026-10-05T13:56:00"
+            }
+          ]
+        },
+        {
+          "tool": "GetCountryRisk",
+          "value": {
+            "country": "IT",
+            "risk": "Medium",
+            "usedByCardBefore": false
+          }
+        }
+      ],
+      "toolCalls": 3,
+      "milliseconds": 121623
+    }
+  },
+  {
+    "state": "paused",
+    "requests": 1,
+    "failure": "network",
+    "retryAt": null,
+    "partial": {
+      "finding": {
+        "verdict": null,
+        "reason": null,
+        "jsonValid": null,
+        "schemaValid": null,
+        "failure": "network"
+      },
+      "evidence": [],
+      "toolCalls": 0,
+      "milliseconds": 108
+    }
+  },
+  {
+    "state": "paused",
+    "requests": 1,
+    "failure": "network",
+    "retryAt": null,
+    "partial": {
+      "finding": {
+        "verdict": null,
+        "reason": null,
+        "jsonValid": null,
+        "schemaValid": null,
+        "failure": "network"
+      },
+      "evidence": [],
+      "toolCalls": 0,
+      "milliseconds": 117
+    }
+  },
+  {
+    "state": "finished",
+    "requests": 3,
+    "failure": null,
+    "retryAt": null,
+    "partial": null
+  }
+]

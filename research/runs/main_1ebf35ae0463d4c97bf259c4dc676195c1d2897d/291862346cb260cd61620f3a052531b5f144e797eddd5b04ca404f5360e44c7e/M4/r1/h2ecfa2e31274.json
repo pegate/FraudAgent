@@ -1,0 +1,124 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "h2ecfa2e31274",
+    "prompt": "M4",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M4",
+    "version": "2.0",
+    "hash": "1fee868caa38bfacd8c752427c847a19bd9a0cf301fb3965b52260d42c4b79a1"
+  },
+  "input": {
+    "id": "h2ecfa2e31274",
+    "cardId": "hbf6bf47b8a64",
+    "amount": 3708.33,
+    "country": "IT",
+    "merchantCategory": "Pharmacy",
+    "timestamp": "2026-11-03T01:27:00",
+    "triggeredRules": [
+      "MediumRiskCountry",
+      "HighAmount"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Reject",
+      "reason": "The card has only ever transacted in Turkey (TR) with an average of 1466.98 TL, but this transaction is in Italy (IT, medium risk, never used before) at a Pharmacy (new category) for 3708.33 TL\u20142.5\u00D7 the average\u2014triggering HighAmount and MediumRiskCountry flags.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 7,
+          "averageAmount": 1466.98,
+          "maxAmount": 5128.68,
+          "countries": [
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "he244df5f2e41",
+            "amount": 797.85,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-25T14:39:00"
+          },
+          {
+            "id": "h9210c3603c27",
+            "amount": 737.70,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-23T15:15:00"
+          },
+          {
+            "id": "h4ddc54aab49a",
+            "amount": 817.74,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-23T08:04:00"
+          },
+          {
+            "id": "hbce2af9f0057",
+            "amount": 1004.34,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-16T17:30:00"
+          },
+          {
+            "id": "h615409981454",
+            "amount": 5128.68,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-14T14:04:00"
+          },
+          {
+            "id": "ha8f4b8ce30dd",
+            "amount": 1141.32,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-12T09:15:00"
+          },
+          {
+            "id": "h7668ce153ec9",
+            "amount": 641.20,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-11T10:49:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "IT",
+          "risk": "Medium",
+          "usedByCardBefore": false
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 10838
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

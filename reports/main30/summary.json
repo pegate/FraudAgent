@@ -1,0 +1,977 @@
+{
+  "status": "Complete fixed-prefix scope; original 1400-slot manifest remains incomplete",
+  "sourceStudy": "main_1ebf35ae0463d4c97bf259c4dc676195c1d2897d",
+  "sourceManifestSha256": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "scopeAddendumSha256": "a554733068a2fbfff9ee2af302cdd1637019a5e3976ed890359d0e4cf8098085",
+  "caseIds": [
+    "hdab4cc81c0d7",
+    "hda7c4c52b90d",
+    "h09b6967cdd62",
+    "ha0d9a5dca6a7",
+    "h51f178b83156",
+    "h13aa8a0d4329",
+    "h9ea97f716bbb",
+    "haadbe6f72a1e",
+    "h031743f2c3ac",
+    "hca735a266b9a",
+    "h5c4e2d92ed1b",
+    "hd491f9bf5cea",
+    "h06830dc93b44",
+    "hd39b35c6c83a",
+    "h4f82f69de4d0",
+    "h7fabe177f7e1",
+    "he79ec9e46dda",
+    "ha3b7d9a493f1",
+    "hf60684011d1f",
+    "h3c5519f21649",
+    "he470d4245ec7",
+    "ha8b78cc8bfec",
+    "h2ecfa2e31274",
+    "ha812679afa27",
+    "hd2c35e3c018a",
+    "hf576ef9431b2",
+    "h7e6d32a56d09",
+    "h681551c8547e",
+    "h94b6a81f2f77",
+    "hf578f38b2661"
+  ],
+  "cases": 30,
+  "conditions": 7,
+  "repetitions": 1,
+  "terminalSlots": 210,
+  "validDecisions": 209,
+  "terminalFailures": [
+    {
+      "id": "ha8b78cc8bfec",
+      "condition": "M5",
+      "failure": "invalid-json"
+    }
+  ],
+  "scopeRequests": 440,
+  "mainArchiveTerminalSlots": 210,
+  "mainArchiveRequests": 440,
+  "uniqueCards": 19,
+  "conditionsSummary": {
+    "M0": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 4,
+          "Reject": 2,
+          "Uncertain": 11
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 10,
+          "d": 19,
+          "value": 0.5263157894736842
+        },
+        "coverage": {
+          "n": 19,
+          "d": 30,
+          "value": 0.6333333333333333
+        },
+        "uncertain_rate": {
+          "n": 11,
+          "d": 30,
+          "value": 0.36666666666666664
+        },
+        "fraud_precision": {
+          "n": 2,
+          "d": 7,
+          "value": 0.2857142857142857
+        },
+        "decided_fraud_recall": {
+          "n": 2,
+          "d": 6,
+          "value": 0.3333333333333333
+        },
+        "fraud_detection": {
+          "n": 2,
+          "d": 17,
+          "value": 0.11764705882352941
+        },
+        "false_approval": {
+          "n": 4,
+          "d": 17,
+          "value": 0.23529411764705882
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 13,
+          "value": 0.38461538461538464
+        },
+        "f1_decided": {
+          "n": 4,
+          "d": 13,
+          "value": 0.3076923076923077
+        },
+        "operational_failure": {
+          "n": 1,
+          "d": 30,
+          "value": 0.03333333333333333
+        },
+        "requests_per_case": {
+          "n": 67,
+          "d": 30,
+          "value": 2.2333333333333334
+        },
+        "tools_per_case": {
+          "n": 102,
+          "d": 30,
+          "value": 3.4
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {},
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 6,
+          "d": 30,
+          "value": 0.2
+        },
+        "flagged_ids": [
+          "hda7c4c52b90d",
+          "h9ea97f716bbb",
+          "h4f82f69de4d0",
+          "ha3b7d9a493f1",
+          "he470d4245ec7",
+          "h94b6a81f2f77"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    },
+    "M1": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 1,
+          "Uncertain": 9
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 9,
+          "d": 19,
+          "value": 0.47368421052631576
+        },
+        "coverage": {
+          "n": 19,
+          "d": 30,
+          "value": 0.6333333333333333
+        },
+        "uncertain_rate": {
+          "n": 11,
+          "d": 30,
+          "value": 0.36666666666666664
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 4,
+          "value": 0.25
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 8,
+          "value": 0.125
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 17,
+          "value": 0.058823529411764705
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 17,
+          "value": 0.4117647058823529
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 13,
+          "value": 0.23076923076923078
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 12,
+          "value": 0.16666666666666666
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 60,
+          "d": 30,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 90,
+          "d": 30,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {},
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 15,
+          "d": 30,
+          "value": 0.5
+        },
+        "flagged_ids": [
+          "hdab4cc81c0d7",
+          "hda7c4c52b90d",
+          "ha0d9a5dca6a7",
+          "h51f178b83156",
+          "h9ea97f716bbb",
+          "haadbe6f72a1e",
+          "h031743f2c3ac",
+          "hca735a266b9a",
+          "hd491f9bf5cea",
+          "h4f82f69de4d0",
+          "he79ec9e46dda",
+          "hf60684011d1f",
+          "he470d4245ec7",
+          "h2ecfa2e31274",
+          "ha812679afa27"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    },
+    "M2": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 1,
+          "Uncertain": 9
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 9,
+          "d": 21,
+          "value": 0.42857142857142855
+        },
+        "coverage": {
+          "n": 21,
+          "d": 30,
+          "value": 0.7
+        },
+        "uncertain_rate": {
+          "n": 9,
+          "d": 30,
+          "value": 0.3
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 8,
+          "value": 0.125
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 17,
+          "value": 0.058823529411764705
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 17,
+          "value": 0.4117647058823529
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 13,
+          "value": 0.38461538461538464
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 14,
+          "value": 0.14285714285714285
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 60,
+          "d": 30,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 90,
+          "d": 30,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {},
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 8,
+          "d": 30,
+          "value": 0.26666666666666666
+        },
+        "flagged_ids": [
+          "h09b6967cdd62",
+          "hca735a266b9a",
+          "h5c4e2d92ed1b",
+          "h4f82f69de4d0",
+          "h7fabe177f7e1",
+          "hf60684011d1f",
+          "he470d4245ec7",
+          "ha812679afa27"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    },
+    "M3": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 9,
+          "Reject": 1,
+          "Uncertain": 7
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 9,
+          "d": 23,
+          "value": 0.391304347826087
+        },
+        "coverage": {
+          "n": 23,
+          "d": 30,
+          "value": 0.7666666666666667
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 30,
+          "value": 0.23333333333333334
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 10,
+          "value": 0.1
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 17,
+          "value": 0.058823529411764705
+        },
+        "false_approval": {
+          "n": 9,
+          "d": 17,
+          "value": 0.5294117647058824
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 13,
+          "value": 0.38461538461538464
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 16,
+          "value": 0.125
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 69,
+          "d": 30,
+          "value": 2.3
+        },
+        "tools_per_case": {
+          "n": 107,
+          "d": 30,
+          "value": 3.566666666666667
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {},
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 2,
+          "d": 30,
+          "value": 0.06666666666666667
+        },
+        "flagged_ids": [
+          "he79ec9e46dda",
+          "hd2c35e3c018a"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    },
+    "M4": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 3,
+          "Uncertain": 7
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 11,
+          "d": 21,
+          "value": 0.5238095238095238
+        },
+        "coverage": {
+          "n": 21,
+          "d": 30,
+          "value": 0.7
+        },
+        "uncertain_rate": {
+          "n": 9,
+          "d": 30,
+          "value": 0.3
+        },
+        "fraud_precision": {
+          "n": 3,
+          "d": 6,
+          "value": 0.5
+        },
+        "decided_fraud_recall": {
+          "n": 3,
+          "d": 10,
+          "value": 0.3
+        },
+        "fraud_detection": {
+          "n": 3,
+          "d": 17,
+          "value": 0.17647058823529413
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 17,
+          "value": 0.4117647058823529
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 13,
+          "value": 0.23076923076923078
+        },
+        "f1_decided": {
+          "n": 6,
+          "d": 16,
+          "value": 0.375
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 62,
+          "d": 30,
+          "value": 2.066666666666667
+        },
+        "tools_per_case": {
+          "n": 93,
+          "d": 30,
+          "value": 3.1
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {},
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 11,
+          "d": 30,
+          "value": 0.36666666666666664
+        },
+        "flagged_ids": [
+          "hdab4cc81c0d7",
+          "h13aa8a0d4329",
+          "h9ea97f716bbb",
+          "hca735a266b9a",
+          "h5c4e2d92ed1b",
+          "h4f82f69de4d0",
+          "h7fabe177f7e1",
+          "hf60684011d1f",
+          "ha8b78cc8bfec",
+          "h2ecfa2e31274",
+          "h7e6d32a56d09"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    },
+    "M5": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 7,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 0,
+          "Uncertain": 10
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 7,
+          "d": 16,
+          "value": 0.4375
+        },
+        "coverage": {
+          "n": 16,
+          "d": 30,
+          "value": 0.5333333333333333
+        },
+        "uncertain_rate": {
+          "n": 13,
+          "d": 29,
+          "value": 0.4482758620689655
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 17,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 17,
+          "value": 0.4117647058823529
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 13,
+          "value": 0.15384615384615385
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 60,
+          "d": 30,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 90,
+          "d": 30,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 29,
+          "d": 30,
+          "value": 0.9666666666666667
+        },
+        "schema_valid": {
+          "n": 29,
+          "d": 30,
+          "value": 0.9666666666666667
+        }
+      },
+      "failures": {
+        "invalid-json": 1
+      },
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 11,
+          "d": 29,
+          "value": 0.3793103448275862
+        },
+        "flagged_ids": [
+          "hdab4cc81c0d7",
+          "hda7c4c52b90d",
+          "h09b6967cdd62",
+          "hca735a266b9a",
+          "h5c4e2d92ed1b",
+          "hd491f9bf5cea",
+          "hd39b35c6c83a",
+          "h7fabe177f7e1",
+          "hf60684011d1f",
+          "he470d4245ec7",
+          "h7e6d32a56d09"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 29,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    },
+    "M6": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 13,
+          "Reject": 0,
+          "Uncertain": 4
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 8,
+          "d": 23,
+          "value": 0.34782608695652173
+        },
+        "coverage": {
+          "n": 23,
+          "d": 30,
+          "value": 0.7666666666666667
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 30,
+          "value": 0.23333333333333334
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 13,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 17,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 13,
+          "d": 17,
+          "value": 0.7647058823529411
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 13,
+          "value": 0.15384615384615385
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 15,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 62,
+          "d": 30,
+          "value": 2.066666666666667
+        },
+        "tools_per_case": {
+          "n": 94,
+          "d": 30,
+          "value": 3.1333333333333333
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {},
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 18,
+          "d": 30,
+          "value": 0.6
+        },
+        "flagged_ids": [
+          "hdab4cc81c0d7",
+          "h09b6967cdd62",
+          "h51f178b83156",
+          "h9ea97f716bbb",
+          "haadbe6f72a1e",
+          "h031743f2c3ac",
+          "hca735a266b9a",
+          "h5c4e2d92ed1b",
+          "hd39b35c6c83a",
+          "h4f82f69de4d0",
+          "h7fabe177f7e1",
+          "he79ec9e46dda",
+          "he470d4245ec7",
+          "h2ecfa2e31274",
+          "ha812679afa27",
+          "hd2c35e3c018a",
+          "hf576ef9431b2",
+          "h7e6d32a56d09"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    }
+  },
+  "paired": {
+    "M3 minus M2": {
+      "agreement": {
+        "n": 26,
+        "d": 30,
+        "value": 0.8666666666666667
+      },
+      "discordant": [
+        {
+          "id": "h13aa8a0d4329",
+          "truth": "Fraud",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "he79ec9e46dda",
+          "truth": "Fraud",
+          "first": "Reject",
+          "second": "Uncertain"
+        },
+        {
+          "id": "h3c5519f21649",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        },
+        {
+          "id": "ha812679afa27",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        }
+      ],
+      "correctness_difference": {
+        "n": 0,
+        "d": 30,
+        "value": 0.0
+      },
+      "cards": 19,
+      "cluster_interval": [
+        -0.0967741935483871,
+        0.1
+      ]
+    },
+    "M4 minus M2": {
+      "agreement": {
+        "n": 26,
+        "d": 30,
+        "value": 0.8666666666666667
+      },
+      "discordant": [
+        {
+          "id": "hda7c4c52b90d",
+          "truth": "Legit",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "ha0d9a5dca6a7",
+          "truth": "Legit",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "h2ecfa2e31274",
+          "truth": "Fraud",
+          "first": "Reject",
+          "second": "Uncertain"
+        },
+        {
+          "id": "h681551c8547e",
+          "truth": "Fraud",
+          "first": "Reject",
+          "second": "Uncertain"
+        }
+      ],
+      "correctness_difference": {
+        "n": 2,
+        "d": 30,
+        "value": 0.06666666666666667
+      },
+      "cards": 19,
+      "cluster_interval": [
+        0,
+        0.14814814814814814
+      ]
+    }
+  },
+  "feasibilityRepeatedAgreement": {
+    "P0": {
+      "n": 7,
+      "d": 8,
+      "value": 0.875
+    },
+    "P1": {
+      "n": 7,
+      "d": 8,
+      "value": 0.875
+    },
+    "P2": {
+      "n": 7,
+      "d": 8,
+      "value": 0.875
+    },
+    "P3": {
+      "n": 7,
+      "d": 8,
+      "value": 0.875
+    },
+    "P4": {
+      "n": 8,
+      "d": 8,
+      "value": 1.0
+    },
+    "P5": {
+      "n": 8,
+      "d": 8,
+      "value": 1.0
+    },
+    "P6": {
+      "n": 8,
+      "d": 8,
+      "value": 1.0
+    }
+  },
+  "groundingWorksheetRows": 21,
+  "humanReview": "pending"
+}

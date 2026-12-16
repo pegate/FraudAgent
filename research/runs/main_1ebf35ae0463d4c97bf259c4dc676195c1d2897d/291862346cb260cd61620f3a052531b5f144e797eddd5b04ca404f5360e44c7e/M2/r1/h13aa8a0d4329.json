@@ -1,0 +1,139 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "h13aa8a0d4329",
+    "prompt": "M2",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M2",
+    "version": "2.0",
+    "hash": "7010f40eef199babb535bb909bfb2ab56b4787b18beb5a3130703ef4cbeb2f66"
+  },
+  "input": {
+    "id": "h13aa8a0d4329",
+    "cardId": "h22bb20e0391b",
+    "amount": 4735.50,
+    "country": "ES",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-26T03:39:00",
+    "triggeredRules": [
+      "MediumRiskCountry",
+      "HighAmount"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Reject",
+      "reason": "Reject. The 4735.50 TL transaction exceeds the card\u0027s historical maximum of 4406.91 TL and occurs in Spain (ES), a medium-risk country never previously used by this card, with all prior activity limited to GR and TR.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 9,
+          "averageAmount": 1809.42,
+          "maxAmount": 4406.91,
+          "countries": [
+            "GR",
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h5362029871d5",
+            "amount": 4406.91,
+            "country": "GR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-11-13T00:28:00"
+          },
+          {
+            "id": "h49709bff9bd3",
+            "amount": 1704.70,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-25T18:24:00"
+          },
+          {
+            "id": "h832f09891409",
+            "amount": 1549.69,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-17T20:12:00"
+          },
+          {
+            "id": "h0c3521d9981d",
+            "amount": 1350.64,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-14T08:09:00"
+          },
+          {
+            "id": "h8b2c55dacfba",
+            "amount": 1058.89,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-13T17:26:00"
+          },
+          {
+            "id": "h4faf537d428c",
+            "amount": 1846.32,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-12T20:17:00"
+          },
+          {
+            "id": "h51e4c89a91ab",
+            "amount": 1178.09,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-09T19:15:00"
+          },
+          {
+            "id": "hc2eac687a367",
+            "amount": 1443.58,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-08T08:52:00"
+          },
+          {
+            "id": "hfd553c00cd38",
+            "amount": 1745.99,
+            "country": "TR",
+            "merchantCategory": "Travel",
+            "timestamp": "2026-10-05T09:02:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "ES",
+          "risk": "Medium",
+          "usedByCardBefore": false
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 12397
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

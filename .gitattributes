@@ -2,3 +2,8 @@ src/Agent/SystemPrompt.cs text eol=lf
 research/** text eol=lf
 MAIN_STUDY_PROTOCOL.md text eol=lf
 reports/**/*.png binary
+SCOPE_30_ADDENDUM.md text eol=lf
+reports/main30/* text eol=lf
+reports/main30/*.png binary
+reports/main_*/* text eol=lf
+reports/main_*/*.png binary

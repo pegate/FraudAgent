@@ -1,0 +1,131 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "hf576ef9431b2",
+    "prompt": "M2",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M2",
+    "version": "2.0",
+    "hash": "7010f40eef199babb535bb909bfb2ab56b4787b18beb5a3130703ef4cbeb2f66"
+  },
+  "input": {
+    "id": "hf576ef9431b2",
+    "cardId": "h99bfe41b25c6",
+    "amount": 1257.92,
+    "country": "RU",
+    "merchantCategory": "Travel",
+    "timestamp": "2026-11-19T17:24:00",
+    "triggeredRules": [
+      "HighRiskCountry"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": false,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "Russia (RU) has been used by this card before, the amount 1257.92 TL is below the historical maximum of 1301.95 TL, and a prior RU transaction occurred just one minute earlier, indicating familiar travel behavior despite the high-risk country flag.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 8,
+          "averageAmount": 817.59,
+          "maxAmount": 1301.95,
+          "countries": [
+            "RU",
+            "TR"
+          ],
+          "transactionsLast24h": 1
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h644883e8ac22",
+            "amount": 1301.95,
+            "country": "RU",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-11-19T17:23:00"
+          },
+          {
+            "id": "h6fad46eaa455",
+            "amount": 891.78,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-11-05T08:56:00"
+          },
+          {
+            "id": "hd98004f32aa9",
+            "amount": 429.38,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-31T20:53:00"
+          },
+          {
+            "id": "hb2686e903b68",
+            "amount": 866.21,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-26T20:11:00"
+          },
+          {
+            "id": "hfc2d525554fa",
+            "amount": 653.37,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-24T18:34:00"
+          },
+          {
+            "id": "h786130f25a29",
+            "amount": 983.28,
+            "country": "TR",
+            "merchantCategory": "Restaurant",
+            "timestamp": "2026-10-11T18:21:00"
+          },
+          {
+            "id": "hddfa71d2a0a6",
+            "amount": 710.82,
+            "country": "TR",
+            "merchantCategory": "Pharmacy",
+            "timestamp": "2026-10-07T08:54:00"
+          },
+          {
+            "id": "h42a730a17286",
+            "amount": 703.91,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-04T20:13:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "RU",
+          "risk": "High",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 14012
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

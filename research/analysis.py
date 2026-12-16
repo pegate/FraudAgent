@@ -175,7 +175,7 @@ def worksheet(rows, ctx):
         chosen.append(dict(transaction_id=r["id"], prompt=r["condition"], version=r["version"], repetition=r["rep"],
                            evidence_source=r["evidence_source"], available_evidence=json.dumps(material),
                            explanation=r["reason"], numeric_claims_to_check=" | ".join(flags),
-                           currency_symbols_to_check=" | ".join(sorted(set(re.findall(r"[$€£¥]", r["reason"])))),
+                           currency_symbols_to_check=" | ".join(sorted(set(re.findall(r"[$€£¥]|\b(?:USD|dollars?)\b", r["reason"], re.IGNORECASE)))),
                            currency_error="", supported_claims="", unsupported_claims="", contradictions="",
                            reviewer_decision="", reviewer_notes=""))
     return chosen

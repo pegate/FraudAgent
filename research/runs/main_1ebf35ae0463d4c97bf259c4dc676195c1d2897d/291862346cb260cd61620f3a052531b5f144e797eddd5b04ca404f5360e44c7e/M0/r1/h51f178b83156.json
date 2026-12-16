@@ -1,0 +1,123 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "h51f178b83156",
+    "prompt": "M0",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M0",
+    "version": "2.0",
+    "hash": "b1fa39605bfe410edce2f9c94e3a6e5378670e8c051d5ebedb83d74a5d8d5313"
+  },
+  "input": {
+    "id": "h51f178b83156",
+    "cardId": "h8a241bd790b7",
+    "amount": 1915.84,
+    "country": "ES",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-03T03:03:00",
+    "triggeredRules": [
+      "MediumRiskCountry"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Uncertain",
+      "reason": "The card has only 7 transactions, all in TR, and ES is a Medium-risk country never used before. The amount 1915.84 TL is above the 950.11 TL average but below the 3103.68 TL max, Entertainment is a known category, and there are no recent transactions, making the evidence mixed.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 7,
+          "averageAmount": 950.11,
+          "maxAmount": 3103.68,
+          "countries": [
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h35b08619f42b",
+            "amount": 430.46,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-11-01T20:16:00"
+          },
+          {
+            "id": "h56f0f973a882",
+            "amount": 676.50,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-28T15:36:00"
+          },
+          {
+            "id": "h8d516d80a9e3",
+            "amount": 667.56,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-24T16:19:00"
+          },
+          {
+            "id": "hda7c4c52b90d",
+            "amount": 3103.68,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-12T15:18:00"
+          },
+          {
+            "id": "he7799d713a1e",
+            "amount": 736.78,
+            "country": "TR",
+            "merchantCategory": "Grocery",
+            "timestamp": "2026-10-09T08:46:00"
+          },
+          {
+            "id": "h10f97b44cbbc",
+            "amount": 595.84,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-08T16:42:00"
+          },
+          {
+            "id": "h43f94128aab3",
+            "amount": 439.98,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-04T18:02:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "ES",
+          "risk": "Medium",
+          "usedByCardBefore": false
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 12997
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

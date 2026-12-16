@@ -1,0 +1,137 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "h3c5519f21649",
+    "prompt": "M0",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M0",
+    "version": "2.0",
+    "hash": "b1fa39605bfe410edce2f9c94e3a6e5378670e8c051d5ebedb83d74a5d8d5313"
+  },
+  "input": {
+    "id": "h3c5519f21649",
+    "cardId": "hca60bc629a40",
+    "amount": 1110.24,
+    "country": "GR",
+    "merchantCategory": "Electronics",
+    "timestamp": "2026-11-09T00:57:00",
+    "triggeredRules": [
+      "MediumRiskCountry"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Uncertain",
+      "reason": "The card has only used TR before, while GR is Medium risk and never used (amount 1110.24 TL is within history max 2014.03 TL and matches Electronics category, with 0 transactions in last 24h).",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 9,
+          "averageAmount": 596.31,
+          "maxAmount": 2014.03,
+          "countries": [
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h5de753092c79",
+            "amount": 2014.03,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-31T11:53:00"
+          },
+          {
+            "id": "h2d1d87080f11",
+            "amount": 485.64,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-31T10:27:00"
+          },
+          {
+            "id": "h9c2270e7677a",
+            "amount": 518.18,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-29T21:02:00"
+          },
+          {
+            "id": "h466d49e695a2",
+            "amount": 261.44,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-29T16:27:00"
+          },
+          {
+            "id": "h1576810bc7ab",
+            "amount": 552.04,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-22T18:35:00"
+          },
+          {
+            "id": "hd809092f2920",
+            "amount": 392.25,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-21T16:28:00"
+          },
+          {
+            "id": "h68d56fcc35a9",
+            "amount": 543.28,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-21T12:47:00"
+          },
+          {
+            "id": "h2fc489984ad9",
+            "amount": 325.40,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-10T10:05:00"
+          },
+          {
+            "id": "h37e37628f0ee",
+            "amount": 274.55,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-07T19:54:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "GR",
+          "risk": "Medium",
+          "usedByCardBefore": false
+        }
+      }
+    ],
+    "toolCalls": 3,
+    "milliseconds": 9306
+  },
+  "requests": 2,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 2,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

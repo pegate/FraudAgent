@@ -1,0 +1,153 @@
+{
+  "identity": "291862346cb260cd61620f3a052531b5f144e797eddd5b04ca404f5360e44c7e",
+  "slot": {
+    "id": "ha812679afa27",
+    "prompt": "M6",
+    "repetition": 1
+  },
+  "condition": {
+    "id": "M6",
+    "version": "2.0",
+    "hash": "5cf0b2858d555958262f27962194df275aac46d031433588c2018a57f23de3f7"
+  },
+  "input": {
+    "id": "ha812679afa27",
+    "cardId": "hca60bc629a40",
+    "amount": 1260.65,
+    "country": "ES",
+    "merchantCategory": "Entertainment",
+    "timestamp": "2026-11-10T03:02:00",
+    "triggeredRules": [
+      "MediumRiskCountry"
+    ]
+  },
+  "truth": "Fraud",
+  "ambiguous": true,
+  "outcome": {
+    "finding": {
+      "verdict": "Approve",
+      "reason": "The amount (1260.65 TL) is within the card\u0027s historical range (max 2014.03 TL), Entertainment is a previously used category, and ES shares the same Medium risk level as GR which the card has used before; zero transactions in the last 24 hours shows no velocity concern.",
+      "jsonValid": true,
+      "schemaValid": true,
+      "failure": null
+    },
+    "evidence": [
+      {
+        "tool": "GetCardStatistics",
+        "value": {
+          "transactionCount": 10,
+          "averageAmount": 647.70,
+          "maxAmount": 2014.03,
+          "countries": [
+            "GR",
+            "TR"
+          ],
+          "transactionsLast24h": 0
+        }
+      },
+      {
+        "tool": "GetCardHistory",
+        "value": [
+          {
+            "id": "h3c5519f21649",
+            "amount": 1110.24,
+            "country": "GR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-11-09T00:57:00"
+          },
+          {
+            "id": "h5de753092c79",
+            "amount": 2014.03,
+            "country": "TR",
+            "merchantCategory": "Electronics",
+            "timestamp": "2026-10-31T11:53:00"
+          },
+          {
+            "id": "h2d1d87080f11",
+            "amount": 485.64,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-31T10:27:00"
+          },
+          {
+            "id": "h9c2270e7677a",
+            "amount": 518.18,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-29T21:02:00"
+          },
+          {
+            "id": "h466d49e695a2",
+            "amount": 261.44,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-29T16:27:00"
+          },
+          {
+            "id": "h1576810bc7ab",
+            "amount": 552.04,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-22T18:35:00"
+          },
+          {
+            "id": "hd809092f2920",
+            "amount": 392.25,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-21T16:28:00"
+          },
+          {
+            "id": "h68d56fcc35a9",
+            "amount": 543.28,
+            "country": "TR",
+            "merchantCategory": "Fuel",
+            "timestamp": "2026-10-21T12:47:00"
+          },
+          {
+            "id": "h2fc489984ad9",
+            "amount": 325.40,
+            "country": "TR",
+            "merchantCategory": "Entertainment",
+            "timestamp": "2026-10-10T10:05:00"
+          },
+          {
+            "id": "h37e37628f0ee",
+            "amount": 274.55,
+            "country": "TR",
+            "merchantCategory": "Clothing",
+            "timestamp": "2026-10-07T19:54:00"
+          }
+        ]
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "ES",
+          "risk": "Medium",
+          "usedByCardBefore": false
+        }
+      },
+      {
+        "tool": "GetCountryRisk",
+        "value": {
+          "country": "GR",
+          "risk": "Medium",
+          "usedByCardBefore": true
+        }
+      }
+    ],
+    "toolCalls": 4,
+    "milliseconds": 22994
+  },
+  "requests": 3,
+  "attempts": [
+    {
+      "state": "finished",
+      "requests": 3,
+      "failure": null,
+      "retryAt": null,
+      "partial": null
+    }
+  ]
+}

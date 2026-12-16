@@ -1,0 +1,7287 @@
+{
+  "status": "Main held-out study (preliminary)",
+  "expected": 1400,
+  "attempted": 210,
+  "conditions": {
+    "M0 r1": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 4,
+          "Reject": 2,
+          "Uncertain": 11
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 10,
+          "d": 19,
+          "value": 0.5263157894736842
+        },
+        "coverage": {
+          "n": 19,
+          "d": 30,
+          "value": 0.6333333333333333
+        },
+        "uncertain_rate": {
+          "n": 11,
+          "d": 30,
+          "value": 0.36666666666666664
+        },
+        "fraud_precision": {
+          "n": 2,
+          "d": 7,
+          "value": 0.2857142857142857
+        },
+        "decided_fraud_recall": {
+          "n": 2,
+          "d": 6,
+          "value": 0.3333333333333333
+        },
+        "fraud_detection": {
+          "n": 2,
+          "d": 17,
+          "value": 0.11764705882352941
+        },
+        "false_approval": {
+          "n": 4,
+          "d": 17,
+          "value": 0.23529411764705882
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 13,
+          "value": 0.38461538461538464
+        },
+        "f1_decided": {
+          "n": 4,
+          "d": 13,
+          "value": 0.3076923076923077
+        },
+        "operational_failure": {
+          "n": 1,
+          "d": 30,
+          "value": 0.03333333333333333
+        },
+        "requests_per_case": {
+          "n": 67,
+          "d": 30,
+          "value": 2.2333333333333334
+        },
+        "tools_per_case": {
+          "n": 102,
+          "d": 30,
+          "value": 3.4
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {},
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 6,
+          "d": 30,
+          "value": 0.2
+        },
+        "flagged_ids": [
+          "hda7c4c52b90d",
+          "h9ea97f716bbb",
+          "h4f82f69de4d0",
+          "ha3b7d9a493f1",
+          "he470d4245ec7",
+          "h94b6a81f2f77"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    },
+    "M1 r1": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 1,
+          "Uncertain": 9
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 9,
+          "d": 19,
+          "value": 0.47368421052631576
+        },
+        "coverage": {
+          "n": 19,
+          "d": 30,
+          "value": 0.6333333333333333
+        },
+        "uncertain_rate": {
+          "n": 11,
+          "d": 30,
+          "value": 0.36666666666666664
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 4,
+          "value": 0.25
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 8,
+          "value": 0.125
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 17,
+          "value": 0.058823529411764705
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 17,
+          "value": 0.4117647058823529
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 13,
+          "value": 0.23076923076923078
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 12,
+          "value": 0.16666666666666666
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 60,
+          "d": 30,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 90,
+          "d": 30,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {},
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 15,
+          "d": 30,
+          "value": 0.5
+        },
+        "flagged_ids": [
+          "hdab4cc81c0d7",
+          "hda7c4c52b90d",
+          "ha0d9a5dca6a7",
+          "h51f178b83156",
+          "h9ea97f716bbb",
+          "haadbe6f72a1e",
+          "h031743f2c3ac",
+          "hca735a266b9a",
+          "hd491f9bf5cea",
+          "h4f82f69de4d0",
+          "he79ec9e46dda",
+          "hf60684011d1f",
+          "he470d4245ec7",
+          "h2ecfa2e31274",
+          "ha812679afa27"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    },
+    "M2 r1": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 1,
+          "Uncertain": 9
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 9,
+          "d": 21,
+          "value": 0.42857142857142855
+        },
+        "coverage": {
+          "n": 21,
+          "d": 30,
+          "value": 0.7
+        },
+        "uncertain_rate": {
+          "n": 9,
+          "d": 30,
+          "value": 0.3
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 8,
+          "value": 0.125
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 17,
+          "value": 0.058823529411764705
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 17,
+          "value": 0.4117647058823529
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 13,
+          "value": 0.38461538461538464
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 14,
+          "value": 0.14285714285714285
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 60,
+          "d": 30,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 90,
+          "d": 30,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {},
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 8,
+          "d": 30,
+          "value": 0.26666666666666666
+        },
+        "flagged_ids": [
+          "h09b6967cdd62",
+          "hca735a266b9a",
+          "h5c4e2d92ed1b",
+          "h4f82f69de4d0",
+          "h7fabe177f7e1",
+          "hf60684011d1f",
+          "he470d4245ec7",
+          "ha812679afa27"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    },
+    "M3 r1": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 9,
+          "Reject": 1,
+          "Uncertain": 7
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 9,
+          "d": 23,
+          "value": 0.391304347826087
+        },
+        "coverage": {
+          "n": 23,
+          "d": 30,
+          "value": 0.7666666666666667
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 30,
+          "value": 0.23333333333333334
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 10,
+          "value": 0.1
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 17,
+          "value": 0.058823529411764705
+        },
+        "false_approval": {
+          "n": 9,
+          "d": 17,
+          "value": 0.5294117647058824
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 13,
+          "value": 0.38461538461538464
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 16,
+          "value": 0.125
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 69,
+          "d": 30,
+          "value": 2.3
+        },
+        "tools_per_case": {
+          "n": 107,
+          "d": 30,
+          "value": 3.566666666666667
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {},
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 2,
+          "d": 30,
+          "value": 0.06666666666666667
+        },
+        "flagged_ids": [
+          "he79ec9e46dda",
+          "hd2c35e3c018a"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    },
+    "M4 r1": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 3,
+          "Uncertain": 7
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 11,
+          "d": 21,
+          "value": 0.5238095238095238
+        },
+        "coverage": {
+          "n": 21,
+          "d": 30,
+          "value": 0.7
+        },
+        "uncertain_rate": {
+          "n": 9,
+          "d": 30,
+          "value": 0.3
+        },
+        "fraud_precision": {
+          "n": 3,
+          "d": 6,
+          "value": 0.5
+        },
+        "decided_fraud_recall": {
+          "n": 3,
+          "d": 10,
+          "value": 0.3
+        },
+        "fraud_detection": {
+          "n": 3,
+          "d": 17,
+          "value": 0.17647058823529413
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 17,
+          "value": 0.4117647058823529
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 13,
+          "value": 0.23076923076923078
+        },
+        "f1_decided": {
+          "n": 6,
+          "d": 16,
+          "value": 0.375
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 62,
+          "d": 30,
+          "value": 2.066666666666667
+        },
+        "tools_per_case": {
+          "n": 93,
+          "d": 30,
+          "value": 3.1
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {},
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 11,
+          "d": 30,
+          "value": 0.36666666666666664
+        },
+        "flagged_ids": [
+          "hdab4cc81c0d7",
+          "h13aa8a0d4329",
+          "h9ea97f716bbb",
+          "hca735a266b9a",
+          "h5c4e2d92ed1b",
+          "h4f82f69de4d0",
+          "h7fabe177f7e1",
+          "hf60684011d1f",
+          "ha8b78cc8bfec",
+          "h2ecfa2e31274",
+          "h7e6d32a56d09"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    },
+    "M5 r1": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 7,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 0,
+          "Uncertain": 10
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 7,
+          "d": 16,
+          "value": 0.4375
+        },
+        "coverage": {
+          "n": 16,
+          "d": 30,
+          "value": 0.5333333333333333
+        },
+        "uncertain_rate": {
+          "n": 13,
+          "d": 29,
+          "value": 0.4482758620689655
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 17,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 17,
+          "value": 0.4117647058823529
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 13,
+          "value": 0.15384615384615385
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 60,
+          "d": 30,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 90,
+          "d": 30,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 29,
+          "d": 30,
+          "value": 0.9666666666666667
+        },
+        "schema_valid": {
+          "n": 29,
+          "d": 30,
+          "value": 0.9666666666666667
+        }
+      },
+      "failures": {
+        "invalid-json": 1
+      },
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 11,
+          "d": 29,
+          "value": 0.3793103448275862
+        },
+        "flagged_ids": [
+          "hdab4cc81c0d7",
+          "hda7c4c52b90d",
+          "h09b6967cdd62",
+          "hca735a266b9a",
+          "h5c4e2d92ed1b",
+          "hd491f9bf5cea",
+          "hd39b35c6c83a",
+          "h7fabe177f7e1",
+          "hf60684011d1f",
+          "he470d4245ec7",
+          "h7e6d32a56d09"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 29,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    },
+    "M6 r1": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 13,
+          "Reject": 0,
+          "Uncertain": 4
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 8,
+          "d": 23,
+          "value": 0.34782608695652173
+        },
+        "coverage": {
+          "n": 23,
+          "d": 30,
+          "value": 0.7666666666666667
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 30,
+          "value": 0.23333333333333334
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 13,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 17,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 13,
+          "d": 17,
+          "value": 0.7647058823529411
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 13,
+          "value": 0.15384615384615385
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 15,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 62,
+          "d": 30,
+          "value": 2.066666666666667
+        },
+        "tools_per_case": {
+          "n": 94,
+          "d": 30,
+          "value": 3.1333333333333333
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {},
+      "evidence_checks": {
+        "numeric_flags": {
+          "n": 18,
+          "d": 30,
+          "value": 0.6
+        },
+        "flagged_ids": [
+          "hdab4cc81c0d7",
+          "h09b6967cdd62",
+          "h51f178b83156",
+          "h9ea97f716bbb",
+          "haadbe6f72a1e",
+          "h031743f2c3ac",
+          "hca735a266b9a",
+          "h5c4e2d92ed1b",
+          "hd39b35c6c83a",
+          "h4f82f69de4d0",
+          "h7fabe177f7e1",
+          "he79ec9e46dda",
+          "he470d4245ec7",
+          "h2ecfa2e31274",
+          "ha812679afa27",
+          "hd2c35e3c018a",
+          "hf576ef9431b2",
+          "h7e6d32a56d09"
+        ],
+        "missing_required_receipts": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "missing_receipt_ids": []
+      }
+    }
+  },
+  "paired": {
+    "M1 r1 minus M2 r1": {
+      "agreement": {
+        "n": 22,
+        "d": 30,
+        "value": 0.7333333333333333
+      },
+      "discordant": [
+        {
+          "id": "hda7c4c52b90d",
+          "truth": "Legit",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "ha0d9a5dca6a7",
+          "truth": "Legit",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "h13aa8a0d4329",
+          "truth": "Fraud",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "h9ea97f716bbb",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        },
+        {
+          "id": "h06830dc93b44",
+          "truth": "Fraud",
+          "first": "Uncertain",
+          "second": "Approve"
+        },
+        {
+          "id": "ha812679afa27",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        },
+        {
+          "id": "hf576ef9431b2",
+          "truth": "Fraud",
+          "first": "Uncertain",
+          "second": "Approve"
+        },
+        {
+          "id": "h681551c8547e",
+          "truth": "Fraud",
+          "first": "Reject",
+          "second": "Uncertain"
+        }
+      ],
+      "correctness_difference": {
+        "n": 0,
+        "d": 30,
+        "value": 0.0
+      },
+      "cards": 19,
+      "cluster_interval": [
+        -0.1,
+        0.09375
+      ]
+    },
+    "M2 r1 minus M0 r1": {
+      "agreement": {
+        "n": 27,
+        "d": 30,
+        "value": 0.9
+      },
+      "discordant": [
+        {
+          "id": "h06830dc93b44",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Reject"
+        },
+        {
+          "id": "hf60684011d1f",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        },
+        {
+          "id": "hf576ef9431b2",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        }
+      ],
+      "correctness_difference": {
+        "n": -1,
+        "d": 30,
+        "value": -0.03333333333333333
+      },
+      "cards": 19,
+      "cluster_interval": [
+        -0.125,
+        0
+      ]
+    },
+    "M3 r1 minus M2 r1": {
+      "agreement": {
+        "n": 26,
+        "d": 30,
+        "value": 0.8666666666666667
+      },
+      "discordant": [
+        {
+          "id": "h13aa8a0d4329",
+          "truth": "Fraud",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "he79ec9e46dda",
+          "truth": "Fraud",
+          "first": "Reject",
+          "second": "Uncertain"
+        },
+        {
+          "id": "h3c5519f21649",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        },
+        {
+          "id": "ha812679afa27",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        }
+      ],
+      "correctness_difference": {
+        "n": 0,
+        "d": 30,
+        "value": 0.0
+      },
+      "cards": 19,
+      "cluster_interval": [
+        -0.0967741935483871,
+        0.1
+      ]
+    },
+    "M4 r1 minus M2 r1": {
+      "agreement": {
+        "n": 26,
+        "d": 30,
+        "value": 0.8666666666666667
+      },
+      "discordant": [
+        {
+          "id": "hda7c4c52b90d",
+          "truth": "Legit",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "ha0d9a5dca6a7",
+          "truth": "Legit",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "h2ecfa2e31274",
+          "truth": "Fraud",
+          "first": "Reject",
+          "second": "Uncertain"
+        },
+        {
+          "id": "h681551c8547e",
+          "truth": "Fraud",
+          "first": "Reject",
+          "second": "Uncertain"
+        }
+      ],
+      "correctness_difference": {
+        "n": 2,
+        "d": 30,
+        "value": 0.06666666666666667
+      },
+      "cards": 19,
+      "cluster_interval": [
+        0,
+        0.14814814814814814
+      ]
+    },
+    "M5 r1 minus M2 r1": {
+      "agreement": {
+        "n": 25,
+        "d": 29,
+        "value": 0.8620689655172413
+      },
+      "discordant": [
+        {
+          "id": "hda7c4c52b90d",
+          "truth": "Legit",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "ha0d9a5dca6a7",
+          "truth": "Legit",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "h13aa8a0d4329",
+          "truth": "Fraud",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "h7fabe177f7e1",
+          "truth": "Legit",
+          "first": "Uncertain",
+          "second": "Reject"
+        }
+      ],
+      "correctness_difference": {
+        "n": -1,
+        "d": 29,
+        "value": -0.034482758620689655
+      },
+      "cards": 18,
+      "cluster_interval": [
+        -0.125,
+        0
+      ]
+    },
+    "M6 r1 minus M4 r1": {
+      "agreement": {
+        "n": 20,
+        "d": 30,
+        "value": 0.6666666666666666
+      },
+      "discordant": [
+        {
+          "id": "h51f178b83156",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        },
+        {
+          "id": "h13aa8a0d4329",
+          "truth": "Fraud",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "h9ea97f716bbb",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        },
+        {
+          "id": "h5c4e2d92ed1b",
+          "truth": "Legit",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "hd39b35c6c83a",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        },
+        {
+          "id": "he79ec9e46dda",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        },
+        {
+          "id": "h3c5519f21649",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        },
+        {
+          "id": "h2ecfa2e31274",
+          "truth": "Fraud",
+          "first": "Uncertain",
+          "second": "Reject"
+        },
+        {
+          "id": "ha812679afa27",
+          "truth": "Fraud",
+          "first": "Approve",
+          "second": "Uncertain"
+        },
+        {
+          "id": "h681551c8547e",
+          "truth": "Fraud",
+          "first": "Uncertain",
+          "second": "Reject"
+        }
+      ],
+      "correctness_difference": {
+        "n": -3,
+        "d": 30,
+        "value": -0.1
+      },
+      "cards": 19,
+      "cluster_interval": [
+        -0.20833333333333334,
+        0
+      ]
+    }
+  },
+  "subgroups": {
+    "M0 r1 / above prior max": {
+      "cases": 10,
+      "matrix": {
+        "Legit": {
+          "Approve": 4,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 1,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 5,
+          "d": 10,
+          "value": 0.5
+        },
+        "coverage": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        },
+        "uncertain_rate": {
+          "n": 0,
+          "d": 10,
+          "value": 0.0
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 9,
+          "value": 0.5555555555555556
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 7,
+          "value": 0.2857142857142857
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 10,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 20,
+          "d": 10,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 30,
+          "d": 10,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M0 r1 / ambiguous": {
+      "cases": 21,
+      "matrix": {
+        "Legit": {
+          "Approve": 7,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 3,
+          "Reject": 1,
+          "Uncertain": 10
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 8,
+          "d": 11,
+          "value": 0.7272727272727273
+        },
+        "coverage": {
+          "n": 11,
+          "d": 21,
+          "value": 0.5238095238095238
+        },
+        "uncertain_rate": {
+          "n": 10,
+          "d": 21,
+          "value": 0.47619047619047616
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 4,
+          "value": 0.25
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 14,
+          "value": 0.07142857142857142
+        },
+        "false_approval": {
+          "n": 3,
+          "d": 14,
+          "value": 0.21428571428571427
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 5,
+          "value": 0.4
+        },
+        "operational_failure": {
+          "n": 1,
+          "d": 21,
+          "value": 0.047619047619047616
+        },
+        "requests_per_case": {
+          "n": 47,
+          "d": 21,
+          "value": 2.238095238095238
+        },
+        "tools_per_case": {
+          "n": 69,
+          "d": 21,
+          "value": 3.2857142857142856
+        },
+        "json_valid": {
+          "n": 21,
+          "d": 21,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 21,
+          "d": 21,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M0 r1 / amount <3000": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 2,
+          "Reject": 1,
+          "Uncertain": 6
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 3,
+          "d": 5,
+          "value": 0.6
+        },
+        "coverage": {
+          "n": 5,
+          "d": 11,
+          "value": 0.45454545454545453
+        },
+        "uncertain_rate": {
+          "n": 6,
+          "d": 11,
+          "value": 0.5454545454545454
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 9,
+          "value": 0.1111111111111111
+        },
+        "false_approval": {
+          "n": 2,
+          "d": 9,
+          "value": 0.2222222222222222
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 4,
+          "value": 0.5
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 24,
+          "d": 11,
+          "value": 2.1818181818181817
+        },
+        "tools_per_case": {
+          "n": 39,
+          "d": 11,
+          "value": 3.5454545454545454
+        },
+        "json_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M0 r1 / amount >=3000": {
+      "cases": 19,
+      "matrix": {
+        "Legit": {
+          "Approve": 6,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 2,
+          "Reject": 1,
+          "Uncertain": 5
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 7,
+          "d": 14,
+          "value": 0.5
+        },
+        "coverage": {
+          "n": 14,
+          "d": 19,
+          "value": 0.7368421052631579
+        },
+        "uncertain_rate": {
+          "n": 5,
+          "d": 19,
+          "value": 0.2631578947368421
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 8,
+          "value": 0.125
+        },
+        "false_approval": {
+          "n": 2,
+          "d": 8,
+          "value": 0.25
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 11,
+          "value": 0.45454545454545453
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 9,
+          "value": 0.2222222222222222
+        },
+        "operational_failure": {
+          "n": 1,
+          "d": 19,
+          "value": 0.05263157894736842
+        },
+        "requests_per_case": {
+          "n": 43,
+          "d": 19,
+          "value": 2.263157894736842
+        },
+        "tools_per_case": {
+          "n": 63,
+          "d": 19,
+          "value": 3.3157894736842106
+        },
+        "json_valid": {
+          "n": 19,
+          "d": 19,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 19,
+          "d": 19,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M0 r1 / history >=3": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 4,
+          "Reject": 2,
+          "Uncertain": 11
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 10,
+          "d": 19,
+          "value": 0.5263157894736842
+        },
+        "coverage": {
+          "n": 19,
+          "d": 30,
+          "value": 0.6333333333333333
+        },
+        "uncertain_rate": {
+          "n": 11,
+          "d": 30,
+          "value": 0.36666666666666664
+        },
+        "fraud_precision": {
+          "n": 2,
+          "d": 7,
+          "value": 0.2857142857142857
+        },
+        "decided_fraud_recall": {
+          "n": 2,
+          "d": 6,
+          "value": 0.3333333333333333
+        },
+        "fraud_detection": {
+          "n": 2,
+          "d": 17,
+          "value": 0.11764705882352941
+        },
+        "false_approval": {
+          "n": 4,
+          "d": 17,
+          "value": 0.23529411764705882
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 13,
+          "value": 0.38461538461538464
+        },
+        "f1_decided": {
+          "n": 4,
+          "d": 13,
+          "value": 0.3076923076923077
+        },
+        "operational_failure": {
+          "n": 1,
+          "d": 30,
+          "value": 0.03333333333333333
+        },
+        "requests_per_case": {
+          "n": 67,
+          "d": 30,
+          "value": 2.2333333333333334
+        },
+        "tools_per_case": {
+          "n": 102,
+          "d": 30,
+          "value": 3.4
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M0 r1 / non-ambiguous": {
+      "cases": 9,
+      "matrix": {
+        "Legit": {
+          "Approve": 1,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 1,
+          "Reject": 1,
+          "Uncertain": 1
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 2,
+          "d": 8,
+          "value": 0.25
+        },
+        "coverage": {
+          "n": 8,
+          "d": 9,
+          "value": 0.8888888888888888
+        },
+        "uncertain_rate": {
+          "n": 1,
+          "d": 9,
+          "value": 0.1111111111111111
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 2,
+          "value": 0.5
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "false_approval": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 6,
+          "value": 0.8333333333333334
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 8,
+          "value": 0.25
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 20,
+          "d": 9,
+          "value": 2.2222222222222223
+        },
+        "tools_per_case": {
+          "n": 33,
+          "d": 9,
+          "value": 3.6666666666666665
+        },
+        "json_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M0 r1 / risk High": {
+      "cases": 3,
+      "matrix": {
+        "Legit": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 1,
+          "Reject": 1,
+          "Uncertain": 1
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 1,
+          "d": 2,
+          "value": 0.5
+        },
+        "coverage": {
+          "n": 2,
+          "d": 3,
+          "value": 0.6666666666666666
+        },
+        "uncertain_rate": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 2,
+          "value": 0.5
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "false_approval": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 3,
+          "value": 0.6666666666666666
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 8,
+          "d": 3,
+          "value": 2.6666666666666665
+        },
+        "tools_per_case": {
+          "n": 15,
+          "d": 3,
+          "value": 5.0
+        },
+        "json_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M0 r1 / risk Low": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 6,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 6,
+          "d": 11,
+          "value": 0.5454545454545454
+        },
+        "coverage": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "uncertain_rate": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 11,
+          "value": 0.45454545454545453
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 22,
+          "d": 11,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 33,
+          "d": 11,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M0 r1 / risk Medium": {
+      "cases": 16,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 3,
+          "Reject": 1,
+          "Uncertain": 10
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 3,
+          "d": 6,
+          "value": 0.5
+        },
+        "coverage": {
+          "n": 6,
+          "d": 16,
+          "value": 0.375
+        },
+        "uncertain_rate": {
+          "n": 10,
+          "d": 16,
+          "value": 0.625
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 4,
+          "value": 0.25
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 14,
+          "value": 0.07142857142857142
+        },
+        "false_approval": {
+          "n": 3,
+          "d": 14,
+          "value": 0.21428571428571427
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 5,
+          "value": 0.4
+        },
+        "operational_failure": {
+          "n": 1,
+          "d": 16,
+          "value": 0.0625
+        },
+        "requests_per_case": {
+          "n": 37,
+          "d": 16,
+          "value": 2.3125
+        },
+        "tools_per_case": {
+          "n": 54,
+          "d": 16,
+          "value": 3.375
+        },
+        "json_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M0 r1 / within prior max": {
+      "cases": 20,
+      "matrix": {
+        "Legit": {
+          "Approve": 4,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 4,
+          "Reject": 1,
+          "Uncertain": 11
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 5,
+          "d": 9,
+          "value": 0.5555555555555556
+        },
+        "coverage": {
+          "n": 9,
+          "d": 20,
+          "value": 0.45
+        },
+        "uncertain_rate": {
+          "n": 11,
+          "d": 20,
+          "value": 0.55
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 5,
+          "value": 0.2
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 16,
+          "value": 0.0625
+        },
+        "false_approval": {
+          "n": 4,
+          "d": 16,
+          "value": 0.25
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 6,
+          "value": 0.3333333333333333
+        },
+        "operational_failure": {
+          "n": 1,
+          "d": 20,
+          "value": 0.05
+        },
+        "requests_per_case": {
+          "n": 47,
+          "d": 20,
+          "value": 2.35
+        },
+        "tools_per_case": {
+          "n": 72,
+          "d": 20,
+          "value": 3.6
+        },
+        "json_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M1 r1 / above prior max": {
+      "cases": 10,
+      "matrix": {
+        "Legit": {
+          "Approve": 4,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 1
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 4,
+          "d": 7,
+          "value": 0.5714285714285714
+        },
+        "coverage": {
+          "n": 7,
+          "d": 10,
+          "value": 0.7
+        },
+        "uncertain_rate": {
+          "n": 3,
+          "d": 10,
+          "value": 0.3
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 9,
+          "value": 0.3333333333333333
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 10,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 20,
+          "d": 10,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 30,
+          "d": 10,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M1 r1 / ambiguous": {
+      "cases": 21,
+      "matrix": {
+        "Legit": {
+          "Approve": 7,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 6,
+          "Reject": 1,
+          "Uncertain": 7
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 8,
+          "d": 14,
+          "value": 0.5714285714285714
+        },
+        "coverage": {
+          "n": 14,
+          "d": 21,
+          "value": 0.6666666666666666
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 21,
+          "value": 0.3333333333333333
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 7,
+          "value": 0.14285714285714285
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 14,
+          "value": 0.07142857142857142
+        },
+        "false_approval": {
+          "n": 6,
+          "d": 14,
+          "value": 0.42857142857142855
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 8,
+          "value": 0.25
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 21,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 42,
+          "d": 21,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 63,
+          "d": 21,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 21,
+          "d": 21,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 21,
+          "d": 21,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M1 r1 / amount <3000": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 5,
+          "Reject": 0,
+          "Uncertain": 4
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 2,
+          "d": 7,
+          "value": 0.2857142857142857
+        },
+        "coverage": {
+          "n": 7,
+          "d": 11,
+          "value": 0.6363636363636364
+        },
+        "uncertain_rate": {
+          "n": 4,
+          "d": 11,
+          "value": 0.36363636363636365
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 5,
+          "d": 9,
+          "value": 0.5555555555555556
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 22,
+          "d": 11,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 33,
+          "d": 11,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M1 r1 / amount >=3000": {
+      "cases": 19,
+      "matrix": {
+        "Legit": {
+          "Approve": 6,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 2,
+          "Reject": 1,
+          "Uncertain": 5
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 7,
+          "d": 12,
+          "value": 0.5833333333333334
+        },
+        "coverage": {
+          "n": 12,
+          "d": 19,
+          "value": 0.631578947368421
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 19,
+          "value": 0.3684210526315789
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 4,
+          "value": 0.25
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 8,
+          "value": 0.125
+        },
+        "false_approval": {
+          "n": 2,
+          "d": 8,
+          "value": 0.25
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 11,
+          "value": 0.2727272727272727
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 7,
+          "value": 0.2857142857142857
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 19,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 38,
+          "d": 19,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 57,
+          "d": 19,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 19,
+          "d": 19,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 19,
+          "d": 19,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M1 r1 / history >=3": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 1,
+          "Uncertain": 9
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 9,
+          "d": 19,
+          "value": 0.47368421052631576
+        },
+        "coverage": {
+          "n": 19,
+          "d": 30,
+          "value": 0.6333333333333333
+        },
+        "uncertain_rate": {
+          "n": 11,
+          "d": 30,
+          "value": 0.36666666666666664
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 4,
+          "value": 0.25
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 8,
+          "value": 0.125
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 17,
+          "value": 0.058823529411764705
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 17,
+          "value": 0.4117647058823529
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 13,
+          "value": 0.23076923076923078
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 12,
+          "value": 0.16666666666666666
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 60,
+          "d": 30,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 90,
+          "d": 30,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M1 r1 / non-ambiguous": {
+      "cases": 9,
+      "matrix": {
+        "Legit": {
+          "Approve": 1,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 1,
+          "Reject": 0,
+          "Uncertain": 2
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 1,
+          "d": 5,
+          "value": 0.2
+        },
+        "coverage": {
+          "n": 5,
+          "d": 9,
+          "value": 0.5555555555555556
+        },
+        "uncertain_rate": {
+          "n": 4,
+          "d": 9,
+          "value": 0.4444444444444444
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 6,
+          "value": 0.5
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 18,
+          "d": 9,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 27,
+          "d": 9,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M1 r1 / risk High": {
+      "cases": 3,
+      "matrix": {
+        "Legit": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 1,
+          "Reject": 0,
+          "Uncertain": 2
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "coverage": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "uncertain_rate": {
+          "n": 2,
+          "d": 3,
+          "value": 0.6666666666666666
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 6,
+          "d": 3,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 9,
+          "d": 3,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M1 r1 / risk Low": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 6,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 6,
+          "d": 9,
+          "value": 0.6666666666666666
+        },
+        "coverage": {
+          "n": 9,
+          "d": 11,
+          "value": 0.8181818181818182
+        },
+        "uncertain_rate": {
+          "n": 2,
+          "d": 11,
+          "value": 0.18181818181818182
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 11,
+          "value": 0.2727272727272727
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 22,
+          "d": 11,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 33,
+          "d": 11,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M1 r1 / risk Medium": {
+      "cases": 16,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 6,
+          "Reject": 1,
+          "Uncertain": 7
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 3,
+          "d": 9,
+          "value": 0.3333333333333333
+        },
+        "coverage": {
+          "n": 9,
+          "d": 16,
+          "value": 0.5625
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 16,
+          "value": 0.4375
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 7,
+          "value": 0.14285714285714285
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 14,
+          "value": 0.07142857142857142
+        },
+        "false_approval": {
+          "n": 6,
+          "d": 14,
+          "value": 0.42857142857142855
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 8,
+          "value": 0.25
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 16,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 32,
+          "d": 16,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 48,
+          "d": 16,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M1 r1 / within prior max": {
+      "cases": 20,
+      "matrix": {
+        "Legit": {
+          "Approve": 4,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 1,
+          "Uncertain": 8
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 5,
+          "d": 12,
+          "value": 0.4166666666666667
+        },
+        "coverage": {
+          "n": 12,
+          "d": 20,
+          "value": 0.6
+        },
+        "uncertain_rate": {
+          "n": 8,
+          "d": 20,
+          "value": 0.4
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 8,
+          "value": 0.125
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 16,
+          "value": 0.0625
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 16,
+          "value": 0.4375
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 9,
+          "value": 0.2222222222222222
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 20,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 40,
+          "d": 20,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 60,
+          "d": 20,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M2 r1 / above prior max": {
+      "cases": 10,
+      "matrix": {
+        "Legit": {
+          "Approve": 4,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 1,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 5,
+          "d": 10,
+          "value": 0.5
+        },
+        "coverage": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        },
+        "uncertain_rate": {
+          "n": 0,
+          "d": 10,
+          "value": 0.0
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 9,
+          "value": 0.5555555555555556
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 7,
+          "value": 0.2857142857142857
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 10,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 20,
+          "d": 10,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 30,
+          "d": 10,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M2 r1 / ambiguous": {
+      "cases": 21,
+      "matrix": {
+        "Legit": {
+          "Approve": 7,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 4,
+          "Reject": 1,
+          "Uncertain": 9
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 8,
+          "d": 12,
+          "value": 0.6666666666666666
+        },
+        "coverage": {
+          "n": 12,
+          "d": 21,
+          "value": 0.5714285714285714
+        },
+        "uncertain_rate": {
+          "n": 9,
+          "d": 21,
+          "value": 0.42857142857142855
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 5,
+          "value": 0.2
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 14,
+          "value": 0.07142857142857142
+        },
+        "false_approval": {
+          "n": 4,
+          "d": 14,
+          "value": 0.2857142857142857
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 6,
+          "value": 0.3333333333333333
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 21,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 42,
+          "d": 21,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 63,
+          "d": 21,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 21,
+          "d": 21,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 21,
+          "d": 21,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M2 r1 / amount <3000": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 5,
+          "Reject": 0,
+          "Uncertain": 4
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 2,
+          "d": 7,
+          "value": 0.2857142857142857
+        },
+        "coverage": {
+          "n": 7,
+          "d": 11,
+          "value": 0.6363636363636364
+        },
+        "uncertain_rate": {
+          "n": 4,
+          "d": 11,
+          "value": 0.36363636363636365
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 5,
+          "d": 9,
+          "value": 0.5555555555555556
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 22,
+          "d": 11,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 33,
+          "d": 11,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M2 r1 / amount >=3000": {
+      "cases": 19,
+      "matrix": {
+        "Legit": {
+          "Approve": 6,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 2,
+          "Reject": 1,
+          "Uncertain": 5
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 7,
+          "d": 14,
+          "value": 0.5
+        },
+        "coverage": {
+          "n": 14,
+          "d": 19,
+          "value": 0.7368421052631579
+        },
+        "uncertain_rate": {
+          "n": 5,
+          "d": 19,
+          "value": 0.2631578947368421
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 8,
+          "value": 0.125
+        },
+        "false_approval": {
+          "n": 2,
+          "d": 8,
+          "value": 0.25
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 11,
+          "value": 0.45454545454545453
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 9,
+          "value": 0.2222222222222222
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 19,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 38,
+          "d": 19,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 57,
+          "d": 19,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 19,
+          "d": 19,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 19,
+          "d": 19,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M2 r1 / history >=3": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 1,
+          "Uncertain": 9
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 9,
+          "d": 21,
+          "value": 0.42857142857142855
+        },
+        "coverage": {
+          "n": 21,
+          "d": 30,
+          "value": 0.7
+        },
+        "uncertain_rate": {
+          "n": 9,
+          "d": 30,
+          "value": 0.3
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 8,
+          "value": 0.125
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 17,
+          "value": 0.058823529411764705
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 17,
+          "value": 0.4117647058823529
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 13,
+          "value": 0.38461538461538464
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 14,
+          "value": 0.14285714285714285
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 60,
+          "d": 30,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 90,
+          "d": 30,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M2 r1 / non-ambiguous": {
+      "cases": 9,
+      "matrix": {
+        "Legit": {
+          "Approve": 1,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 3,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 1,
+          "d": 9,
+          "value": 0.1111111111111111
+        },
+        "coverage": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        },
+        "uncertain_rate": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 6,
+          "value": 0.8333333333333334
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 8,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 18,
+          "d": 9,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 27,
+          "d": 9,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M2 r1 / risk High": {
+      "cases": 3,
+      "matrix": {
+        "Legit": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 3,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "coverage": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "uncertain_rate": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 6,
+          "d": 3,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 9,
+          "d": 3,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M2 r1 / risk Low": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 6,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 6,
+          "d": 11,
+          "value": 0.5454545454545454
+        },
+        "coverage": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "uncertain_rate": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 11,
+          "value": 0.45454545454545453
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 22,
+          "d": 11,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 33,
+          "d": 11,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M2 r1 / risk Medium": {
+      "cases": 16,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 4,
+          "Reject": 1,
+          "Uncertain": 9
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 3,
+          "d": 7,
+          "value": 0.42857142857142855
+        },
+        "coverage": {
+          "n": 7,
+          "d": 16,
+          "value": 0.4375
+        },
+        "uncertain_rate": {
+          "n": 9,
+          "d": 16,
+          "value": 0.5625
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 5,
+          "value": 0.2
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 14,
+          "value": 0.07142857142857142
+        },
+        "false_approval": {
+          "n": 4,
+          "d": 14,
+          "value": 0.2857142857142857
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 6,
+          "value": 0.3333333333333333
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 16,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 32,
+          "d": 16,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 48,
+          "d": 16,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M2 r1 / within prior max": {
+      "cases": 20,
+      "matrix": {
+        "Legit": {
+          "Approve": 4,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 0,
+          "Uncertain": 9
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 4,
+          "d": 11,
+          "value": 0.36363636363636365
+        },
+        "coverage": {
+          "n": 11,
+          "d": 20,
+          "value": 0.55
+        },
+        "uncertain_rate": {
+          "n": 9,
+          "d": 20,
+          "value": 0.45
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 16,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 16,
+          "value": 0.4375
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 20,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 40,
+          "d": 20,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 60,
+          "d": 20,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M3 r1 / above prior max": {
+      "cases": 10,
+      "matrix": {
+        "Legit": {
+          "Approve": 4,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 1
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 4,
+          "d": 9,
+          "value": 0.4444444444444444
+        },
+        "coverage": {
+          "n": 9,
+          "d": 10,
+          "value": 0.9
+        },
+        "uncertain_rate": {
+          "n": 1,
+          "d": 10,
+          "value": 0.1
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 9,
+          "value": 0.5555555555555556
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 10,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 21,
+          "d": 10,
+          "value": 2.1
+        },
+        "tools_per_case": {
+          "n": 31,
+          "d": 10,
+          "value": 3.1
+        },
+        "json_valid": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M3 r1 / ambiguous": {
+      "cases": 21,
+      "matrix": {
+        "Legit": {
+          "Approve": 7,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 6,
+          "Reject": 1,
+          "Uncertain": 7
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 8,
+          "d": 14,
+          "value": 0.5714285714285714
+        },
+        "coverage": {
+          "n": 14,
+          "d": 21,
+          "value": 0.6666666666666666
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 21,
+          "value": 0.3333333333333333
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 7,
+          "value": 0.14285714285714285
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 14,
+          "value": 0.07142857142857142
+        },
+        "false_approval": {
+          "n": 6,
+          "d": 14,
+          "value": 0.42857142857142855
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 8,
+          "value": 0.25
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 21,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 50,
+          "d": 21,
+          "value": 2.380952380952381
+        },
+        "tools_per_case": {
+          "n": 79,
+          "d": 21,
+          "value": 3.761904761904762
+        },
+        "json_valid": {
+          "n": 21,
+          "d": 21,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 21,
+          "d": 21,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M3 r1 / amount <3000": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 0,
+          "Uncertain": 2
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 2,
+          "d": 9,
+          "value": 0.2222222222222222
+        },
+        "coverage": {
+          "n": 9,
+          "d": 11,
+          "value": 0.8181818181818182
+        },
+        "uncertain_rate": {
+          "n": 2,
+          "d": 11,
+          "value": 0.18181818181818182
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 9,
+          "value": 0.7777777777777778
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 25,
+          "d": 11,
+          "value": 2.272727272727273
+        },
+        "tools_per_case": {
+          "n": 38,
+          "d": 11,
+          "value": 3.4545454545454546
+        },
+        "json_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M3 r1 / amount >=3000": {
+      "cases": 19,
+      "matrix": {
+        "Legit": {
+          "Approve": 6,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 2,
+          "Reject": 1,
+          "Uncertain": 5
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 7,
+          "d": 14,
+          "value": 0.5
+        },
+        "coverage": {
+          "n": 14,
+          "d": 19,
+          "value": 0.7368421052631579
+        },
+        "uncertain_rate": {
+          "n": 5,
+          "d": 19,
+          "value": 0.2631578947368421
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 3,
+          "value": 0.3333333333333333
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 8,
+          "value": 0.125
+        },
+        "false_approval": {
+          "n": 2,
+          "d": 8,
+          "value": 0.25
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 11,
+          "value": 0.45454545454545453
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 9,
+          "value": 0.2222222222222222
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 19,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 44,
+          "d": 19,
+          "value": 2.3157894736842106
+        },
+        "tools_per_case": {
+          "n": 69,
+          "d": 19,
+          "value": 3.6315789473684212
+        },
+        "json_valid": {
+          "n": 19,
+          "d": 19,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 19,
+          "d": 19,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M3 r1 / history >=3": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 9,
+          "Reject": 1,
+          "Uncertain": 7
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 9,
+          "d": 23,
+          "value": 0.391304347826087
+        },
+        "coverage": {
+          "n": 23,
+          "d": 30,
+          "value": 0.7666666666666667
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 30,
+          "value": 0.23333333333333334
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 10,
+          "value": 0.1
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 17,
+          "value": 0.058823529411764705
+        },
+        "false_approval": {
+          "n": 9,
+          "d": 17,
+          "value": 0.5294117647058824
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 13,
+          "value": 0.38461538461538464
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 16,
+          "value": 0.125
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 69,
+          "d": 30,
+          "value": 2.3
+        },
+        "tools_per_case": {
+          "n": 107,
+          "d": 30,
+          "value": 3.566666666666667
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M3 r1 / non-ambiguous": {
+      "cases": 9,
+      "matrix": {
+        "Legit": {
+          "Approve": 1,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 3,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 1,
+          "d": 9,
+          "value": 0.1111111111111111
+        },
+        "coverage": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        },
+        "uncertain_rate": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 6,
+          "value": 0.8333333333333334
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 8,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 19,
+          "d": 9,
+          "value": 2.111111111111111
+        },
+        "tools_per_case": {
+          "n": 28,
+          "d": 9,
+          "value": 3.111111111111111
+        },
+        "json_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M3 r1 / risk High": {
+      "cases": 3,
+      "matrix": {
+        "Legit": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 3,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "coverage": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "uncertain_rate": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 7,
+          "d": 3,
+          "value": 2.3333333333333335
+        },
+        "tools_per_case": {
+          "n": 10,
+          "d": 3,
+          "value": 3.3333333333333335
+        },
+        "json_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M3 r1 / risk Low": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 6,
+          "Reject": 5,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 6,
+          "d": 11,
+          "value": 0.5454545454545454
+        },
+        "coverage": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "uncertain_rate": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_rejection": {
+          "n": 5,
+          "d": 11,
+          "value": 0.45454545454545453
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 22,
+          "d": 11,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 33,
+          "d": 11,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M3 r1 / risk Medium": {
+      "cases": 16,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 6,
+          "Reject": 1,
+          "Uncertain": 7
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 3,
+          "d": 9,
+          "value": 0.3333333333333333
+        },
+        "coverage": {
+          "n": 9,
+          "d": 16,
+          "value": 0.5625
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 16,
+          "value": 0.4375
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 7,
+          "value": 0.14285714285714285
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 14,
+          "value": 0.07142857142857142
+        },
+        "false_approval": {
+          "n": 6,
+          "d": 14,
+          "value": 0.42857142857142855
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 8,
+          "value": 0.25
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 16,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 40,
+          "d": 16,
+          "value": 2.5
+        },
+        "tools_per_case": {
+          "n": 64,
+          "d": 16,
+          "value": 4.0
+        },
+        "json_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M3 r1 / within prior max": {
+      "cases": 20,
+      "matrix": {
+        "Legit": {
+          "Approve": 4,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 9,
+          "Reject": 1,
+          "Uncertain": 6
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 5,
+          "d": 14,
+          "value": 0.35714285714285715
+        },
+        "coverage": {
+          "n": 14,
+          "d": 20,
+          "value": 0.7
+        },
+        "uncertain_rate": {
+          "n": 6,
+          "d": 20,
+          "value": 0.3
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 10,
+          "value": 0.1
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 16,
+          "value": 0.0625
+        },
+        "false_approval": {
+          "n": 9,
+          "d": 16,
+          "value": 0.5625
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 11,
+          "value": 0.18181818181818182
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 20,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 48,
+          "d": 20,
+          "value": 2.4
+        },
+        "tools_per_case": {
+          "n": 76,
+          "d": 20,
+          "value": 3.8
+        },
+        "json_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M4 r1 / above prior max": {
+      "cases": 10,
+      "matrix": {
+        "Legit": {
+          "Approve": 4,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 1,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 5,
+          "d": 8,
+          "value": 0.625
+        },
+        "coverage": {
+          "n": 8,
+          "d": 10,
+          "value": 0.8
+        },
+        "uncertain_rate": {
+          "n": 2,
+          "d": 10,
+          "value": 0.2
+        },
+        "fraud_precision": {
+          "n": 1,
+          "d": 4,
+          "value": 0.25
+        },
+        "decided_fraud_recall": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "fraud_detection": {
+          "n": 1,
+          "d": 1,
+          "value": 1.0
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 9,
+          "value": 0.3333333333333333
+        },
+        "f1_decided": {
+          "n": 2,
+          "d": 5,
+          "value": 0.4
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 10,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 20,
+          "d": 10,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 30,
+          "d": 10,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M4 r1 / ambiguous": {
+      "cases": 21,
+      "matrix": {
+        "Legit": {
+          "Approve": 7,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 4,
+          "Reject": 3,
+          "Uncertain": 7
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 10,
+          "d": 14,
+          "value": 0.7142857142857143
+        },
+        "coverage": {
+          "n": 14,
+          "d": 21,
+          "value": 0.6666666666666666
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 21,
+          "value": 0.3333333333333333
+        },
+        "fraud_precision": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 3,
+          "d": 7,
+          "value": 0.42857142857142855
+        },
+        "fraud_detection": {
+          "n": 3,
+          "d": 14,
+          "value": 0.21428571428571427
+        },
+        "false_approval": {
+          "n": 4,
+          "d": 14,
+          "value": 0.2857142857142857
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 6,
+          "d": 10,
+          "value": 0.6
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 21,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 44,
+          "d": 21,
+          "value": 2.0952380952380953
+        },
+        "tools_per_case": {
+          "n": 66,
+          "d": 21,
+          "value": 3.142857142857143
+        },
+        "json_valid": {
+          "n": 21,
+          "d": 21,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 21,
+          "d": 21,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M4 r1 / amount <3000": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 5,
+          "Reject": 0,
+          "Uncertain": 4
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 2,
+          "d": 7,
+          "value": 0.2857142857142857
+        },
+        "coverage": {
+          "n": 7,
+          "d": 11,
+          "value": 0.6363636363636364
+        },
+        "uncertain_rate": {
+          "n": 4,
+          "d": 11,
+          "value": 0.36363636363636365
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 5,
+          "d": 9,
+          "value": 0.5555555555555556
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 22,
+          "d": 11,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 33,
+          "d": 11,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M4 r1 / amount >=3000": {
+      "cases": 19,
+      "matrix": {
+        "Legit": {
+          "Approve": 6,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 2,
+          "Reject": 3,
+          "Uncertain": 3
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 9,
+          "d": 14,
+          "value": 0.6428571428571429
+        },
+        "coverage": {
+          "n": 14,
+          "d": 19,
+          "value": 0.7368421052631579
+        },
+        "uncertain_rate": {
+          "n": 5,
+          "d": 19,
+          "value": 0.2631578947368421
+        },
+        "fraud_precision": {
+          "n": 3,
+          "d": 6,
+          "value": 0.5
+        },
+        "decided_fraud_recall": {
+          "n": 3,
+          "d": 5,
+          "value": 0.6
+        },
+        "fraud_detection": {
+          "n": 3,
+          "d": 8,
+          "value": 0.375
+        },
+        "false_approval": {
+          "n": 2,
+          "d": 8,
+          "value": 0.25
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 11,
+          "value": 0.2727272727272727
+        },
+        "f1_decided": {
+          "n": 6,
+          "d": 11,
+          "value": 0.5454545454545454
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 19,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 40,
+          "d": 19,
+          "value": 2.1052631578947367
+        },
+        "tools_per_case": {
+          "n": 60,
+          "d": 19,
+          "value": 3.1578947368421053
+        },
+        "json_valid": {
+          "n": 19,
+          "d": 19,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 19,
+          "d": 19,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M4 r1 / history >=3": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 3,
+          "Uncertain": 7
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 11,
+          "d": 21,
+          "value": 0.5238095238095238
+        },
+        "coverage": {
+          "n": 21,
+          "d": 30,
+          "value": 0.7
+        },
+        "uncertain_rate": {
+          "n": 9,
+          "d": 30,
+          "value": 0.3
+        },
+        "fraud_precision": {
+          "n": 3,
+          "d": 6,
+          "value": 0.5
+        },
+        "decided_fraud_recall": {
+          "n": 3,
+          "d": 10,
+          "value": 0.3
+        },
+        "fraud_detection": {
+          "n": 3,
+          "d": 17,
+          "value": 0.17647058823529413
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 17,
+          "value": 0.4117647058823529
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 13,
+          "value": 0.23076923076923078
+        },
+        "f1_decided": {
+          "n": 6,
+          "d": 16,
+          "value": 0.375
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 62,
+          "d": 30,
+          "value": 2.066666666666667
+        },
+        "tools_per_case": {
+          "n": 93,
+          "d": 30,
+          "value": 3.1
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M4 r1 / non-ambiguous": {
+      "cases": 9,
+      "matrix": {
+        "Legit": {
+          "Approve": 1,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 3,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 1,
+          "d": 7,
+          "value": 0.14285714285714285
+        },
+        "coverage": {
+          "n": 7,
+          "d": 9,
+          "value": 0.7777777777777778
+        },
+        "uncertain_rate": {
+          "n": 2,
+          "d": 9,
+          "value": 0.2222222222222222
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 6,
+          "value": 0.5
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 6,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 18,
+          "d": 9,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 27,
+          "d": 9,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M4 r1 / risk High": {
+      "cases": 3,
+      "matrix": {
+        "Legit": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 3,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "coverage": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "uncertain_rate": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 6,
+          "d": 3,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 9,
+          "d": 3,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M4 r1 / risk Low": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 6,
+          "Reject": 3,
+          "Uncertain": 2
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 6,
+          "d": 9,
+          "value": 0.6666666666666666
+        },
+        "coverage": {
+          "n": 9,
+          "d": 11,
+          "value": 0.8181818181818182
+        },
+        "uncertain_rate": {
+          "n": 2,
+          "d": 11,
+          "value": 0.18181818181818182
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_rejection": {
+          "n": 3,
+          "d": 11,
+          "value": 0.2727272727272727
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 22,
+          "d": 11,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 33,
+          "d": 11,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M4 r1 / risk Medium": {
+      "cases": 16,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 4,
+          "Reject": 3,
+          "Uncertain": 7
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 5,
+          "d": 9,
+          "value": 0.5555555555555556
+        },
+        "coverage": {
+          "n": 9,
+          "d": 16,
+          "value": 0.5625
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 16,
+          "value": 0.4375
+        },
+        "fraud_precision": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 3,
+          "d": 7,
+          "value": 0.42857142857142855
+        },
+        "fraud_detection": {
+          "n": 3,
+          "d": 14,
+          "value": 0.21428571428571427
+        },
+        "false_approval": {
+          "n": 4,
+          "d": 14,
+          "value": 0.2857142857142857
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 6,
+          "d": 10,
+          "value": 0.6
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 16,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 34,
+          "d": 16,
+          "value": 2.125
+        },
+        "tools_per_case": {
+          "n": 51,
+          "d": 16,
+          "value": 3.1875
+        },
+        "json_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M4 r1 / within prior max": {
+      "cases": 20,
+      "matrix": {
+        "Legit": {
+          "Approve": 4,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 2,
+          "Uncertain": 7
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 6,
+          "d": 13,
+          "value": 0.46153846153846156
+        },
+        "coverage": {
+          "n": 13,
+          "d": 20,
+          "value": 0.65
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 20,
+          "value": 0.35
+        },
+        "fraud_precision": {
+          "n": 2,
+          "d": 2,
+          "value": 1.0
+        },
+        "decided_fraud_recall": {
+          "n": 2,
+          "d": 9,
+          "value": 0.2222222222222222
+        },
+        "fraud_detection": {
+          "n": 2,
+          "d": 16,
+          "value": 0.125
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 16,
+          "value": 0.4375
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 4,
+          "d": 11,
+          "value": 0.36363636363636365
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 20,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 42,
+          "d": 20,
+          "value": 2.1
+        },
+        "tools_per_case": {
+          "n": 63,
+          "d": 20,
+          "value": 3.15
+        },
+        "json_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M5 r1 / above prior max": {
+      "cases": 10,
+      "matrix": {
+        "Legit": {
+          "Approve": 3,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 1
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 3,
+          "d": 5,
+          "value": 0.6
+        },
+        "coverage": {
+          "n": 5,
+          "d": 10,
+          "value": 0.5
+        },
+        "uncertain_rate": {
+          "n": 4,
+          "d": 9,
+          "value": 0.4444444444444444
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 9,
+          "value": 0.2222222222222222
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 10,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 20,
+          "d": 10,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 30,
+          "d": 10,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 9,
+          "d": 10,
+          "value": 0.9
+        },
+        "schema_valid": {
+          "n": 9,
+          "d": 10,
+          "value": 0.9
+        }
+      },
+      "failures": {
+        "invalid-json": 1
+      }
+    },
+    "M5 r1 / ambiguous": {
+      "cases": 21,
+      "matrix": {
+        "Legit": {
+          "Approve": 6,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 4,
+          "Reject": 0,
+          "Uncertain": 10
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 6,
+          "d": 10,
+          "value": 0.6
+        },
+        "coverage": {
+          "n": 10,
+          "d": 21,
+          "value": 0.47619047619047616
+        },
+        "uncertain_rate": {
+          "n": 10,
+          "d": 20,
+          "value": 0.5
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 14,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 4,
+          "d": 14,
+          "value": 0.2857142857142857
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 21,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 42,
+          "d": 21,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 63,
+          "d": 21,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 20,
+          "d": 21,
+          "value": 0.9523809523809523
+        },
+        "schema_valid": {
+          "n": 20,
+          "d": 21,
+          "value": 0.9523809523809523
+        }
+      },
+      "failures": {
+        "invalid-json": 1
+      }
+    },
+    "M5 r1 / amount <3000": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 5,
+          "Reject": 0,
+          "Uncertain": 4
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 2,
+          "d": 7,
+          "value": 0.2857142857142857
+        },
+        "coverage": {
+          "n": 7,
+          "d": 11,
+          "value": 0.6363636363636364
+        },
+        "uncertain_rate": {
+          "n": 4,
+          "d": 11,
+          "value": 0.36363636363636365
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 5,
+          "d": 9,
+          "value": 0.5555555555555556
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 22,
+          "d": 11,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 33,
+          "d": 11,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M5 r1 / amount >=3000": {
+      "cases": 19,
+      "matrix": {
+        "Legit": {
+          "Approve": 5,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 6
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 5,
+          "d": 9,
+          "value": 0.5555555555555556
+        },
+        "coverage": {
+          "n": 9,
+          "d": 19,
+          "value": 0.47368421052631576
+        },
+        "uncertain_rate": {
+          "n": 9,
+          "d": 18,
+          "value": 0.5
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 8,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 2,
+          "d": 8,
+          "value": 0.25
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 11,
+          "value": 0.18181818181818182
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 19,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 38,
+          "d": 19,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 57,
+          "d": 19,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 18,
+          "d": 19,
+          "value": 0.9473684210526315
+        },
+        "schema_valid": {
+          "n": 18,
+          "d": 19,
+          "value": 0.9473684210526315
+        }
+      },
+      "failures": {
+        "invalid-json": 1
+      }
+    },
+    "M5 r1 / history >=3": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 7,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 0,
+          "Uncertain": 10
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 7,
+          "d": 16,
+          "value": 0.4375
+        },
+        "coverage": {
+          "n": 16,
+          "d": 30,
+          "value": 0.5333333333333333
+        },
+        "uncertain_rate": {
+          "n": 13,
+          "d": 29,
+          "value": 0.4482758620689655
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 17,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 17,
+          "value": 0.4117647058823529
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 13,
+          "value": 0.15384615384615385
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 60,
+          "d": 30,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 90,
+          "d": 30,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 29,
+          "d": 30,
+          "value": 0.9666666666666667
+        },
+        "schema_valid": {
+          "n": 29,
+          "d": 30,
+          "value": 0.9666666666666667
+        }
+      },
+      "failures": {
+        "invalid-json": 1
+      }
+    },
+    "M5 r1 / non-ambiguous": {
+      "cases": 9,
+      "matrix": {
+        "Legit": {
+          "Approve": 1,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 3,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "coverage": {
+          "n": 6,
+          "d": 9,
+          "value": 0.6666666666666666
+        },
+        "uncertain_rate": {
+          "n": 3,
+          "d": 9,
+          "value": 0.3333333333333333
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 6,
+          "value": 0.3333333333333333
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 18,
+          "d": 9,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 27,
+          "d": 9,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M5 r1 / risk High": {
+      "cases": 3,
+      "matrix": {
+        "Legit": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 3,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "coverage": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "uncertain_rate": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 6,
+          "d": 3,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 9,
+          "d": 3,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M5 r1 / risk Low": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 5,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 5,
+          "d": 7,
+          "value": 0.7142857142857143
+        },
+        "coverage": {
+          "n": 7,
+          "d": 11,
+          "value": 0.6363636363636364
+        },
+        "uncertain_rate": {
+          "n": 3,
+          "d": 10,
+          "value": 0.3
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 11,
+          "value": 0.18181818181818182
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 22,
+          "d": 11,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 33,
+          "d": 11,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 10,
+          "d": 11,
+          "value": 0.9090909090909091
+        },
+        "schema_valid": {
+          "n": 10,
+          "d": 11,
+          "value": 0.9090909090909091
+        }
+      },
+      "failures": {
+        "invalid-json": 1
+      }
+    },
+    "M5 r1 / risk Medium": {
+      "cases": 16,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 4,
+          "Reject": 0,
+          "Uncertain": 10
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 2,
+          "d": 6,
+          "value": 0.3333333333333333
+        },
+        "coverage": {
+          "n": 6,
+          "d": 16,
+          "value": 0.375
+        },
+        "uncertain_rate": {
+          "n": 10,
+          "d": 16,
+          "value": 0.625
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 14,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 4,
+          "d": 14,
+          "value": 0.2857142857142857
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 16,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 32,
+          "d": 16,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 48,
+          "d": 16,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M5 r1 / within prior max": {
+      "cases": 20,
+      "matrix": {
+        "Legit": {
+          "Approve": 4,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 7,
+          "Reject": 0,
+          "Uncertain": 9
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 4,
+          "d": 11,
+          "value": 0.36363636363636365
+        },
+        "coverage": {
+          "n": 11,
+          "d": 20,
+          "value": 0.55
+        },
+        "uncertain_rate": {
+          "n": 9,
+          "d": 20,
+          "value": 0.45
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 16,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 7,
+          "d": 16,
+          "value": 0.4375
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 20,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 40,
+          "d": 20,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 60,
+          "d": 20,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M6 r1 / above prior max": {
+      "cases": 10,
+      "matrix": {
+        "Legit": {
+          "Approve": 4,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 1
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 4,
+          "d": 6,
+          "value": 0.6666666666666666
+        },
+        "coverage": {
+          "n": 6,
+          "d": 10,
+          "value": 0.6
+        },
+        "uncertain_rate": {
+          "n": 4,
+          "d": 10,
+          "value": 0.4
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 1,
+          "value": 0.0
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 9,
+          "value": 0.2222222222222222
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 10,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 21,
+          "d": 10,
+          "value": 2.1
+        },
+        "tools_per_case": {
+          "n": 33,
+          "d": 10,
+          "value": 3.3
+        },
+        "json_valid": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 10,
+          "d": 10,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M6 r1 / ambiguous": {
+      "cases": 21,
+      "matrix": {
+        "Legit": {
+          "Approve": 7,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 10,
+          "Reject": 0,
+          "Uncertain": 4
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 7,
+          "d": 17,
+          "value": 0.4117647058823529
+        },
+        "coverage": {
+          "n": 17,
+          "d": 21,
+          "value": 0.8095238095238095
+        },
+        "uncertain_rate": {
+          "n": 4,
+          "d": 21,
+          "value": 0.19047619047619047
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 10,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 14,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 10,
+          "d": 14,
+          "value": 0.7142857142857143
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 7,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 10,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 21,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 44,
+          "d": 21,
+          "value": 2.0952380952380953
+        },
+        "tools_per_case": {
+          "n": 67,
+          "d": 21,
+          "value": 3.1904761904761907
+        },
+        "json_valid": {
+          "n": 21,
+          "d": 21,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 21,
+          "d": 21,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M6 r1 / amount <3000": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 9,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 2,
+          "d": 11,
+          "value": 0.18181818181818182
+        },
+        "coverage": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "uncertain_rate": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 23,
+          "d": 11,
+          "value": 2.090909090909091
+        },
+        "tools_per_case": {
+          "n": 34,
+          "d": 11,
+          "value": 3.090909090909091
+        },
+        "json_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M6 r1 / amount >=3000": {
+      "cases": 19,
+      "matrix": {
+        "Legit": {
+          "Approve": 6,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 4,
+          "Reject": 0,
+          "Uncertain": 4
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 6,
+          "d": 12,
+          "value": 0.5
+        },
+        "coverage": {
+          "n": 12,
+          "d": 19,
+          "value": 0.631578947368421
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 19,
+          "value": 0.3684210526315789
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 8,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 4,
+          "d": 8,
+          "value": 0.5
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 11,
+          "value": 0.18181818181818182
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 6,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 19,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 39,
+          "d": 19,
+          "value": 2.0526315789473686
+        },
+        "tools_per_case": {
+          "n": 60,
+          "d": 19,
+          "value": 3.1578947368421053
+        },
+        "json_valid": {
+          "n": 19,
+          "d": 19,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 19,
+          "d": 19,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M6 r1 / history >=3": {
+      "cases": 30,
+      "matrix": {
+        "Legit": {
+          "Approve": 8,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 13,
+          "Reject": 0,
+          "Uncertain": 4
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 8,
+          "d": 23,
+          "value": 0.34782608695652173
+        },
+        "coverage": {
+          "n": 23,
+          "d": 30,
+          "value": 0.7666666666666667
+        },
+        "uncertain_rate": {
+          "n": 7,
+          "d": 30,
+          "value": 0.23333333333333334
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 13,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 17,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 13,
+          "d": 17,
+          "value": 0.7647058823529411
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 13,
+          "value": 0.15384615384615385
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 15,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 30,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 62,
+          "d": 30,
+          "value": 2.066666666666667
+        },
+        "tools_per_case": {
+          "n": 94,
+          "d": 30,
+          "value": 3.1333333333333333
+        },
+        "json_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 30,
+          "d": 30,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M6 r1 / non-ambiguous": {
+      "cases": 9,
+      "matrix": {
+        "Legit": {
+          "Approve": 1,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 3,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 1,
+          "d": 6,
+          "value": 0.16666666666666666
+        },
+        "coverage": {
+          "n": 6,
+          "d": 9,
+          "value": 0.6666666666666666
+        },
+        "uncertain_rate": {
+          "n": 3,
+          "d": 9,
+          "value": 0.3333333333333333
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 6,
+          "value": 0.3333333333333333
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 5,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 9,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 18,
+          "d": 9,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 27,
+          "d": 9,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 9,
+          "d": 9,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M6 r1 / risk High": {
+      "cases": 3,
+      "matrix": {
+        "Legit": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 3,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "coverage": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "uncertain_rate": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 3,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 6,
+          "d": 3,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 9,
+          "d": 3,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 3,
+          "d": 3,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M6 r1 / risk Low": {
+      "cases": 11,
+      "matrix": {
+        "Legit": {
+          "Approve": 6,
+          "Reject": 2,
+          "Uncertain": 3
+        },
+        "Fraud": {
+          "Approve": 0,
+          "Reject": 0,
+          "Uncertain": 0
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 6,
+          "d": 8,
+          "value": 0.75
+        },
+        "coverage": {
+          "n": 8,
+          "d": 11,
+          "value": 0.7272727272727273
+        },
+        "uncertain_rate": {
+          "n": 3,
+          "d": 11,
+          "value": 0.2727272727272727
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_approval": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "false_rejection": {
+          "n": 2,
+          "d": 11,
+          "value": 0.18181818181818182
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 11,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 22,
+          "d": 11,
+          "value": 2.0
+        },
+        "tools_per_case": {
+          "n": 33,
+          "d": 11,
+          "value": 3.0
+        },
+        "json_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 11,
+          "d": 11,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M6 r1 / risk Medium": {
+      "cases": 16,
+      "matrix": {
+        "Legit": {
+          "Approve": 2,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 10,
+          "Reject": 0,
+          "Uncertain": 4
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 2,
+          "d": 12,
+          "value": 0.16666666666666666
+        },
+        "coverage": {
+          "n": 12,
+          "d": 16,
+          "value": 0.75
+        },
+        "uncertain_rate": {
+          "n": 4,
+          "d": 16,
+          "value": 0.25
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 10,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 14,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 10,
+          "d": 14,
+          "value": 0.7142857142857143
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 2,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 10,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 16,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 34,
+          "d": 16,
+          "value": 2.125
+        },
+        "tools_per_case": {
+          "n": 52,
+          "d": 16,
+          "value": 3.25
+        },
+        "json_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 16,
+          "d": 16,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    },
+    "M6 r1 / within prior max": {
+      "cases": 20,
+      "matrix": {
+        "Legit": {
+          "Approve": 4,
+          "Reject": 0,
+          "Uncertain": 0
+        },
+        "Fraud": {
+          "Approve": 13,
+          "Reject": 0,
+          "Uncertain": 3
+        }
+      },
+      "metrics": {
+        "selective_accuracy": {
+          "n": 4,
+          "d": 17,
+          "value": 0.23529411764705882
+        },
+        "coverage": {
+          "n": 17,
+          "d": 20,
+          "value": 0.85
+        },
+        "uncertain_rate": {
+          "n": 3,
+          "d": 20,
+          "value": 0.15
+        },
+        "fraud_precision": {
+          "n": 0,
+          "d": 0,
+          "value": null
+        },
+        "decided_fraud_recall": {
+          "n": 0,
+          "d": 13,
+          "value": 0.0
+        },
+        "fraud_detection": {
+          "n": 0,
+          "d": 16,
+          "value": 0.0
+        },
+        "false_approval": {
+          "n": 13,
+          "d": 16,
+          "value": 0.8125
+        },
+        "false_rejection": {
+          "n": 0,
+          "d": 4,
+          "value": 0.0
+        },
+        "f1_decided": {
+          "n": 0,
+          "d": 13,
+          "value": 0.0
+        },
+        "operational_failure": {
+          "n": 0,
+          "d": 20,
+          "value": 0.0
+        },
+        "requests_per_case": {
+          "n": 41,
+          "d": 20,
+          "value": 2.05
+        },
+        "tools_per_case": {
+          "n": 61,
+          "d": 20,
+          "value": 3.05
+        },
+        "json_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        },
+        "schema_valid": {
+          "n": 20,
+          "d": 20,
+          "value": 1.0
+        }
+      },
+      "failures": {}
+    }
+  }
+}
