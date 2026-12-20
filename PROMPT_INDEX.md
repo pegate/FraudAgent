@@ -1,6 +1,6 @@
 # Seven main-study prompt versions
 
-Each M-series instruction below appends the same [TL currency context](research/prompts/currency-main.txt). The source files are joined in the order shown with a blank line between parts. [library.json](research/prompts/library.json) records versions, goals and hashes. The original P0–P6 versions remain in this folder for the frozen feasibility study; [P0.txt](research/prompts/P0.txt) still matches the compiled SE423 system message exactly.
+Each M-series instruction below appends the same [TL currency context](research/prompts/currency-main.txt). The source files are joined in the order shown with a blank line between parts. [library.json](research/prompts/library.json) records versions and goals. The [frozen manifests](research/frozen) record the prompt hashes. The original P0–P6 versions remain available for the feasibility study. [P0.txt](research/prompts/P0.txt) still matches the compiled SE423 system message exactly.
 
 | Main prompt | Technique | Source parts before shared TL context |
 |---|---|---|

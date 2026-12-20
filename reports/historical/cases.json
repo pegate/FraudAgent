@@ -41,7 +41,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0018",
@@ -102,7 +107,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0026",
@@ -156,7 +166,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0029",
@@ -210,7 +225,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0038",
@@ -264,7 +284,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0042",
@@ -332,7 +357,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0048",
@@ -407,7 +437,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0055",
@@ -468,7 +503,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0075",
@@ -512,7 +552,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0091",
@@ -566,7 +611,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0105",
@@ -669,7 +719,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0111",
@@ -737,7 +792,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0159",
@@ -805,7 +865,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0186",
@@ -894,7 +959,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0197",
@@ -983,7 +1053,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0210",
@@ -1079,7 +1154,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0211",
@@ -1182,7 +1262,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0214",
@@ -1278,7 +1363,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0227",
@@ -1381,7 +1471,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0228",
@@ -1498,7 +1593,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0229",
@@ -1601,7 +1701,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0230",
@@ -1690,7 +1795,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0232",
@@ -1800,7 +1910,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0233",
@@ -1911,7 +2026,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0234",
@@ -2001,7 +2121,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0236",
@@ -2097,7 +2222,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0238",
@@ -2193,7 +2323,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0243",
@@ -2283,7 +2418,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0244",
@@ -2372,7 +2512,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0248",
@@ -2477,7 +2622,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0249",
@@ -2596,7 +2746,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0251",
@@ -2700,7 +2855,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0252",
@@ -2803,7 +2963,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0255",
@@ -2915,7 +3080,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0256",
@@ -3013,7 +3183,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0262",
@@ -3102,7 +3277,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0263",
@@ -3207,7 +3387,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0264",
@@ -3310,7 +3495,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0265",
@@ -3423,7 +3613,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0266",
@@ -3536,7 +3731,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0267",
@@ -3640,7 +3840,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0269",
@@ -3757,7 +3962,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0270",
@@ -3878,7 +4088,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0271",
@@ -3981,7 +4196,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0272",
@@ -4091,7 +4311,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0274",
@@ -4210,7 +4435,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0275",
@@ -4328,7 +4558,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0276",
@@ -4447,7 +4682,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0281",
@@ -4568,7 +4808,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0282",
@@ -4685,7 +4930,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0284",
@@ -4804,7 +5054,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0285",
@@ -4924,7 +5179,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0287",
@@ -5022,7 +5282,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0289",
@@ -5133,7 +5398,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0296",
@@ -5230,7 +5500,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0297",
@@ -5351,7 +5626,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0299",
@@ -5462,7 +5742,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0303",
@@ -5580,7 +5865,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0304",
@@ -5698,7 +5988,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0308",
@@ -5817,7 +6112,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0309",
@@ -5937,7 +6237,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0315",
@@ -6034,7 +6339,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0316",
@@ -6155,7 +6465,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0319",
@@ -6260,7 +6575,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0320",
@@ -6382,7 +6702,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0327",
@@ -6501,7 +6826,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0331",
@@ -6605,7 +6935,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0333",
@@ -6724,7 +7059,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0334",
@@ -6843,7 +7183,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0335",
@@ -6955,7 +7300,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0337",
@@ -7075,7 +7425,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0339",
@@ -7194,7 +7549,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0340",
@@ -7315,7 +7675,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0341",
@@ -7433,7 +7798,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0343",
@@ -7552,7 +7922,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0345",
@@ -7674,7 +8049,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0346",
@@ -7777,7 +8157,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0351",
@@ -7896,7 +8281,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0356",
@@ -8017,7 +8407,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0357",
@@ -8128,7 +8523,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0359",
@@ -8247,7 +8647,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0360",
@@ -8343,7 +8748,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0361",
@@ -8463,7 +8873,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0363",
@@ -8582,7 +8997,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0364",
@@ -8700,7 +9120,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0365",
@@ -8819,7 +9244,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0368",
@@ -8937,7 +9367,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0369",
@@ -9056,7 +9491,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0373",
@@ -9177,7 +9617,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0374",
@@ -9298,7 +9743,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0375",
@@ -9418,7 +9868,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0376",
@@ -9540,7 +9995,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0378",
@@ -9644,7 +10104,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0379",
@@ -9764,7 +10229,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0380",
@@ -9884,7 +10354,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0381",
@@ -10006,7 +10481,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0382",
@@ -10126,7 +10606,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0383",
@@ -10243,7 +10728,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0385",
@@ -10362,7 +10852,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0389",
@@ -10481,7 +10976,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0390",
@@ -10585,7 +11085,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0391",
@@ -10706,7 +11211,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0392",
@@ -10829,7 +11339,12 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   },
   {
     "id": "T0394",
@@ -10949,6 +11464,11 @@
         "error": null
       }
     },
-    "evidence_source": "reconstructed default tool views"
+    "evidence_source": "reconstructed default tool views",
+    "experiment_identity": null,
+    "prompt_hash": null,
+    "dataset_hash": null,
+    "model": null,
+    "duration_ms": null
   }
 ]

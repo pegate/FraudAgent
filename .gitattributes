@@ -7,3 +7,6 @@ reports/main30/* text eol=lf
 reports/main30/*.png binary
 reports/main_*/* text eol=lf
 reports/main_*/*.png binary
+reports/confirmation/*.csv text eol=crlf
+reports/confirmation/*.json text eol=crlf
+reports/confirmation/*.md text eol=crlf

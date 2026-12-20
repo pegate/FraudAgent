@@ -1,10 +1,12 @@
-# FraudAgent ? SE421 final submission
+# FraudAgent — SE421 Prompt Engineering
 
 FraudAgent is a .NET 10 fraud review prototype. A deterministic rule engine routes synthetic card transactions; the SE421 study compares seven prompt instructions on transactions routed to `Review`. The model could inspect earlier card activity through three read-only tools. Labels were used for scoring after the model responded.
 
-**Start here:** [5?10 minute demo guide](DEMO_GUIDE.md) ? [offline slide deck](reports/presentation.html) ([PDF](reports/presentation.pdf)) ? [final comparison](reports/main30/report.md).
+**Start here** · [Seven-minute demo guide](DEMO_GUIDE.md) · [Presentation PDF](reports/presentation.pdf) · [Offline slides](reports/presentation.html) · [Final comparison](reports/main30/report.md)
 
-The delivered comparison contains **30 fixed held-out transactions ? 7 prompts ? 1 repetition = 210 terminal evaluations**: 209 valid decisions and one retained JSON-format failure. The original 100-case manifest remains frozen; the scope was reduced after collection began for time and free-endpoint limits. The separate 112-slot feasibility study supplies repeated-run agreement. Results describe this synthetic sample, not bank performance. Human evidence-grounding review is pending.
+The final comparison covers **30 held-out transactions × 7 prompts × 1 repetition = 210 evaluations**. The model returned 209 valid decisions and one invalid JSON response. On the same 30 cases, systematic assessment (M4) produced 11 correct firm decisions, compared with 9 each for structured zero-shot (M2) and few-shot (M3). M4 and M2 each made 21 firm decisions, while M3 made 23.
+
+The team reduced the scope after collection began because of time and free-endpoint limits. The original 100-case manifest remains frozen. Repeatability comes from a separate 112-evaluation feasibility study. The findings apply to this small synthetic sample. Human review of explanation grounding is pending.
 
 ## Project map
 

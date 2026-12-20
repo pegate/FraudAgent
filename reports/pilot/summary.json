@@ -322,6 +322,7 @@
         "d": 2,
         "value": 1.0
       },
+      "discordant": [],
       "correctness_difference": {
         "n": 0,
         "d": 2,
@@ -339,6 +340,14 @@
         "d": 2,
         "value": 0.5
       },
+      "discordant": [
+        {
+          "id": "dc82fc7de5b6f",
+          "truth": "Fraud",
+          "first": "Reject",
+          "second": "Uncertain"
+        }
+      ],
       "correctness_difference": {
         "n": 1,
         "d": 2,

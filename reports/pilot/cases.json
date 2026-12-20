@@ -14,6 +14,11 @@
     "tools": 3,
     "json_valid": true,
     "schema_valid": true,
+    "experiment_identity": "797066b296cdfe63b22c77c7056a0013cab65c5dcc5bff85892b7c1ef07673c9",
+    "prompt_hash": "5b2d6f2af8c902a37167a21b53155b42bcf12f3ca8cfabc87710dba002662c51",
+    "dataset_hash": "ba8b0e5c3eacd0acf2fff8ee3fb70a8968cd59efd06c25e369b9185c7b6c7c5d",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "duration_ms": 44429,
     "evidence": [
       {
         "tool": "GetCardStatistics",
@@ -122,6 +127,11 @@
     "tools": 3,
     "json_valid": true,
     "schema_valid": true,
+    "experiment_identity": "797066b296cdfe63b22c77c7056a0013cab65c5dcc5bff85892b7c1ef07673c9",
+    "prompt_hash": "9115b453ac6999c29f09ecf1386c89da6296c29b1ef90d2efb1f69655f714481",
+    "dataset_hash": "ba8b0e5c3eacd0acf2fff8ee3fb70a8968cd59efd06c25e369b9185c7b6c7c5d",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "duration_ms": 16839,
     "evidence": [
       {
         "tool": "GetCardStatistics",
@@ -230,6 +240,11 @@
     "tools": 3,
     "json_valid": true,
     "schema_valid": true,
+    "experiment_identity": "797066b296cdfe63b22c77c7056a0013cab65c5dcc5bff85892b7c1ef07673c9",
+    "prompt_hash": "e51e84237e4a23bfaf29edecd53fe11ceb18d956010a58fbe5cbed557d36c1c0",
+    "dataset_hash": "ba8b0e5c3eacd0acf2fff8ee3fb70a8968cd59efd06c25e369b9185c7b6c7c5d",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "duration_ms": 9770,
     "evidence": [
       {
         "tool": "GetCardStatistics",
@@ -338,6 +353,11 @@
     "tools": 3,
     "json_valid": true,
     "schema_valid": true,
+    "experiment_identity": "797066b296cdfe63b22c77c7056a0013cab65c5dcc5bff85892b7c1ef07673c9",
+    "prompt_hash": "5b2d6f2af8c902a37167a21b53155b42bcf12f3ca8cfabc87710dba002662c51",
+    "dataset_hash": "ba8b0e5c3eacd0acf2fff8ee3fb70a8968cd59efd06c25e369b9185c7b6c7c5d",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "duration_ms": 14647,
     "evidence": [
       {
         "tool": "GetCardStatistics",
@@ -439,6 +459,11 @@
     "tools": 3,
     "json_valid": true,
     "schema_valid": true,
+    "experiment_identity": "797066b296cdfe63b22c77c7056a0013cab65c5dcc5bff85892b7c1ef07673c9",
+    "prompt_hash": "9115b453ac6999c29f09ecf1386c89da6296c29b1ef90d2efb1f69655f714481",
+    "dataset_hash": "ba8b0e5c3eacd0acf2fff8ee3fb70a8968cd59efd06c25e369b9185c7b6c7c5d",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "duration_ms": 7763,
     "evidence": [
       {
         "tool": "GetCardStatistics",
@@ -540,6 +565,11 @@
     "tools": 3,
     "json_valid": true,
     "schema_valid": true,
+    "experiment_identity": "797066b296cdfe63b22c77c7056a0013cab65c5dcc5bff85892b7c1ef07673c9",
+    "prompt_hash": "e51e84237e4a23bfaf29edecd53fe11ceb18d956010a58fbe5cbed557d36c1c0",
+    "dataset_hash": "ba8b0e5c3eacd0acf2fff8ee3fb70a8968cd59efd06c25e369b9185c7b6c7c5d",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "duration_ms": 15840,
     "evidence": [
       {
         "tool": "GetCardStatistics",

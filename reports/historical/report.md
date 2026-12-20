@@ -1,9 +1,15 @@
 # Historical SE423 benchmark
 
-Attempted slots: 104 of 104.
+Attempted slots: 104 of 104. Unique cases: 104.
+
+| Condition | Valid decisions | Correct / decided | Decided / attempted | Rejected / all fraud | Approvals of fraud | Rejections of legitimate |
+|---|---:|---:|---:|---:|---:|---:|
+| P0 r1 | 104 | 47/67 | 67/104 | 22/63 | 13 | 7 |
+
+## Metrics
 
 | Condition | Metric | Numerator | Denominator | Value |
-|---|---|---:|---:|---:|
+|---|---|---:|---:|---:|---:|
 | P0 r1 | selective_accuracy | 47 | 67 | 0.7015 |
 | P0 r1 | coverage | 67 | 104 | 0.6442 |
 | P0 r1 | uncertain_rate | 37 | 104 | 0.3558 |
@@ -29,7 +35,7 @@ Differences use correct firm decisions per matched valid case. The interval resa
 
 | Condition | Explanations with unmatched numbers | Missing history or statistics receipt |
 |---|---:|---:|
-| P0 r1 | 30/104 | undefined |
+| P0 r1 | 33/104 | undefined |
 
 An unmatched number is a review flag. Rounded values and derived comparisons can be correct. Matching a number alone cannot establish grounding. Historical evidence was reconstructed. Human judgements are pending.
 

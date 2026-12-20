@@ -1,9 +1,17 @@
 # Development pilot (complete)
 
-Attempted slots: 6 of 6.
+Attempted slots: 6 of 6. Unique cases: 2.
+
+| Condition | Valid decisions | Correct / decided | Decided / attempted | Rejected / all fraud | Approvals of fraud | Rejections of legitimate |
+|---|---:|---:|---:|---:|---:|---:|
+| P2 r1 | 2 | 1/1 | 1/2 | 0/1 | 0 | 0 |
+| P3 r1 | 2 | 1/1 | 1/2 | 0/1 | 0 | 0 |
+| P4 r1 | 2 | 2/2 | 2/2 | 1/1 | 0 | 0 |
+
+## Metrics
 
 | Condition | Metric | Numerator | Denominator | Value |
-|---|---|---:|---:|---:|
+|---|---|---:|---:|---:|---:|
 | P2 r1 | selective_accuracy | 1 | 1 | 1.0000 |
 | P2 r1 | coverage | 1 | 2 | 0.5000 |
 | P2 r1 | uncertain_rate | 1 | 2 | 0.5000 |
